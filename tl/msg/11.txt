@@ -1,0 +1,1647 @@
+@11001
+With the fort gone, there's nothing left I can do.
+
+@11001.1
+Make whoever avenges me your next master.
+
+@11001.2
+Heaven is telling me to take the hermit's road.
+
+@11001.3
+Fort or no fort, I go my own way.
+
+@11001.4
+Down to hell or the ends of my dreams, it's Gao Qiu's head I want.
+
+@11001.5
+I can't go back to the army now. I'll drift where the wind blows.
+
+@11001.6
+By the dragons on my back, I'll get stronger still.
+
+@11001.7
+You lot got in my way, that's why! Next time, leave it all to me.
+
+@11001.8
+Lost my foothold in Song, so Liao it is. Time to go home.
+
+@11001.9
+To lose the home I worked so hard to build... how bitter.
+
+@11003
+Time to face the music at last.
+
+@11005
+Go on, finish me in one stroke.
+
+@11005.1
+Show an old man some respect, will you?
+
+@11005.2
+Please don't tie me so tight...
+
+@11005.3
+Well? Have you decided what to do with me?
+
+@11005.4
+Boil me, roast me, do what you like.
+
+@11005.5
+Ugh! Please, just spare my life!
+
+@11005.6
+And what do you intend to do with me, I wonder?
+
+@11005.7
+Of all the times to slip up. Damn.
+
+@11005.8
+I'm done running and hiding.
+
+@11006
+To end like this... what a bitter pity.
+
+@11006.1
+Hey, be kind to an old man!
+
+@11006.2
+You win today.
+
+@11006.3
+Getting nabbed? That's not like me.
+
+@11006.4
+Me, of all people, caught like a rat...
+
+@11006.5
+Wh-what are you going to do with me?
+
+@11006.6
+I am already prepared for the worst.
+
+@11006.7
+Made up your mind about me yet?
+
+@11006.8
+Luck wasn't with me this time, it seems.
+
+@11007
+Then I ask only for death.
+
+@11007.1
+There's nothing left I wish for.
+
+@11007.2
+Now that it's come to this, I leave myself to fate.
+
+@11007.3
+What exactly are you going to do with me?
+
+@11007.4
+Just a little bad luck, that's all.
+
+@11007.5
+I don't want to die...
+
+@11007.6
+A beaten general doesn't talk tactics.
+
+@11007.7
+Let go of me, you bastards!
+
+@11007.8
+A bitter end indeed.
+
+@11009
+I need your strength, friend.
+
+@11009.1
+Won't you fight beside me for the people's sake?
+
+@11009.2
+Too good a man to kill. Why not serve me?
+
+@11009.3
+Will you fight alongside us from now on, for the great cause?
+
+@11009.4
+Well, how about joining our band, eh?
+
+@11009.5
+Won't you lend me your strength?
+
+@11009.6
+Feel like fighting with us?
+
+@11009.7
+We'll take you in. Let's all get along from now on!
+
+@11009.8
+Join us, if you're willing. We'll treat you well, I promise.
+
+@11009.9
+We truly need your strength.
+
+@11009.10
+Let bygones be bygones and work with us. What do you say?
+
+@11009.11
+With you in our ranks, we'd be worth a hundred men. What do you say?
+
+@11011
+Too good to kill. I'm letting you go.
+
+@11011.1
+Killing a man like you would be a loss to the nation.
+
+@11011.2
+Go wherever you please.
+
+@11011.3
+As a special favor, I'll set you free.
+
+@11011.4
+I pardon you, this once only.
+
+@11011.5
+I hate pointless killing, so I'll let you go.
+
+@11011.6
+I like you, so off you go.
+
+@11011.7
+Go on, you whipped dog. Go wherever you like.
+
+@11011.8
+Just this once, I'll let you go.
+
+@11011.9
+You are free. Let us meet again on the battlefield.
+
+@11011.10
+I'm in a good mood today. Your life is spared.
+
+@11011.11
+Win or lose, it's the luck of the day. We shall meet again in the field.
+
+@11013
+You're our prisoner. Make yourself at home in the cell.
+
+@11013.1
+I must take you prisoner, sir. Escort him with care.
+
+@11013.2
+Keep him prisoner. He may be of use later.
+
+@11013.3
+You can sit in a cell for a while.
+
+@11013.4
+Take this fellow to jail.
+
+@11013.5
+I'm taking you prisoner. Don't think badly of me.
+
+@11013.6
+Sorry, but I'm taking you prisoner.
+
+@11013.7
+You're my prisoner, got it?
+
+@11013.8
+My apologies, but you are now our prisoner.
+
+@11013.9
+I shall take you prisoner, sir.
+
+@11013.10
+Throw this guy in jail.
+
+@11013.11
+For now, lock him up in jail.
+
+@11015
+I'll cut you down myself.
+
+@11015.1
+Do you have any last words?
+
+@11015.2
+Don't worry, I'll say a prayer for your soul.
+
+@11015.3
+Are you ready?
+
+@11015.4
+Such is the fate of war. Forgive me.
+
+@11015.5
+... Goodbye.
+
+@11015.6
+Say your prayers.
+
+@11015.7
+I can't let a villain go free.
+
+@11015.8
+I shall take your life.
+
+@11015.9
+Have you made your peace?
+
+@11015.10
+Executing a useless man does the world good.
+
+@11015.11
+Your luck has run out.
+
+@11018
+I may have fallen, but I'm master of a fort. I serve no one.
+
+@11018.1
+A hero serves no second lord.
+
+@11018.2
+Do I look that easy to you?
+
+@11018.3
+Sweet offer, but not a chance.
+
+@11018.4
+I can't betray my comrades.
+
+@11018.5
+A kind offer, but I have my pride.
+
+@11018.6
+I have no such intention at all.
+
+@11018.7
+Don't make me laugh.
+
+@11018.8
+I decline. I'd be the laughingstock of the land.
+
+@11019
+Beaten I may be, but I won't sell my soul.
+
+@11019.1
+I won't disgrace myself this late in life.
+
+@11019.2
+I'm not a woman with so little principle.
+
+@11019.3
+You've no eye for people. Who do you think I am?
+
+@11019.4
+I'm not that kind of man.
+
+@11019.5
+There are things I won't give up.
+
+@11019.6
+My loyalty stands firm as a rock.
+
+@11019.7
+A real hero never serves two lords.
+
+@11019.8
+I won't wear the name of traitor.
+
+@11020
+Not interested. Don't waste my time on such trifles.
+
+@11020.1
+I don't cling to life. Cut me down.
+
+@11020.2
+I won't live by betraying my comrades.
+
+@11020.3
+I haven't sunk that low.
+
+@11020.4
+Not a chance.
+
+@11020.5
+Not that, p-please, anything but that!
+
+@11020.6
+I'm grateful you think so highly of me, but...
+
+@11020.7
+I'm not a man who listens to talk like that.
+
+@11020.8
+Do not underestimate me.
+
+@11023
+At last I've found the man I should serve!
+
+@11023.1
+I'll forget the past and give it my all.
+
+@11023.2
+From today I'm a new woman. I'll work hard!
+
+@11023.4
+I'd be glad to join you.
+
+@11023.5
+You've opened my eyes.
+
+@11023.6
+Past is past. I'll work with a fresh heart.
+
+@11023.7
+Tomorrow we fight side by side!
+
+@11024
+I'll put old grudges aside and serve you.
+
+@11024.1
+If I'm of any use, I'll help.
+
+@11024.2
+I'm putting my life in your hands.
+
+@11024.3
+I'm reborn today!
+
+@11024.4
+I'll forget the past and start over.
+
+@11024.5
+It seems I was wrong.
+
+@11024.6
+You're the man worth serving.
+
+@11024.7
+I've changed my ways. I'll work hard.
+
+@11025
+What a big-hearted man!
+
+@11025.1
+You're a true hero.
+
+@11025.2
+You know, I kinda want to work for you now.
+
+@11025.3
+Your spirit has moved me.
+
+@11025.4
+Your kindness touches me deeply.
+
+@11025.5
+From now on, I'll do my very best.
+
+@11025.6
+From today we are comrades.
+
+@11028
+Well, thanks, I suppose.
+
+@11028.1
+What, you're letting me go? I'm amazed!
+
+@11028.3
+Next time I won't lose!
+
+@11028.4
+Th-thank you very much.
+
+@11028.5
+I thank you for your kindness... Farewell.
+
+@11028.6
+Hmph, you'll regret this later.
+
+@11028.7
+We shall meet again on the battlefield.
+
+@11029
+You truly deserve to be called a righteous man.
+
+@11029.1
+I'll tell everyone about you.
+
+@11029.2
+Thanks. See you.
+
+@11029.3
+You're a good guy. Let's meet again.
+
+@11029.4
+No amount of thanks would be enough.
+
+@11029.5
+You deserve to be called a hero.
+
+@11029.6
+Well, that's a surprise. Thanks anyway.
+
+@11029.7
+Much obliged. See you on the battlefield.
+
+@11030
+I hardly know how to thank you.
+
+@11030.1
+It's a pity we're enemies.
+
+@11030.2
+I'll pay back this humiliation. Remember that.
+
+@11030.3
+Your noble bearing moves me.
+
+@11030.4
+I can't see you for my tears.
+
+@11030.5
+You are just as the rumors say.
+
+@11030.6
+Hmph. Who asked for your pity?
+
+@11030.7
+You've risen in my esteem.
+
+@11033
+I'll never forget this treatment.
+
+@11033.1
+I hate damp cells.
+
+@11033.2
+Then take me away already.
+
+@11033.3
+Damn you, you'll see.
+
+@11033.4
+Whew, glad I wasn't killed.
+
+@11033.5
+Please leave me alone for a while.
+
+@11033.6
+I'll escape, you'll see.
+
+@11033.7
+To live and suffer the shame of capture...
+
+@11034
+To suffer such humiliation at my age...
+
+@11034.1
+So I'll spend my life in a dark cell.
+
+@11034.2
+Feed me properly, you hear?
+
+@11034.3
+You'll regret not killing me.
+
+@11034.4
+I don't want to be a prisoner.
+
+@11034.5
+To live on in disgrace...
+
+@11034.6
+Hmph. Easy living. Suits me fine.
+
+@11034.7
+I won't stay a prisoner forever.
+
+@11035
+My mind hasn't changed.
+
+@11035.1
+Why is this happening to me?
+
+@11035.2
+Seems they don't plan to kill me, at least.
+
+@11035.3
+Prisoner? Not my style.
+
+@11035.4
+Somebody hurry up and rescue me!
+
+@11035.5
+My comrades will come for me.
+
+@11035.6
+Make sure they feed me.
+
+@11035.7
+Might as well have a good rest while I'm here.
+
+@11037
+Is this the end of Great Liao's ambitions?
+
+@11038
+Listening to the tide, I shall enter Nirvana.
+
+@11039
+Even the dragon on my back is weeping.
+
+@11040
+What will become of this country?
+
+@11041
+Make whoever avenges me your next master.
+
+@11042
+Behold the death of Wu Song, the tiger-slaying hero!
+
+@11043
+I never got even for the Flower and Rock convoys.
+
+@11044
+Even as a ghost, I'll keep raising hell!
+
+@11045
+I wish I'd landed at least one blow on Gao Qiu.
+
+@11046
+I am the true emperor!
+
+@11048
+Nothing left to regret, I'd say.
+
+@11048.1
+Mama, help me!
+
+@11048.2
+Glad I've had such a good time of it.
+
+@11048.3
+Looking back, it was a fun life.
+
+@11048.4
+I don't want to die yet!
+
+@11048.5
+To fall in a place like this...
+
+@11048.6
+My life holds no regrets.
+
+@11048.7
+I've no last words. Strike!
+
+@11049
+My time has come, it seems.
+
+@11049.1
+My life was only beginning...
+
+@11049.2
+Witty last words don't just pop into your head, do they?
+
+@11049.3
+Just cut me down in one stroke.
+
+@11049.4
+I-I'm not ready yet... Ah!
+
+@11049.5
+Ah, how bitter...
+
+@11049.6
+So this is the end...
+
+@11049.7
+I made my peace long ago.
+
+@11050
+Life is such a fleeting thing, eh?
+
+@11050.1
+I always knew a day like this would come.
+
+@11050.2
+Looks like my time's up.
+
+@11050.3
+Take a good look at how I die!
+
+@11050.4
+I'll haunt you for a hundred generations!
+
+@11050.5
+Go on, strike off my head!
+
+@11050.6
+At least let me die with dignity.
+
+@11050.7
+A good day to die.
+
+@11051
+Aaah! The Jin, the Jin...!
+
+@11052
+Gao Qiu, what are we to do?
+
+@11053
+So this is the end of Song.
+
+@11054
+I'll flee to Jin, I think.
+
+@11055
+Is Great Song to perish in my reign?
+
+@11057
+Bah, I've gone and got myself badly wounded.
+
+@11057.1
+I've taken a terrible wound.
+
+@11057.2
+Imagine me, badly wounded.
+
+@11057.3
+Ow, my wound!
+
+@11057.4
+I'm badly injured. Ow, it hurts...
+
+@11057.5
+I've been seriously wounded...
+
+@11057.6
+Damn, the wound is deeper than I thought.
+
+@11057.7
+I took a deep wound.
+
+@11059
+Whew, my wounds have finally healed.
+
+@11059.1
+My injuries have finally mended.
+
+@11059.2
+Looks like the wound has healed at last.
+
+@11059.3
+My wound seems to have healed on its own.
+
+@11059.4
+My wound has healed, somehow.
+
+@11059.5
+My wound has completely healed.
+
+@11059.6
+Looks like I'm healed.
+
+@11059.7
+My wound has finally closed.
+
+@11061
+I've caught a terrible illness.
+
+@11061.1
+I seem to have caught something nasty, cough cough.
+
+@11061.2
+This sickness is a bad one.
+
+@11061.3
+Even I can't beat a sickness.
+
+@11061.4
+I'm lying sick in bed.
+
+@11061.5
+I have become gravely ill.
+
+@11061.6
+How pathetic, falling ill.
+
+@11061.7
+I've come down with a serious illness.
+
+@11063
+The illness seems to have passed, somehow.
+
+@11063.1
+I think I've finally turned the corner.
+
+@11063.2
+Glad I'm over my illness!
+
+@11063.3
+Blew that sickness clean away!
+
+@11063.4
+Phew, glad I'm well again.
+
+@11063.5
+My illness seems to be getting better.
+
+@11063.6
+All right! I'm cured!
+
+@11063.7
+I'm finally healthy again!
+
+@11065
+Heh, I'm good and drunk now.
+
+@11065.1
+Seems I'm a bit tipsy.
+
+@11065.2
+You saying I'm drunk? ... hic
+
+@11065.3
+I'm drunk!
+
+@11065.4
+Whew, I'm soused!
+
+@11065.5
+Hic... whoo. Not drunk at all, ahaha!
+
+@11065.6
+Not enough wine. Bring more... hic
+
+@11065.7
+Think I'm a little drunk.
+
+@11067
+Seems I've sobered up.
+
+@11067.1
+I'm completely sober again.
+
+@11067.2
+Me, drunk? You're joking.
+
+@11067.3
+Sober and full of energy!
+
+@11067.4
+Eh, was I drunk?
+
+@11067.5
+Ah, I feel great!
+
+@11067.6
+Back to sober, it seems.
+
+@11067.7
+Ahh, much better. I'm not drunk at all now!
+
+@11069
+It seems our bond ends here.
+
+@11069.1
+Let's part ways here.
+
+@11069.2
+Our ties end here.
+
+@11069.3
+Can't follow you anymore.
+
+@11069.4
+I'm off on a journey. Don't look for me.
+
+@11069.5
+I can no longer follow you. Farewell.
+
+@11069.6
+I've given up on you.
+
+@11069.7
+I'll walk my own road.
+
+@11071
+I'm {020164}. Folk call me {020165}.
+
+@11071.1
+I'm {020164}. They call me {020165}.
+
+@11071.2
+Name's {020164}, honey. They call me {020165}.
+
+@11071.3
+I'm {020164}! They call me {020165}!
+
+@11071.4
+My name is {020164}. I'm known as {020165}.
+
+@11071.5
+I am {020164}, whom men call {020165}.
+
+@11071.6
+I'm {020164}, the one they call {020165}!
+
+@11071.7
+I'm {020164}. People call me {020165}.
+
+@11073
+I am {020164}, young fellow.
+
+@11073.1
+I'm {020164}.
+
+@11073.2
+Name's {020164}, sweetie.
+
+@11073.3
+Me? I'm {020164}!
+
+@11073.4
+My name is {020164}.
+
+@11073.5
+I am {020164}, at your service.
+
+@11073.6
+I'm {020164}. Remember it!
+
+@11073.7
+I'm {020164}. Pleased to meet you!
+
+@11075
+From this very moment, I've decided to join you.
+
+@11075.1
+I've been wrong all along. Please let me join you.
+
+@11075.2
+Looks like you're the ones in the right. Let me in too.
+
+@11075.3
+Please, let me join up.
+
+@11075.4
+Justice is on your side. Let me take the lowest seat among you.
+
+@11075.5
+After careful thought, I've decided to side with you.
+
+@11075.6
+I'm reborn from this day. Please take me in.
+
+@11075.7
+The fog in my heart has finally cleared. Please let me join.
+
+@11077
+Hmm! Refusing my offer...
+
+@11077.1
+Oh, fine. It makes no difference to me.
+
+@11077.3
+Here I was, ready to join up, and you...
+
+@11077.4
+O-oh, I see... then never mind.
+
+@11077.5
+So you're determined not to take me in.
+
+@11077.6
+Refuse me and you'll regret it.
+
+@11077.7
+Damn you, are you calling me useless?
+
+@11079
+Let bygones be bygones.
+
+@11079.1
+I look forward to working with you.
+
+@11079.2
+I'm betting on you.
+
+@11079.3
+Let's get along from now on.
+
+@11079.4
+So I'm one of the band now.
+
+@11079.5
+I'm a changed man from today. I'll work hard.
+
+@11079.6
+With me on board, you can rest easy.
+
+@11079.7
+I'll serve with all I have.
+
+@11081
+My true master is {020264}.
+
+@11081.1
+{020264} seems the better sort.
+
+@11081.2
+Serving {020264} pays better.
+
+@11081.3
+{020264} is my real lord, no doubt.
+
+@11081.4
+Looks like {020264} treats people better.
+
+@11081.5
+I've changed my heart and decided to follow {020264}.
+
+@11081.6
+Under {020264}, I could show my true ability.
+
+@11081.7
+From now on I'll work under {020264}.
+
+@11083
+Escaping from a cell like this is easy.
+
+@11083.1
+Ha, I've escaped!
+
+@11083.2
+I took the key off the jailer.
+
+@11083.3
+Breaking out of jail is nothing.
+
+@11083.4
+I broke the cell open with my brute strength!
+
+@11083.5
+Huh? I'm out of the cell already?
+
+@11083.6
+A jailbreak! That was quite the experience.
+
+@11083.7
+Smashed the cell to bits!
+
+@11083.8
+Knocked the guard flat. Now, let's run!
+
+@11085
+Let an old hand show you how to change the tax rate.
+
+@11085.1
+I'll show you how to change the tax rate, so listen up.
+
+@11085.2
+Listen close, handsome, and I'll show you how to change the tax rate.
+
+@11085.3
+Hey, wanna know how to change the tax rate? I'll show you!
+
+@11085.4
+Allow me to explain how to change the tax rate.
+
+@11085.5
+It would be my pleasure to instruct you on how to change the tax rate.
+
+@11085.6
+I'll teach you how to change the tax rate, pal.
+
+@11085.7
+Let me teach you how to change the tax rate.
+
+@11087
+Let an old hand show you how to make goodwill visits.
+
+@11087.1
+I'll show you how to make goodwill visits, so listen up.
+
+@11087.2
+Listen close, handsome, and I'll show you how to make goodwill visits.
+
+@11087.3
+Hey, wanna know how to make goodwill visits? I'll show you!
+
+@11087.4
+Allow me to explain how to make goodwill visits.
+
+@11087.5
+It would be my pleasure to instruct you on how to make goodwill visits.
+
+@11087.6
+I'll teach you how to make goodwill visits, pal.
+
+@11087.7
+Let me teach you how to make goodwill visits.
+
+@11089
+Let an old hand show you how to form a pact.
+
+@11089.1
+I'll show you how to form a pact, so listen up.
+
+@11089.2
+Listen close, handsome, and I'll show you how to form a pact.
+
+@11089.3
+Hey, wanna know how to form a pact? I'll show you!
+
+@11089.4
+Allow me to explain how to form a pact.
+
+@11089.5
+It would be my pleasure to instruct you on how to form a pact.
+
+@11089.6
+I'll teach you how to form a pact, pal.
+
+@11089.7
+Let me teach you how to form a pact.
+
+@11091
+Let an old hand show you how to break a pact.
+
+@11091.1
+I'll show you how to break a pact, so listen up.
+
+@11091.2
+Listen close, handsome, and I'll show you how to break a pact.
+
+@11091.3
+Hey, wanna know how to break a pact? I'll show you!
+
+@11091.4
+Allow me to explain how to break a pact.
+
+@11091.5
+It would be my pleasure to instruct you on how to break a pact.
+
+@11091.6
+I'll teach you how to break a pact, pal.
+
+@11091.7
+Let me teach you how to break a pact.
+
+@11093
+Let an old hand show you how to make provoking visits.
+
+@11093.1
+I'll show you how to make provoking visits, so listen up.
+
+@11093.2
+Listen close, handsome, and I'll show you how to make provoking visits.
+
+@11093.3
+Hey, wanna know how to make provoking visits? I'll show you!
+
+@11093.4
+Allow me to explain how to make provoking visits.
+
+@11093.5
+It would be my pleasure to instruct you on how to make provoking visits.
+
+@11093.6
+I'll teach you how to make provoking visits, pal.
+
+@11093.7
+Let me teach you how to make provoking visits.
+
+@11095
+Let an old hand show you how to demand goods.
+
+@11095.1
+I'll show you how to demand goods, so listen up.
+
+@11095.2
+Listen close, handsome, and I'll show you how to demand goods.
+
+@11095.3
+Hey, wanna know how to demand goods? I'll show you!
+
+@11095.4
+Allow me to explain how to demand goods.
+
+@11095.5
+It would be my pleasure to instruct you on how to demand goods.
+
+@11095.6
+I'll teach you how to demand goods, pal.
+
+@11095.7
+Let me teach you how to demand goods.
+
+@11097
+Let an old hand show you how to exchange prisoners.
+
+@11097.1
+I'll show you how to exchange prisoners, so listen up.
+
+@11097.2
+Listen close, handsome, and I'll show you how to exchange prisoners.
+
+@11097.3
+Hey, wanna know how to exchange prisoners? I'll show you!
+
+@11097.4
+Allow me to explain how to exchange prisoners.
+
+@11097.5
+It would be my pleasure to instruct you on how to exchange prisoners.
+
+@11097.6
+I'll teach you how to exchange prisoners, pal.
+
+@11097.7
+Let me teach you how to exchange prisoners.
+
+@11099
+Let an old hand pass on the secret art of theft.
+
+@11099.1
+I'll let you in on the secret of stealing.
+
+@11099.2
+Listen up, honey, I'll show you the trick to stealing.
+
+@11099.3
+Hey, I'll show you the secret of theft!
+
+@11099.4
+Let me explain how stealing is done.
+
+@11099.5
+I would be glad to share the secrets of theft.
+
+@11099.6
+I'll teach you the knack of stealing.
+
+@11099.7
+Let me show you how to steal.
+
+@11101
+Let an old hand show you how to drug the wine.
+
+@11101.1
+I'll show you how to drug the wine, so listen up.
+
+@11101.2
+Listen close, handsome, and I'll show you how to drug the wine.
+
+@11101.3
+Hey, wanna know how to drug the wine? I'll show you!
+
+@11101.4
+Allow me to explain how to drug the wine.
+
+@11101.5
+It would be my pleasure to instruct you on how to drug the wine.
+
+@11101.6
+I'll teach you how to drug the wine, pal.
+
+@11101.7
+Let me teach you how to drug the wine.
+
+@11103
+Let an old hand show you how to rescue prisoners.
+
+@11103.1
+I'll show you how to rescue prisoners, so listen up.
+
+@11103.2
+Listen close, handsome, and I'll show you how to rescue prisoners.
+
+@11103.3
+Hey, wanna know how to rescue prisoners? I'll show you!
+
+@11103.4
+Allow me to explain how to rescue prisoners.
+
+@11103.5
+It would be my pleasure to instruct you on how to rescue prisoners.
+
+@11103.6
+I'll teach you how to rescue prisoners, pal.
+
+@11103.7
+Let me teach you how to rescue prisoners.
+
+@11105
+Let an old hand show you how to build fields.
+
+@11105.1
+I'll show you how to build fields, so listen up.
+
+@11105.2
+Listen close, handsome, and I'll show you how to build fields.
+
+@11105.3
+Hey, wanna know how to build fields? I'll show you!
+
+@11105.4
+Allow me to explain how to build fields.
+
+@11105.5
+It would be my pleasure to instruct you on how to build fields.
+
+@11105.6
+I'll teach you how to build fields, pal.
+
+@11105.7
+Let me teach you how to build fields.
+
+@11107
+Let an old hand show you how to build a fishery.
+
+@11107.1
+I'll show you how to build a fishery, so listen up.
+
+@11107.2
+Listen close, handsome, and I'll show you how to build a fishery.
+
+@11107.3
+Hey, wanna know how to build a fishery? I'll show you!
+
+@11107.4
+Allow me to explain how to build a fishery.
+
+@11107.5
+It would be my pleasure to instruct you on how to build a fishery.
+
+@11107.6
+I'll teach you how to build a fishery, pal.
+
+@11107.7
+Let me teach you how to build a fishery.
+
+@11109
+Let an old hand show you how to build a smithy.
+
+@11109.1
+I'll show you how to build a smithy, so listen up.
+
+@11109.2
+Listen close, handsome, and I'll show you how to build a smithy.
+
+@11109.3
+Hey, wanna know how to build a smithy? I'll show you!
+
+@11109.4
+Allow me to explain how to build a smithy.
+
+@11109.5
+It would be my pleasure to instruct you on how to build a smithy.
+
+@11109.6
+I'll teach you how to build a smithy, pal.
+
+@11109.7
+Let me teach you how to build a smithy.
+
+@11111
+Let an old hand show you how to build a shipyard.
+
+@11111.1
+I'll show you how to build a shipyard, so listen up.
+
+@11111.2
+Listen close, handsome, and I'll show you how to build a shipyard.
+
+@11111.3
+Hey, wanna know how to build a shipyard? I'll show you!
+
+@11111.4
+Allow me to explain how to build a shipyard.
+
+@11111.5
+It would be my pleasure to instruct you on how to build a shipyard.
+
+@11111.6
+I'll teach you how to build a shipyard, pal.
+
+@11111.7
+Let me teach you how to build a shipyard.
+
+@11113
+Let an old hand show you how to build a pasture.
+
+@11113.1
+I'll show you how to build a pasture, so listen up.
+
+@11113.2
+Listen close, handsome, and I'll show you how to build a pasture.
+
+@11113.3
+Hey, wanna know how to build a pasture? I'll show you!
+
+@11113.4
+Allow me to explain how to build a pasture.
+
+@11113.5
+It would be my pleasure to instruct you on how to build a pasture.
+
+@11113.6
+I'll teach you how to build a pasture, pal.
+
+@11113.7
+Let me teach you how to build a pasture.
+
+@11115
+Let an old hand show you how to build a temple.
+
+@11115.1
+I'll show you how to build a temple, so listen up.
+
+@11115.2
+Listen close, handsome, and I'll show you how to build a temple.
+
+@11115.3
+Hey, wanna know how to build a temple? I'll show you!
+
+@11115.4
+Allow me to explain how to build a temple.
+
+@11115.5
+It would be my pleasure to instruct you on how to build a temple.
+
+@11115.6
+I'll teach you how to build a temple, pal.
+
+@11115.7
+Let me teach you how to build a temple.
+
+@11117
+Let an old hand show you how to build a clinic.
+
+@11117.1
+I'll show you how to build a clinic, so listen up.
+
+@11117.2
+Listen close, handsome, and I'll show you how to build a clinic.
+
+@11117.3
+Hey, wanna know how to build a clinic? I'll show you!
+
+@11117.4
+Allow me to explain how to build a clinic.
+
+@11117.5
+It would be my pleasure to instruct you on how to build a clinic.
+
+@11117.6
+I'll teach you how to build a clinic, pal.
+
+@11117.7
+Let me teach you how to build a clinic.
+
+@11119
+Let an old hand show you how to build a market.
+
+@11119.1
+I'll show you how to build a market, so listen up.
+
+@11119.2
+Listen close, handsome, and I'll show you how to build a market.
+
+@11119.3
+Hey, wanna know how to build a market? I'll show you!
+
+@11119.4
+Allow me to explain how to build a market.
+
+@11119.5
+It would be my pleasure to instruct you on how to build a market.
+
+@11119.6
+I'll teach you how to build a market, pal.
+
+@11119.7
+Let me teach you how to build a market.
+
+@11121
+Let an old hand show you how to build a tavern.
+
+@11121.1
+I'll show you how to build a tavern, so listen up.
+
+@11121.2
+Listen close, handsome, and I'll show you how to build a tavern.
+
+@11121.3
+Hey, wanna know how to build a tavern? I'll show you!
+
+@11121.4
+Allow me to explain how to build a tavern.
+
+@11121.5
+It would be my pleasure to instruct you on how to build a tavern.
+
+@11121.6
+I'll teach you how to build a tavern, pal.
+
+@11121.7
+Let me teach you how to build a tavern.
+
+@11123
+Let an old hand show you how to build a bazaar.
+
+@11123.1
+I'll show you how to build a bazaar, so listen up.
+
+@11123.2
+Listen close, handsome, and I'll show you how to build a bazaar.
+
+@11123.3
+Hey, wanna know how to build a bazaar? I'll show you!
+
+@11123.4
+Allow me to explain how to build a bazaar.
+
+@11123.5
+It would be my pleasure to instruct you on how to build a bazaar.
+
+@11123.6
+I'll teach you how to build a bazaar, pal.
+
+@11123.7
+Let me teach you how to build a bazaar.
+
+@11125
+Let an old hand show you how to build a sluice.
+
+@11125.1
+I'll show you how to build a sluice, so listen up.
+
+@11125.2
+Listen close, handsome, and I'll show you how to build a sluice.
+
+@11125.3
+Hey, wanna know how to build a sluice? I'll show you!
+
+@11125.4
+Allow me to explain how to build a sluice.
+
+@11125.5
+It would be my pleasure to instruct you on how to build a sluice.
+
+@11125.6
+I'll teach you how to build a sluice, pal.
+
+@11125.7
+Let me teach you how to build a sluice.
+
+@11127
+Let an old hand show you how to build traps.
+
+@11127.1
+I'll show you how to build traps, so listen up.
+
+@11127.2
+Listen close, handsome, and I'll show you how to build traps.
+
+@11127.3
+Hey, wanna know how to build traps? I'll show you!
+
+@11127.4
+Allow me to explain how to build traps.
+
+@11127.5
+It would be my pleasure to instruct you on how to build traps.
+
+@11127.6
+I'll teach you how to build traps, pal.
+
+@11127.7
+Let me teach you how to build traps.
+
+@11129
+Let an old hand show you how to build a drill yard.
+
+@11129.1
+I'll show you how to build a drill yard, so listen up.
+
+@11129.2
+Listen close, handsome, and I'll show you how to build a drill yard.
+
+@11129.3
+Hey, wanna know how to build a drill yard? I'll show you!
+
+@11129.4
+Allow me to explain how to build a drill yard.
+
+@11129.5
+It would be my pleasure to instruct you on how to build a drill yard.
+
+@11129.6
+I'll teach you how to build a drill yard, pal.
+
+@11129.7
+Let me teach you how to build a drill yard.
+
+@11131
+Let an old hand show you how to build an outpost.
+
+@11131.1
+I'll show you how to build an outpost, so listen up.
+
+@11131.2
+Listen close, handsome, and I'll show you how to build an outpost.
+
+@11131.3
+Hey, wanna know how to build an outpost? I'll show you!
+
+@11131.4
+Allow me to explain how to build an outpost.
+
+@11131.5
+It would be my pleasure to instruct you on how to build an outpost.
+
+@11131.6
+I'll teach you how to build an outpost, pal.
+
+@11131.7
+Let me teach you how to build an outpost.
+
+@11133
+Let an old hand show you how to build fences.
+
+@11133.1
+I'll show you how to build fences, so listen up.
+
+@11133.2
+Listen close, handsome, and I'll show you how to build fences.
+
+@11133.3
+Hey, wanna know how to build fences? I'll show you!
+
+@11133.4
+Allow me to explain how to build fences.
+
+@11133.5
+It would be my pleasure to instruct you on how to build fences.
+
+@11133.6
+I'll teach you how to build fences, pal.
+
+@11133.7
+Let me teach you how to build fences.
+
+@11135
+Let an old hand show you how to hunt.
+
+@11135.1
+I'll show you how to hunt, so listen up.
+
+@11135.2
+Listen close, handsome, and I'll show you how to hunt.
+
+@11135.3
+Hey, wanna know how to hunt? I'll show you!
+
+@11135.4
+Allow me to explain how to hunt.
+
+@11135.5
+It would be my pleasure to instruct you on how to hunt.
+
+@11135.6
+I'll teach you how to hunt, pal.
+
+@11135.7
+Let me teach you how to hunt.
+
+@11137
+Let an old hand show you how to plant trees.
+
+@11137.1
+I'll show you how to plant trees, so listen up.
+
+@11137.2
+Listen close, handsome, and I'll show you how to plant trees.
+
+@11137.3
+Hey, wanna know how to plant trees? I'll show you!
+
+@11137.4
+Allow me to explain how to plant trees.
+
+@11137.5
+It would be my pleasure to instruct you on how to plant trees.
+
+@11137.6
+I'll teach you how to plant trees, pal.
+
+@11137.7
+Let me teach you how to plant trees.
+

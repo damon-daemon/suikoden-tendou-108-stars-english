@@ -1,0 +1,1359 @@
+@8002
+My wound is bad. I'd better give up on the march.
+
+@8002.1
+This wound's too bad for marching, I fear.
+
+@8002.2
+I'm badly wounded, so I can't go on the march.
+
+@8002.3
+I'd love to join the march, but this wound says no.
+
+@8002.4
+Wound's bad. Can't go on the march.
+
+@8002.5
+Badly wounded, so I'm not joining the march.
+
+@8002.6
+I wish to join the march, but this wound is too much.
+
+@8002.7
+Badly wounded, so I'm sitting this march out.
+
+@8002.8
+I'm too badly wounded to join the march.
+
+@8003
+Badly wounded. No march for me.
+
+@8003.1
+Marching on a wound like this is beyond me.
+
+@8003.2
+I have to heal this wound fast before I can march...
+
+@8003.3
+I'm badly wounded, you hear? No marching for me!
+
+@8003.4
+Badly wounded. I'll give up on the march.
+
+@8003.5
+Ow, ow. I'm badly wounded. I can't march.
+
+@8003.6
+Badly wounded as I am, I cannot join the march.
+
+@8003.7
+No march until this wound heals.
+
+@8003.8
+March with this wound? Impossible.
+
+@8005
+I'm ill. No march for me.
+
+@8005.1
+*Cough* I'm much too sick to think of marching!
+
+@8005.2
+I am gravely ill, so I must decline the march.
+
+@8005.3
+I'm gravely ill, dear. Can't join the march.
+
+@8005.4
+I'm real sick. Can't join the march. Too bad.
+
+@8005.5
+I'm gravely ill. A march is out of the question.
+
+@8005.6
+I'm laid up sick, so I cannot join the march.
+
+@8005.7
+Too ill. I'm in no shape for a march.
+
+@8005.8
+My illness is grave. I cannot join the march.
+
+@8006
+Too ill. I can't join the march.
+
+@8006.1
+A sick old man has no business on a march.
+
+@8006.2
+I'm too sick to join the march.
+
+@8006.3
+I've come down with something bad. No march for me.
+
+@8006.4
+Too sick to even think about a march.
+
+@8006.5
+*Cough* I'm too ill to join the march.
+
+@8006.6
+I've been quite ill lately and cannot march.
+
+@8006.7
+I'm very ill. A shame, but I'll skip the march.
+
+@8006.8
+I've fallen gravely ill. Sadly, I can't join the march.
+
+@8008
+Ahh, this feels good. Now, what was I supposed to be doing, eh?
+
+@8008.1
+Let's drink and forget everything!
+
+@8008.3
+I'm drunk! Forgot all about work.
+
+@8008.4
+I'm plastered!
+
+@8008.7
+*Hic* Wine! Bring me wine!
+
+@8009.1
+*Hic* Now, was I asked to do something? Hic.
+
+@8009.3
+You saying you won't drink my wine?
+
+@8009.8
+Ahh, I'm drunk, so drunk.
+
+@8010
+Somehow I just don't feel like marching.
+
+@8010.1
+I've got no stomach for a march.
+
+@8010.2
+I don't feel like marching today.
+
+@8010.3
+Just don't feel like marching.
+
+@8010.4
+No way I'm in the mood to march.
+
+@8010.5
+I think I'll skip this march.
+
+@8010.6
+I'm not in the mood to march.
+
+@8010.7
+Marching's a drag. I won't do it.
+
+@8010.8
+I don't feel like marching.
+
+@8012.7
+I can't do anything more.
+
+@8013
+I've no stamina left, so I can't join the march.
+
+@8013.1
+I'm spent. Marching is beyond me.
+
+@8013.2
+I can't take another step. Please excuse me from the march.
+
+@8013.3
+I'm tired, so I'm skipping the march.
+
+@8013.4
+I'm beat. I'm not going on any march.
+
+@8013.5
+I'm too tired to do anything. I can't go on the march.
+
+@8013.6
+I must rest first, or I can't join the march.
+
+@8013.7
+Too worn out to budge. No march for me.
+
+@8013.8
+I've hit my limit. I can't march.
+
+@8016
+My wound is bad. I'd better give up on moving.
+
+@8016.1
+This wound's too bad for moving, I fear.
+
+@8016.2
+I'm badly wounded, so I can't move.
+
+@8016.3
+I'd love to move, but this wound says no.
+
+@8016.4
+Wound's bad. Can't move.
+
+@8016.5
+Badly wounded, so I'm not moving.
+
+@8016.6
+I wish to move, but this wound is too much.
+
+@8016.7
+Badly wounded, so I'm putting off the move.
+
+@8016.8
+I'm too badly wounded to move.
+
+@8017
+Badly wounded. I can't move.
+
+@8017.1
+Moving on a wound like this is beyond me.
+
+@8017.2
+I have to heal this wound fast before I can move.
+
+@8017.3
+I'm badly wounded, you hear? I can't move!
+
+@8017.4
+Badly wounded. I'll give up on moving.
+
+@8017.5
+I'm badly wounded. I can't move. Ow, it hurts.
+
+@8017.6
+Badly wounded as I am, moving seems impossible.
+
+@8017.7
+No moving until this wound heals.
+
+@8017.8
+Move with this wound? Impossible.
+
+@8019
+I'm ill. I can't move.
+
+@8019.1
+*Cough* I'm too sick to move at all.
+
+@8019.2
+I'm gravely ill, so I'll pass on moving.
+
+@8019.3
+I'm gravely ill, dear. I just can't move.
+
+@8019.4
+I'm real sick. Can't move. Too bad.
+
+@8019.5
+I'm gravely ill. Moving is out of the question.
+
+@8019.6
+I'm laid up sick, so I cannot move.
+
+@8019.7
+Too ill. I'm in no shape to move.
+
+@8019.8
+My illness is grave. I must give up on moving.
+
+@8020
+Too ill. I can't move.
+
+@8020.1
+A sick old man has no business moving about.
+
+@8020.2
+I'm too sick to move.
+
+@8020.3
+I've come down with something bad. Moving's out of the question.
+
+@8020.4
+Too sick to even think about moving.
+
+@8020.5
+*Cough* I'm quite ill. I'd best give up on moving.
+
+@8020.6
+I've been quite ill lately and cannot move.
+
+@8020.7
+I'm very ill. A shame, but I'll give up on moving.
+
+@8020.8
+I've fallen gravely ill. Sadly, I must put off moving.
+
+@8022.1
+Let's drink and forget everything!
+
+@8022.4
+I'm plastered!
+
+@8022.7
+Move, you say? Who do you think you're talking to? *Hic*
+
+@8023.3
+You saying you won't drink my wine?
+
+@8023.8
+Move? What's that again?
+
+@8024
+Somehow I just don't feel like moving.
+
+@8024.1
+I've got no stomach for moving.
+
+@8024.2
+I don't feel like moving today.
+
+@8024.3
+Just don't feel like moving.
+
+@8024.4
+No way I'm in the mood to move.
+
+@8024.5
+I think I'll skip moving today.
+
+@8024.6
+I'm not in the mood to move.
+
+@8024.8
+Move today? Not a chance.
+
+@8026.7
+I can't do anything more.
+
+@8027
+I've no stamina left, so I can't move.
+
+@8027.1
+I'm spent. Moving is beyond me.
+
+@8027.2
+I can't take another step. Spare me the move, please.
+
+@8027.3
+I'm tired, so I'm skipping the move.
+
+@8027.4
+I'm beat. I'm not moving anywhere.
+
+@8027.5
+I'm too tired to do anything. I can't move.
+
+@8027.6
+I must rest first, or I can't move.
+
+@8027.7
+Too worn out to budge. No moving for me.
+
+@8027.8
+I've hit my limit. I can't move any more.
+
+@8030
+Out of my way, small fry!
+
+@8030.1
+Move, or you'll get hurt!
+
+@8030.2
+Come on now, move it or you'll get hurt.
+
+@8030.3
+Out of the way, out of the way!
+
+@8030.4
+Mere men? What do they matter!
+
+@8030.5
+Blocking my path with mere men? Laughable.
+
+@8030.6
+Scum, back off.
+
+@8030.7
+Mere men are nothing to me.
+
+@8031
+Blocking the road with mere men? Insolent fool!
+
+@8031.1
+Stand back, knave!
+
+@8031.2
+Back off, small fry.
+
+@8031.3
+Clear the way if you want to live.
+
+@8031.4
+Get lost.
+
+@8031.5
+Do you think mere men can stop me?
+
+@8031.6
+Nobody stops me. Nobody!
+
+@8031.7
+Mere men dare get in my way? Begone!
+
+@8034
+To meet in a place like this... is it Heaven's decree?
+
+@8034.1
+Y-you...
+
+@8035
+Since it's come to this, I'll show no mercy.
+
+@8035.1
+Why are you in a place like this?
+
+@8036
+Hmph! I... I won't go easy on you!
+
+@8036.1
+This is a nightmare...
+
+@8038
+W-what is the meaning of this?
+
+@8038.1
+What!? Am I dreaming?
+
+@8039
+W-why you, of all people...
+
+@8039.1
+I never thought we'd end up crossing swords.
+
+@8040
+So this was our fate?
+
+@8040.1
+Can fate be so cruel?
+
+@8042
+Have at you, then!
+
+@8042.1
+Prepare yourself.
+
+@8042.2
+Take me lightly for a woman and you'll be sorry!
+
+@8042.3
+Your head's mine!
+
+@8042.4
+Surrender now, while you still can!
+
+@8042.5
+Feel the weight of my strength!
+
+@8042.6
+Ready to meet your end?
+
+@8042.7
+Let's have a fair fight!
+
+@8043
+I trust you've made your peace, eh?
+
+@8043.1
+You will duel me, like it or not.
+
+@8043.2
+Today's the day you die.
+
+@8043.3
+This is your last day, pal.
+
+@8043.4
+Behold my martial skill!
+
+@8043.5
+Then I shall begin.
+
+@8043.6
+You're no match for me.
+
+@8043.7
+Come, let's settle this.
+
+@8044
+See my strength: a keepsake for the grave!
+
+@8044.1
+Poor thing, throwing your life away.
+
+@8044.2
+Lucky you, your last fight is against me.
+
+@8044.3
+Try this on for size!
+
+@8044.4
+Your life, if you please.
+
+@8044.5
+Any last words?
+
+@8044.6
+Your bad luck, running into me.
+
+@8044.7
+No one to get in our way. Let's fight all out!
+
+@8046
+I'll show you my secret art.
+
+@8046.1
+Here I come. Ready?
+
+@8046.2
+Don't sell my strength short, hon.
+
+@8046.3
+Glad I get to fight you!
+
+@8046.4
+Are you prepared?
+
+@8046.5
+I request a duel with you, sir.
+
+@8046.6
+You'll regret this in the next world.
+
+@8046.7
+Then let's cross blades.
+
+@8047
+Well, then. Time I got going.
+
+@8047.1
+Kieeeeeei!
+
+@8047.2
+Your life is mine.
+
+@8047.3
+I'll cleave you from the head down!
+
+@8047.4
+Please favor me with a bout.
+
+@8047.5
+It is an honor to cross swords with you.
+
+@8047.6
+One stroke will finish you.
+
+@8047.7
+Let's see you stop my art!
+
+@8050
+No need to hold back. Come at me.
+
+@8050.1
+Stop! I don't want to fight!
+
+@8051
+Let's fight until one of us falls.
+
+@8051.1
+Why must we cross swords?
+
+@8052
+Is this the karma of a past life?
+
+@8052.1
+W-wait, let's talk this over.
+
+@8054
+I will not hold back.
+
+@8054.1
+How heartless fate is!
+
+@8055
+So this was our fate.
+
+@8055.1
+Argh... Is there no mercy in Heaven?
+
+@8056
+I am ready. Let us fight fair and square.
+
+@8056.1
+Who'd have thought it would come to this.
+
+@8058
+I'm not so old as all that!
+
+@8058.1
+Let me show you my skill.
+
+@8058.2
+Try it, if you can.
+
+@8058.3
+You think you can beat me?
+
+@8058.4
+Enough of the big talk.
+
+@8058.5
+Come at me fair and square.
+
+@8058.6
+Interesting. Come at me.
+
+@8058.7
+I'll turn the tables and cut you down!
+
+@8059
+Well now, I'll take you on, then.
+
+@8059.1
+Challenging me? What a fool.
+
+@8059.2
+I'll take you on myself.
+
+@8059.3
+I'll show you how strong I am!
+
+@8059.4
+I'd thank you not to underestimate me.
+
+@8059.5
+Can you beat me, I wonder?
+
+@8059.6
+The weak bark the loudest.
+
+@8059.7
+Come on, if you don't value your life.
+
+@8060
+You should pick your duels more carefully.
+
+@8060.1
+You're no match for me.
+
+@8060.2
+I'll shut that cheeky mouth for good.
+
+@8060.3
+Don't disappoint me.
+
+@8060.4
+I'll teach you how fearsome a duel can be.
+
+@8060.5
+You dare challenge me? Know your place.
+
+@8060.6
+All right, I'll fight you.
+
+@8060.7
+Then let me see your skill.
+
+@8062
+Hmm, so I must fight a duel...
+
+@8062.1
+I'll show you a woman's pride.
+
+@8062.2
+I'll take you down even if it kills me.
+
+@8062.3
+What are you blabbering about?
+
+@8062.4
+Whoa, what fighting spirit!
+
+@8062.5
+You're good at talking, at least.
+
+@8062.6
+Quit the chatter and come on.
+
+@8062.7
+Don't hold back. Come at me.
+
+@8063
+You challenge me to a duel, do you?
+
+@8063.1
+Then I shall oblige you.
+
+@8063.2
+You've got guts, I'll say that.
+
+@8063.3
+Come on, bring it!
+
+@8063.4
+I'll fight you all day.
+
+@8063.5
+Let's see who's stronger.
+
+@8063.6
+A worthy opponent.
+
+@8063.7
+Come on, then! Have at me!
+
+@8066
+I won't finish you.
+
+@8066.1
+Whew, that was a painful fight.
+
+@8067
+Only out cold, it seems.
+
+@8067.1
+To have to fight my own kin...
+
+@8068
+Glad I didn't hurt you.
+
+@8068.1
+Never again.
+
+@8070
+S-sorry! Are you hurt?
+
+@8070.1
+Hey, are you all right?
+
+@8071
+Pretending to fight for real is hard work!
+
+@8071.1
+Only out cold, it seems. Thank goodness.
+
+@8072
+Just as we planned.
+
+@8072.1
+Looks like the act worked.
+
+@8074
+You'll need more than that to beat me, whelp.
+
+@8074.1
+No contest at all.
+
+@8074.2
+Ain't there anyone tougher around?
+
+@8074.3
+Too weak to bother with.
+
+@8074.4
+That's my true strength.
+
+@8074.5
+As expected, I proved the stronger.
+
+@8074.6
+That's all you've got?
+
+@8074.7
+All talk and no fight.
+
+@8075
+Weak, so weak. No match for me.
+
+@8075.1
+Well, I was bound to win, wasn't I?
+
+@8075.2
+Now you know how strong I am, huh?
+
+@8075.3
+I win! Ha ha ha!
+
+@8075.4
+What a weakling!
+
+@8075.5
+Victory is mine.
+
+@8075.6
+Hmph, boring.
+
+@8075.7
+The truly skilled always win.
+
+@8076
+Well now, looks like I win.
+
+@8076.1
+Victory is a matter of luck.
+
+@8076.2
+Sore about losing to me?
+
+@8076.3
+Knew I'd win, in the end.
+
+@8076.4
+That settles it.
+
+@8076.5
+I knew I'd win before we even fought.
+
+@8076.6
+You got to fight me. Be grateful.
+
+@8076.7
+Still no match for me.
+
+@8077
+Train harder.
+
+@8077.1
+Come on, take me seriously next time!
+
+@8077.2
+Too easy!
+
+@8077.3
+No use for weaklings.
+
+@8077.4
+No one beats me in a duel.
+
+@8077.5
+You thought you could beat me...
+
+@8077.6
+Like taking candy from a baby.
+
+@8077.7
+See the difference between us now?
+
+@8078
+I'll take you on any time.
+
+@8078.1
+Losing to me? How weak.
+
+@8078.2
+I'll spare your life, out of pity.
+
+@8078.3
+I'm the strongest in the world!
+
+@8078.4
+I'll spare your life, at least.
+
+@8078.5
+It seems I have won.
+
+@8078.6
+Anyone else want a duel?
+
+@8078.7
+Is there no one who can beat me?
+
+@8081
+Phew, no winner. What a relief.
+
+@8082
+I never want to fight again.
+
+@8084
+How could I fight for real?
+
+@8084.1
+There's no way I could cut down my wife.
+
+@8085
+Looks like no one saw through the act.
+
+@8085.1
+We fooled everyone nicely.
+
+@8087
+We'll call it a draw for today.
+
+@8087.1
+A draw, it seems.
+
+@8087.2
+Looks like we can't settle this.
+
+@8087.3
+Next time we settle it for good.
+
+@8087.4
+Let's have a rematch another time.
+
+@8087.5
+It seems we're evenly matched.
+
+@8087.6
+You drew with me. Not bad.
+
+@8087.7
+No decision.
+
+@8088
+I won't forget your name.
+
+@8088.1
+I've found a fine rival.
+
+@8088.2
+You and I could be rivals.
+
+@8088.3
+I didn't know a hero like you existed.
+
+@8088.4
+I've seen what you can do.
+
+@8088.5
+I think we'll be rivals for life.
+
+@8088.6
+Your name is carved in my heart.
+
+@8088.7
+I've met a worthy rival.
+
+@8090
+Phew, you almost had me there.
+
+@8090.1
+You're better than I thought.
+
+@8090.2
+Next time I'll go all out.
+
+@8090.3
+You're a tough one.
+
+@8090.4
+I managed a draw somehow.
+
+@8090.5
+Phew, that was close.
+
+@8090.6
+I'll let it be a draw today.
+
+@8090.7
+I underestimated you a bit.
+
+@8091
+A draw... am I getting old, eh?
+
+@8091.1
+A bit longer and I might have lost.
+
+@8091.2
+At least I didn't make a fool of myself.
+
+@8091.3
+Fight me again next time.
+
+@8091.4
+It was all I could do to dodge.
+
+@8091.5
+A draw was all my strength could manage.
+
+@8091.6
+Next time will be different.
+
+@8091.7
+Next time, we settle it properly.
+
+@8093
+Nothing left for me to do. Seize them!
+
+@8093.1
+I wasn't needed.
+
+@8093.2
+No need for me to fight. Got you!
+
+@8093.3
+You're not fit to challenge me to a duel.
+
+@8093.4
+What a weakling! Grab 'em.
+
+@8093.5
+It seems I'm not needed. Seize them.
+
+@8093.6
+Beaten by mere men? All talk, that one.
+
+@8093.7
+I didn't even need to fight. Seize them!
+
+@8096
+Forgive me. It's the law of battle.
+
+@8096.1
+W-what have I done!
+
+@8097
+Ugh, I can't fight anymore...
+
+@8097.1
+N-no, I've killed them!
+
+@8099
+Darling... I'll follow you right away.
+
+@8099.1
+My wife... I've killed my wife...
+
+@8100
+Having killed my husband, I cannot go on living.
+
+@8100.1
+I've killed my own wife... I want to tear this sinful body apart!
+
+@8101
+{020264}, slain! I'll not forget your name.
+
+@8101.1
+I've killed {020264}. Such is the fate of battle.
+
+@8101.2
+I took {020264}'s head. Sleep in peace.
+
+@8101.3
+I've slain {020264}. A fine fight, for an enemy.
+
+@8101.4
+I got {020264}! I surprised myself.
+
+@8101.5
+{020264} has fallen by my hand. Rest in peace.
+
+@8101.6
+{020264} is down. All bark, no bite.
+
+@8101.7
+I've slain {020264}! Now you know my strength!
+
+@8102
+Beasts seem to be running wild nearby. If this keeps up, the residents will be in danger.
+
+@8102.1
+Sounds like beasts are on the loose nearby. The residents will be in danger at this rate!
+
+@8103
+Looks like a suspicious character has slipped into the fort. I'll catch the bastard myself.
+
+@8103.1
+Seems some suspicious person has crept into the fort. I'll catch them for you!
+
+@8104
+{020164} volunteers for Patrol duty. Leave it to them?
+
+@8105
+Heh, I'm itching for this.
+
+@8105.1
+Leave it to me.
+
+@8106
+I'll talk to {020264} about joining us.
+
+@8106.1
+Maybe I'll ask {020264} to join us.
+
+@8107
+{020164} offers to Recruit {020264}. Leave it to them?
+
+@8108
+Please, leave it to me.
+
+@8108.1
+Just leave it to me.
+
+@8109
+To secure more food, I'd like to build fields.
+
+@8109.1
+Shouldn't we build more fields to increase our food?
+
+@8110
+{020164} offers to build Fields. Leave it to them?
+
+@8111
+To secure more food, I'd like to build a fishery.
+
+@8112
+{020164} offers to build a Fishery. Leave it to them?
+
+@8113
+To secure more gold, I'd like to build a market.
+
+@8113.1
+Why not build a market to boost our gold reserves?
+
+@8114
+{020164} offers to build a Market. Leave it to them?
+
+@8115
+To draw more people to this fort, I'd like to add more taverns.
+
+@8115.1
+To draw people to this fort, why not build a tavern?
+
+@8116
+{020164} offers to build a Tavern. Leave it to them?
+
+@8117
+To draw more people to this fort, I'd like to add more bazaars.
+
+@8117.1
+To draw people to this fort, why not build a bazaar?
+
+@8118
+{020164} offers to build a Bazaar. Leave it to them?
+
+@8119
+How about building barracks to strengthen our men?
+
+@8119.1
+Why not build barracks to strengthen our men?
+
+@8120
+{020164} offers to build Barracks. Leave it to them?
+
+@8121
+To keep training running smoothly, how about a drill yard?
+
+@8121.1
+To keep training running smoothly, why not build a drill yard?
+
+@8122
+{020164} offers to build a Drill Yard. Leave it to them?
+
+@8123
+To guard against outside enemies, how about an outpost?
+
+@8123.1
+To guard against outside enemies, why not build an outpost?
+
+@8124
+{020164} offers to build an Outpost. Leave it to them?
+
+@8125
+To make more arms, how about building a smithy?
+
+@8125.1
+To make more arms, why not build a smithy?
+
+@8126
+{020164} offers to build a Smithy. Leave it to them?
+
+@8127
+To build up our horses, how about a pasture?
+
+@8127.1
+To build up our horses, why not build a pasture?
+
+@8128
+{020164} offers to build a Pasture. Leave it to them?
+
+@8129
+To build up our ships, how about a shipyard?
+
+@8129.1
+To build up our ships, why not build a shipyard?
+
+@8130
+{020164} offers to build a Shipyard. Leave it to them?
+
+@8131
+To build up our charms, how about a temple?
+
+@8132
+{020164} offers to build a Temple. Leave it to them?
+
+@8133
+How about a clinic for those who suffer from sickness or injury?
+
+@8134
+{020164} offers to build a Clinic. Leave it to them?
+
+@8135
+I figure I'll set some traps in case the enemy attacks.
+
+@8136
+{020164} offers to set Traps. Leave it to them?
+
+@8137
+My talents are wasted in this job. Put me to work at the %s, eh?
+
+@8137.1
+I can't show what I can do in this job. I'd like to work at the %s.
+
+@8137.2
+This job's a bore. Won't you let me work at the %s?
+
+@8137.3
+I'm no good at this job. Please let me work at the %s.
+
+@8137.4
+This job isn't my strong suit. I'd like to work at the %s, if I may.
+
+@8137.5
+This post does not let me use my abilities. I'd like to work at the %s.
+
+@8137.6
+This job ain't for me. Let me work at the %s, huh?
+
+@8137.7
+I can't do my best in this job. Could I work at the %s?
+
+@8138
+{020164} asks to Work at the %s. Leave it to them?
+
+@8139
+I'll do my best!
+
+@8139.1
+Right, let's get to it.
+
+@8139.2
+I'll work harder than ever.
+
+@8140
+I'm thinking of going hunting to bring back food.
+
+@8141
+{020164} offers to go on a Hunt. Leave it to them?
+
+@8142
+Then I'll be off.
+
+@8143
+Why not ask {020264} to help us out with goods?
+
+@8144
+{020164} offers to go as envoy to {020264} to Demand goods. Leave it to them?
+
+@8145
+I'll be sure to bring back a deal.
+
+@8146
+To keep Gao Qiu in check, how about allying with {020264}?
+
+@8147
+{020164} offers to go as envoy to Ally with {020264}. Leave it to them?
+
+@8148
+How about visiting {020264} to deepen our friendship?
+
+@8149
+{020164} offers to go as envoy on a Goodwill visit to {020264}. Leave it to them?
+
+@8150
+I figure I'll sneak into {020b64} and swipe some goods.
+
+@8151
+{020164} offers a Theft plot against {020b64}. Leave it to them?
+
+@8152
+Reckon I'll pop over and slip some drugged wine to the outlaws at {020b64}.
+
+@8153
+{020164} offers a Drug Wine plot against {020b64}. Leave it to them?
+
+@8154
+I'd like to go rescue a comrade held prisoner in {020b64}.
+
+@8155
+{020164} offers a Rescue plot at {020b64}. Leave it to them?
+
+@8156
+I'll get them out, you can count on it.
+
+@8157
+Some folks still seem to bear grudges.\pLet's hold a feast and bring everyone closer.
+
+@8157.1
+Some of us still hold grudges, you know. Let's hold a feast and bond with everyone!
+
+@8158
+{020164} offers to hold a Feast. Hold the Feast?
+
+@8159
+Then I'll start preparing at once.
+
+@8159.1
+Then I'll start preparing right away.
+
+@8160
+The residents still seem unhappy. How about handing out food?
+
+@8160.1
+The residents still don't seem content, do they? Why not give them some food?
+
+@8161
+{020164} offers to stockpile food. Go ahead?
+
+@8162
+{020b64} is about to run out of gold and food.\pLet's have goods sent from other forts at once.
+
+@8162.1
+{020b64} is nearly out of gold and food, you know.\pLet's have goods sent from other forts at once!
+
+@8163
+{020b64} is about to run out of gold and food.\pLet's send goods from here right away.
+
+@8163.1
+{020b64} is nearly out of gold and food, you know.\pLet's send them goods from here right away!
+
+@8164
+{020164} offers to transport goods. Go ahead?
+
+@8165
+I've had a good time playing. A nice change of pace.\pI think I'll get back to work now.
+
+@8165.1
+I'm all played out. I guess it's time to get back to work.
+
+@8166
+{020164} seems to want to work. Is that all right?
+
+@8167
+Then I'll work at the %s for now.
+
+@8167.1
+Then I'll go work at the %s for now.
+

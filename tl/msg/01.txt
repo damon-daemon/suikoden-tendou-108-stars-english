@@ -1,0 +1,1857 @@
+@1001
+Hard labor like this is rough on an old man, eh?
+
+@1001.1
+Oh, fine. If I must.
+
+@1001.2
+Working us hard is the only thing you're good at.
+
+@1001.3
+Ugh, all right, all right.
+
+@1001.4
+Do I really have to work?
+
+@1001.5
+These terms are unacceptable to me.
+
+@1001.6
+Pay me and I'll work.
+
+@1001.7
+Looking after animals? Not for me!
+
+@1003
+Respect your elders, eh?
+
+@1003.1
+I'm worn out and you don't care at all, do you?
+
+@1003.2
+Can't you tell I'm tired?
+
+@1003.3
+Guess I'll slave away like a cart horse.
+
+@1003.4
+I'll drop dead without a rest!
+
+@1003.5
+If that is an order, I will take it, but...
+
+@1003.6
+Let me rest a bit, will you?
+
+@1003.7
+I'd like a little time off, please.
+
+@1004
+I fear my time is drawing near.
+
+@1004.1
+You sure work people hard.
+
+@1004.2
+Would a day off kill you? Miser!
+
+@1004.3
+A man needs rest too.
+
+@1004.4
+What if I die of overwork?
+
+@1004.5
+I am honestly exhausted.
+
+@1004.6
+Work people this hard and you'll lose their trust.
+
+@1004.7
+Forget the horses, I'm worried about me.
+
+@1006
+Oh, look at the horses run.
+
+@1006.1
+Hope I don't get kicked by a horse.
+
+@1006.2
+The horses' coats are lovely.
+
+@1006.3
+Horses run so beautifully.
+
+@1006.4
+A fine horse.
+
+@1007
+Such a pretty horse...
+
+@1007.1
+I like this horse a lot.
+
+@1007.2
+I think the horses and I will get along.
+
+@1007.3
+I'd like to ride one.
+
+@1007.4
+The horses' coats are lovely.
+
+@1007.5
+This horse looks promising.
+
+@1007.6
+A horse is a man's friend.
+
+@1008
+The horse's eyes are so clear.
+
+@1008.1
+Me and the horse, we understand each other!
+
+@1008.2
+Horses have kind eyes.
+
+@1008.3
+I can feel what the horse feels.
+
+@1008.4
+Even a horse can tell how you feel.
+
+@1009
+Horses are gentle animals.
+
+@1009.1
+Horses are gentle.
+
+@1009.2
+Truth is, horses are gentle.
+
+@1009.3
+Horses are delicate creatures. Like me.
+
+@1009.4
+Horses are delicate creatures.
+
+@1009.5
+Seems horses understand human talk too.
+
+@1010
+Horses have all sorts of jobs.
+
+@1010.1
+Horses have all sorts of jobs, you know.
+
+@1010.2
+A timid horse is no good as a warhorse.
+
+@1010.3
+Horses are used for many things.
+
+@1010.4
+There are all kinds of horses.
+
+@1010.5
+Horses have many uses.
+
+@1011
+Oh, a foal! So cute!
+
+@1011.1
+Wow, a foal!
+
+@1011.2
+A foal! Grow big, little one.
+
+@1011.3
+A foal! Let's feed it.
+
+@1012
+Leave this job to me.
+
+@1012.1
+Hillmen should be good at this job.
+
+@1012.2
+You'd better give this job to a Hillman.
+
+@1012.3
+A Hillman would do this job more efficiently.
+
+@1012.4
+This job suits a Hillman.
+
+@1013
+Newborn foals are so cute.
+
+@1013.1
+A newborn foal, how cute!
+
+@1013.2
+Newborn foals are cute.
+
+@1013.3
+Is this horse any use, I wonder?
+
+@1013.4
+I hope it's a useful horse.
+
+@1014
+I hate making horses tools of war.
+
+@1014.1
+Horses are living things too. Let's treat them well.
+
+@1014.2
+Horses are lucky. They don't wage wars.
+
+@1015
+The pasture is so peaceful.
+
+@1015.1
+Mother and foal get along so well.
+
+@1015.2
+Tending horses is hard work!
+
+@1015.3
+I hear horses neighing.
+
+@1015.4
+There are wild horses here.
+
+@1016
+I want to ride a horse too.
+
+@1016.1
+I'd like to try riding a horse too.
+
+@1016.2
+I'd like to ride a fine horse too.
+
+@1016.3
+You have to be careful tending horses.
+
+@1016.4
+Time to carry the feed buckets.
+
+@1016.5
+Let's feed the horses.
+
+@1017
+I like white horses.
+
+@1017.1
+Black horses are cool.
+
+@1017.2
+Nothing but horses every day.
+
+@1017.3
+I'm getting used to handling horses.
+
+@1017.4
+I'll tame that wild horse, just watch.
+
+@1017.5
+Taming a wild horse is no small job.
+
+@1018
+The work is hard, but it's fun.
+
+@1018.1
+Pasture work is rewarding.
+
+@1018.2
+Pasture work is fun.
+
+@1018.3
+Let's get the work done briskly.
+
+@1018.4
+Think I'll have a drink while I work.
+
+@1018.5
+Mornings start early at the pasture.
+
+@1019
+The pasture is so big!
+
+@1019.1
+Work like this isn't bad once in a while.
+
+@1019.2
+I give my all to any job.
+
+@1019.3
+Pasture work is tough.
+
+@1019.4
+Getting up early is hard.
+
+@1019.5
+I don't mind working at a pasture.
+
+@1019.6
+Pasture work goes late into the night.
+
+@1020
+Morning already? Still sleepy...
+
+@1020.1
+The animals' cries wake me every morning.
+
+@1020.2
+There are cows and goats here too.
+
+@1020.3
+There are pigs and dogs as well.
+
+@1020.4
+The roosters are crowing the dawn.
+
+@1021
+I do love horses.
+
+@1021.1
+Blue sky, green meadow... nice.
+
+@1021.2
+I wonder if grass tastes good.
+
+@1021.3
+Dealing with horses takes patience.
+
+@1021.4
+Guess I'll take it slow with the horses.
+
+@1022
+Are the horses here happy, I wonder?
+
+@1022.1
+Are the horses here happy?
+
+@1022.2
+Truth is, horses want to run free, don't they?
+
+@1022.3
+A runaway horse kicked me!
+
+@1022.4
+What is happiness for a horse?
+
+@1022.5
+A horse got loose!
+
+@1023
+The wind blowing over the pasture feels great.
+
+@1023.1
+It soothes the soul.
+
+@1023.2
+Pasture work's not so bad.
+
+@1023.3
+I wonder if there's a great horse here.
+
+@1023.4
+I should train my eye for horses.
+
+@1024
+It feels good being at the pasture.
+
+@1024.1
+I'm run off my feet getting the horses' meals ready.
+
+@1024.2
+The animals make it lively here.
+
+@1024.3
+It's a picture-perfect view.
+
+@1024.4
+Horses sure eat a lot.
+
+@1024.5
+Eat up and grow big!
+
+@1025
+Tending horses is hard.
+
+@1025.1
+Horses are a lot of trouble, you know.
+
+@1025.2
+You talk to a horse with your heart.
+
+@1025.3
+Raising horses takes a lot of effort.
+
+@1025.4
+Training horses is hard.
+
+@1026
+I love watching horses run.
+
+@1026.1
+A horse runs so powerfully.
+
+@1026.2
+A running horse is a beautiful sight.
+
+@1026.3
+They say a great horse runs 1,000 li a day.
+
+@1027
+I'm so glad the horses like me.
+
+@1027.1
+Maybe I'm cut out for pasture work.
+
+@1027.2
+Made friends with a horse!
+
+@1027.3
+Horses are cute once they get used to you.
+
+@1027.4
+I'm confident tending horses now.
+
+@1027.5
+Leave the pasture to me.
+
+@1027.6
+I'm getting used to tending horses.
+
+@1028
+Let's go for a ride.
+
+@1028.1
+A horse's back really sways.
+
+@1028.2
+Falling off a horse is dangerous.
+
+@1028.3
+They say riding takes a knack.
+
+@1028.4
+A horse is a handy ride.
+
+@1028.5
+Maybe I'll go for a long ride.
+
+@1028.6
+They say a great general chooses a great horse.
+
+@1029
+A pasture needs horses, after all.
+
+@1029.1
+It's lonely without horses.
+
+@1029.2
+Galloping a horse feels great!
+
+@1029.3
+Horses out grazing, what a sight.
+
+@1029.4
+So many horses, what a sight.
+
+@1029.5
+Maybe I'll try a gallop.
+
+@1029.6
+The number of horses affects fighting strength.
+
+@1030
+Which horse is the fastest, I wonder?
+
+@1030.1
+I like strong horses.
+
+@1030.2
+Let's race the horses.
+
+@1030.3
+Which horse is the fastest?
+
+@1030.4
+Let's hold a horse race.
+
+@1030.5
+They say there's a tactic called chained cavalry.
+
+@1031
+Work is easy when it's sunny.
+
+@1031.1
+Work goes easier when it's sunny.
+
+@1031.2
+Horses love sunny days.
+
+@1031.3
+It's a beautiful day today.
+
+@1031.4
+Work is easier when it's clear.
+
+@1031.5
+I wonder if horses like rain.
+
+@1031.6
+A sudden shower.
+
+@1031.7
+The thunder is scaring the horses.
+
+@1031.8
+Rain means more work. I hate it.
+
+@1031.9
+The grazing land is muddy.
+
+@1031.10
+The thunder is spooking the horses.
+
+@1031.11
+The snow is turning the pasture white.
+
+@1031.12
+Only dogs are happy about snow.
+
+@1031.13
+Everything is white!
+
+@1031.14
+Brr, it's cold!
+
+@1031.15
+It's getting quite cold.
+
+@1031.16
+The snow's got the horses feeling low.
+
+@1031.17
+Looks like it'll start raining any moment.
+
+@1031.18
+What lousy weather.
+
+@1031.19
+I don't like cloudy skies. So gloomy.
+
+@1031.20
+The horses look low too.
+
+@1031.21
+The sky is pitch black.
+
+@1031.22
+The sky is covered in clouds.
+
+@1032
+Will something ever replace the horse?
+
+@1032.1
+With a charm you can run faster than a horse!
+
+@1032.2
+The north is where the best horses come from.
+
+@1032.3
+Let's make some mare's milk wine.
+
+@1032.4
+Is there a horse I can ride?
+
+@1032.5
+Horses are hard to use in hilly country.
+
+@1032.6
+Riding is an art too.
+
+@1032.7
+Whoever invented the stirrup was a genius.
+
+@1032.8
+It's not like handling a boat.
+
+@1032.9
+They say there's a famous steed called the Jade Lion.
+
+@1032.10
+Horses are used for plowing too.
+
+@1032.11
+Don't you go getting sick.
+
+@1032.12
+Tending horses offends my sense of beauty, but...
+
+@1032.13
+Horses are used in war too.
+
+@1032.14
+Cavalry is the trump card of attack.
+
+@1033
+How long have people kept horses, I wonder?
+
+@1033.1
+Sorcery doesn't work on horses.
+
+@1033.2
+They say the horses of Jin are all fine steeds.
+
+@1033.3
+Should I try giving a horse some wine?
+
+@1033.4
+I'd like to test my strength against a horse.
+
+@1033.5
+Horses are handy for hauling loads.
+
+@1033.6
+I hear there's an animal called a camel out west.
+
+@1033.7
+Time to change the horseshoes.
+
+@1033.8
+I get queasy riding a horse.
+
+@1033.9
+Watch out for horse thieves.
+
+@1033.10
+Horses are valuable property.
+
+@1033.11
+Would I get in trouble if I cut a horse open?
+
+@1033.12
+Some horses are handsome, too.
+
+@1033.13
+It's pretty high up on a horse.
+
+@1033.14
+Horse meat is tasty.
+
+@1034
+Flowers are blooming in the meadow.
+
+@1034.1
+The grass smells sweet.
+
+@1034.2
+The grass is a pretty green.
+
+@1034.3
+Spring... zzz.
+
+@1034.4
+It feels great lying in the meadow.
+
+@1034.5
+The smell of grass is so thick I could choke.
+
+@1034.6
+Thunderheads and a green meadow. Summer!
+
+@1034.7
+Blinding sun. Ah, summer.
+
+@1034.8
+Summer work is tough.
+
+@1034.9
+It's too hot today. I'm quitting work.
+
+@1034.10
+Beware of sunstroke.
+
+@1034.11
+Even standing still in summer, I'm drenched in sweat.
+
+@1034.12
+It's gotten quite cool.
+
+@1034.13
+The sun is setting over the meadow.
+
+@1034.14
+The sunset sets the meadow ablaze.
+
+@1034.15
+The grass is turning yellow.
+
+@1034.16
+It's a pleasant season now.
+
+@1034.17
+I hear insects singing.
+
+@1034.18
+All the grass has withered.
+
+@1034.19
+Do horses hate winter too?
+
+@1034.20
+Don't horses hibernate?
+
+@1034.21
+It's so cold, I might hibernate myself.
+
+@1034.22
+It's the season when animals sleep.
+
+@1034.23
+The pasture looks desolate.
+
+@1036
+My ears are going these days.
+
+@1036.1
+Ugh, what a bother.
+
+@1036.2
+No customers ever come.
+
+@1036.3
+I don't feel like working.
+
+@1036.4
+Feels like I'm working for free.
+
+@1036.5
+Will I get a reward for my work?
+
+@1036.6
+Pay me for the work I did.
+
+@1036.7
+Maybe I'll pocket the takings.
+
+@1038
+Lively places are poison for an old man.
+
+@1038.1
+I'd rather go play than mind the shop.
+
+@1038.2
+I'll leave the shop to a cat.
+
+@1038.3
+So boring. Might as well nap.
+
+@1038.4
+Any bargains today, I wonder?
+
+@1038.5
+I dozed off.
+
+@1038.6
+That's it for today. Closing up.
+
+@1038.7
+Can't work up any energy.
+
+@1039
+My body won't listen to me these days.
+
+@1039.1
+All work and no fun for me.
+
+@1039.2
+Oof... up we go.
+
+@1039.3
+There's a limit to what a man can take!
+
+@1039.4
+I'm utterly exhausted.
+
+@1039.5
+I'm not feeling well, so I'll rest.
+
+@1039.6
+If you don't give me a break, I'll sulk.
+
+@1039.7
+Everybody needs a break now and then.
+
+@1041
+Trade is my reason for living.
+
+@1041.1
+Welcome!
+
+@1041.2
+Yes, yes. Coming!
+
+@1041.3
+What'll it be, friend?
+
+@1041.4
+Trading is fun.
+
+@1041.5
+Buying or not? Make up your mind!
+
+@1041.6
+Selling things is quite fun.
+
+@1042
+What can I get you?
+
+@1042.1
+Let's see, how much was this?
+
+@1042.2
+Hey you, come take a look!
+
+@1042.3
+Figuring prices is a pain.
+
+@1042.4
+Cheap, cheap, cheap!
+
+@1042.5
+Welcome, welcome!
+
+@1042.6
+You want this? Take it.
+
+@1042.7
+I can't remember the prices.
+
+@1043
+I'm good with numbers.
+
+@1043.1
+Um, how much change was it?
+
+@1043.2
+Don't buy so much at once, it confuses me.
+
+@1043.3
+I can't count without my fingers.
+
+@1043.4
+Maybe this job suits me.
+
+@1043.5
+Counting money is hard.
+
+@1043.6
+Tell me which one you want.
+
+@1043.7
+So much stock. What a pain.
+
+@1044
+Leave the trading to the Traders.
+
+@1044.1
+I'll throw in a freebie!
+
+@1044.2
+I like you, so I'll throw in a freebie.
+
+@1044.3
+Oh no, I forgot to take the customer's money!
+
+@1044.4
+Today's sales are... let's see.
+
+@1044.5
+They say a merchant lives on his good name.
+
+@1044.6
+Just looking? Then off you go!
+
+@1044.7
+Doing business is hard.
+
+@1045
+Where people gather, the market thrives.
+
+@1045.1
+Watch out for pickpockets and snatchers.
+
+@1045.2
+The streets are lively.
+
+@1045.3
+A fight! A fight!
+
+@1045.4
+The market is crowded. It's hard going.
+
+@1045.5
+The market's packed. Hard to walk.
+
+@1045.6
+The market is always crowded.
+
+@1046
+Quality control is part of the job.
+
+@1046.1
+Gotta be nice to the customers.
+
+@1046.2
+Be nice to nasty customers too? No way.
+
+@1046.3
+Hey, come on in!
+
+@1046.4
+Oh, a customer!
+
+@1046.5
+Let's watch our manners.
+
+@1046.6
+I like you. Take this too.
+
+@1046.7
+Dealing with customers takes care.
+
+@1047
+Business is booming, booming! Ah, so busy.
+
+@1047.1
+What this shop sells is my smile.
+
+@1047.2
+I'm this shop's poster girl.
+
+@1047.3
+Time to sweep the shop.
+
+@1047.4
+The finest goods in this shop? My smile.
+
+@1047.5
+If you want something, just say so.
+
+@1047.6
+Cleanliness comes first in the shop.
+
+@1048
+Money rules the world.
+
+@1048.1
+Money isn't everything.
+
+@1048.2
+I don't want to be a money-grubber.
+
+@1048.3
+I'm not interested in money.
+
+@1048.4
+Money matters after all.
+
+@1048.5
+Still, we're stuck without money.
+
+@1048.6
+Having money does come in handy.
+
+@1048.7
+Making money's not my hobby, but...
+
+@1049
+Every day is a lesson in trade.
+
+@1049.1
+Hey there, handsome, why not drop in?
+
+@1049.2
+The market has everything!
+
+@1049.3
+No window-shoppers!
+
+@1049.4
+Buy, buy, buy!
+
+@1049.5
+Busy, but fulfilling.
+
+@1049.6
+I'm no good with customers.
+
+@1049.7
+I've gotten good with the abacus.
+
+@1050
+How about some rare spices?
+
+@1050.1
+How about fresh-picked vegetables?
+
+@1050.2
+Hot steamed buns here!
+
+@1050.3
+Anyone want melons?
+
+@1050.4
+This carrying pole is pretty heavy.
+
+@1050.5
+How about some tangerines?
+
+@1050.6
+Anyone want chicken?
+
+@1050.7
+Fresh fish, fresh fish!
+
+@1051
+I'll cut you a deal, sir.
+
+@1051.1
+This job makes you calculating.
+
+@1051.2
+Trading is a piece of cake.
+
+@1051.3
+Thanks for buying!
+
+@1051.4
+Thanks, come again.
+
+@1051.5
+Thank you for your patronage.
+
+@1051.6
+Come again!
+
+@1051.7
+I catch myself weighing everything by profit and loss.
+
+@1052
+Leave the market work to me.
+
+@1052.1
+Traders seem good at market work.
+
+@1052.2
+Let a Trader do the market work.
+
+@1052.3
+They say Traders are good at market work.
+
+@1052.4
+Nothing beats a Trader for market work.
+
+@1052.5
+It would be best to put a Trader to work at the market.
+
+@1052.6
+Let's put a Trader to work at the market.
+
+@1052.7
+It seems a Trader works best at the market.
+
+@1053
+Make too much and they'll hate you.
+
+@1053.1
+So much money. Oh, I'm so happy!
+
+@1053.2
+Money isn't all there is to life.
+
+@1053.3
+Money's for spending. I never keep it overnight!
+
+@1053.4
+I do want money, after all.
+
+@1053.5
+Get money in hand and a man turns petty.
+
+@1053.6
+Money won't blind me.
+
+@1053.7
+Give men money and they all change.
+
+@1054
+I'm proud of my wide selection.
+
+@1054.1
+Nobody's come all day.
+
+@1054.2
+No customers today.
+
+@1054.3
+Minding the shop is boring.
+
+@1054.4
+So bored...
+
+@1054.5
+There isn't a single customer in the shop.
+
+@1054.6
+No customers. Might as well drink and go to sleep.
+
+@1054.7
+It irritates me when no customers come.
+
+@1055
+I'll become the greatest merchant in Song!
+
+@1055.1
+I've learned how to draw customers in.
+
+@1055.2
+Trading is fun once you're used to it.
+
+@1055.3
+There's more to trade than meets the eye.
+
+@1055.4
+Could I make it as a merchant?
+
+@1055.5
+Trade jargon is hard.
+
+@1055.6
+Guess I'll play at being a merchant.
+
+@1055.7
+Everything's worth trying once.
+
+@1057
+I've got the knack of trade now!
+
+@1057.1
+Trading has become fun!
+
+@1057.2
+I've got the knack of trading.
+
+@1057.3
+Trading is fun!
+
+@1057.4
+I've learned how a merchant should be.
+
+@1057.5
+I'm getting confident as a merchant.
+
+@1057.6
+I'm proud to be a merchant now.
+
+@1057.7
+Looks like I'm becoming a real merchant.
+
+@1059
+There's nothing an old man like me can do.
+
+@1059.1
+I'm unhappy with how I'm treated now.
+
+@1059.2
+Honestly, I can't be bothered.
+
+@1059.3
+I still don't trust you, Brother.
+
+@1059.4
+I'm being worked to the bone.
+
+@1059.5
+Please think about me too.
+
+@1059.6
+Treat me a little better, will you?
+
+@1059.7
+I want pay for the work I do.
+
+@1061
+Don't pick on an old man.
+
+@1061.1
+I'm too tired to get on the stage.
+
+@1061.2
+I'm worn out, you know.
+
+@1061.3
+Zzz...
+
+@1061.4
+My whole body aches.
+
+@1061.5
+I can't go on.
+
+@1061.6
+Give me a rest already.
+
+@1061.7
+When I'm tired, I can't concentrate on work.
+
+@1062
+Are you trying to kill an old man?
+
+@1062.1
+Dance practice has me worn out.
+
+@1062.2
+Am I just getting old?
+
+@1062.3
+I can't move anymore!
+
+@1062.4
+I'm wiped out.
+
+@1062.5
+Please, have mercy.
+
+@1062.6
+My body won't do what I tell it.
+
+@1062.7
+I'm done for. Zzz...
+
+@1064
+Looks like my big moment has come.
+
+@1064.1
+Looks like it's my turn.
+
+@1064.2
+Allow me to present my dance.
+
+@1064.3
+Come watch me dance.
+
+@1064.4
+I'm no good at standing in front of people.
+
+@1064.5
+Thank you all for coming today.
+
+@1064.6
+I have to show off my act?
+
+@1064.7
+It's hard to entertain people.
+
+@1065
+Enjoy my dance to the fullest.
+
+@1065.1
+A true Player entertains the crowd.
+
+@1065.2
+Let me present my song.
+
+@1065.3
+Listen to my song, will you?
+
+@1065.4
+Come watch me dance!
+
+@1065.5
+I get stage fright in front of people.
+
+@1065.6
+Step right up, step right up!
+
+@1065.7
+I'm the bazaar's bouncer.
+
+@1065.8
+I'll run things backstage.
+
+@1066
+Tips, please!
+
+@1066.1
+The path of the arts is harsh.
+
+@1066.2
+A crash course won't cut it, huh?
+
+@1066.3
+Why do customers run off when I dance?
+
+@1066.4
+I'm just backstage muscle.
+
+@1066.5
+I'm so nervous my stomach hurts.
+
+@1066.6
+Folks, if you've a moment to spare, step right up!
+
+@1066.7
+I'll stick to backstage.
+
+@1067
+Customers who don't tip are the worst.
+
+@1067.1
+There are all kinds of acts, you know.
+
+@1067.2
+I'm the lead? I'll d-do my best.
+
+@1067.3
+Why am I stuck with a bit part?
+
+@1067.4
+Rowdy customers get thrown out.
+
+@1067.5
+Everyone, please be quiet.
+
+@1067.6
+Leave the barker's patter to me.
+
+@1067.7
+I'd rather be in the audience than work here.
+
+@1067.8
+Common folk are starved for entertainment.
+
+@1068
+I'm the star here.
+
+@1068.1
+The crowd's reaction is so-so.
+
+@1068.2
+Someday I'll be the star.
+
+@1068.3
+Well, time to give it a go.
+
+@1068.4
+Everyone looks like they're having fun.
+
+@1068.5
+Just the opening act, huh...
+
+@1068.6
+Please enjoy our many acts to your heart's content.
+
+@1068.7
+The bazaar draws a good crowd.
+
+@1068.8
+The bazaar is packed.
+
+@1069
+My makeup isn't taking well.
+
+@1069.1
+Behold the beast leaping through the ring of fire!
+
+@1069.2
+I'm so happy to wear pretty clothes.
+
+@1069.3
+Fine, I'm just a stagehand.
+
+@1069.4
+I forgot my lines.
+
+@1069.5
+Running errands keeps me busy.
+
+@1069.6
+The play was a great success.
+
+@1069.7
+What a crowd.
+
+@1069.8
+The applause is thunderous.
+
+@1070
+Let's party, party!
+
+@1070.1
+Nothing starts without me.
+
+@1070.2
+Behold the act of a master.
+
+@1070.3
+I can't stand stuck-up showgirls.
+
+@1070.4
+I'll show you my splendid dance.
+
+@1070.5
+Let's bad-mouth Gao Qiu and liven things up!
+
+@1070.6
+I've got no act fit to show anyone.
+
+@1070.7
+Step right up, come and see!
+
+@1070.8
+Guess I'll tell a story from Romance of the Three Kingdoms.
+
+@1070.9
+Think I'll tell a Three Kingdoms tale.
+
+@1071
+Everyone's spellbound by my dance.
+
+@1071.1
+I'd like thunderous applause.
+
+@1071.2
+I got a cramp in my leg from dance practice.
+
+@1071.3
+Rehearsing a play is tiring.
+
+@1071.4
+I can't memorize my lines.
+
+@1071.5
+The bazaar makes good money.
+
+@1071.6
+The customers drop their money here.
+
+@1071.7
+Packed until dawn!
+
+@1071.8
+The night is still young.
+
+@1072
+Even I am entranced by my own dance.
+
+@1072.1
+I'm proud of my act.
+
+@1072.2
+Hey, handsome, want some fun?
+
+@1072.3
+Hey, handsome, I'll give you a discount.
+
+@1072.4
+Next time I'd like to come as a customer.
+
+@1072.5
+How about rice cakes, sweet wine, or meat buns?
+
+@1072.6
+How about a meat bun, sir?
+
+@1072.7
+This is an honest place.
+
+@1072.8
+Plays, gambling, we've got it all!
+
+@1073
+Leave the bazaar work to me, a Player.
+
+@1073.1
+I'm good at bazaar work.
+
+@1073.2
+Players seem good at bazaar work.
+
+@1073.3
+You should put a Player to work at the bazaar.
+
+@1073.4
+Players are the ones good at bazaar work.
+
+@1073.5
+Nothing beats a Player for bazaar work.
+
+@1073.6
+Players come alive when they work the bazaar.
+
+@1073.7
+The bazaar belongs to the Players.
+
+@1073.8
+This is the Players' stage.
+
+@1075
+A Player never stops learning.
+
+@1075.1
+Lately performing has become fun.
+
+@1075.2
+Looks like I've got talent as a Player.
+
+@1075.3
+My act's pretty good, isn't it?
+
+@1075.4
+The path of the arts probably has no end.
+
+@1075.5
+I'm getting confident in my act.
+
+@1075.6
+I'm proud to be a Player now!
+
+@1075.7
+There's always more to learn in this art.
+
+@1077
+I'm past being of any use.
+
+@1077.1
+Temples are dim and creepy.
+
+@1077.2
+I'm just not in the mood.
+
+@1077.3
+I don't want to work much.
+
+@1077.4
+You always work us to the bone, honestly.
+
+@1077.5
+Ow... a sudden headache. Just kidding.
+
+@1077.6
+Pay me what I'm owed.
+
+@1077.7
+Guess I'll just go through the motions.
+
+@1079
+Bullying an old man...
+
+@1079.1
+Working a tired woman like this. How cruel.
+
+@1079.2
+Why not show some care for people now and then?
+
+@1079.3
+I'm totally drained.
+
+@1079.4
+Maybe I should run away.
+
+@1079.5
+Can't you tell people are tired?
+
+@1079.6
+Ah, enough, I quit!
+
+@1079.7
+I'm too tired to get any work done.
+
+@1080
+I'm so tired my hands shake.
+
+@1080.1
+You don't care how tired people are.
+
+@1080.2
+Give me a day off now and then.
+
+@1080.3
+I want a break.
+
+@1080.4
+Sleepy, sluggish, tired.
+
+@1080.5
+A tired worker is a poor worker.
+
+@1080.6
+I won't follow an unreasonable order.
+
+@1080.7
+I've worked enough.
+
+@1082
+It's calming here.
+
+@1082.1
+The work here is different from what I'm used to.
+
+@1082.2
+This is rather fussy work.
+
+@1082.3
+Making charms is boring.
+
+@1082.4
+Making charms takes patience.
+
+@1082.5
+What a tedious job.
+
+@1082.6
+You chant a spell to use a charm.
+
+@1083
+This is work I'm good at.
+
+@1083.1
+Taoists seem good at Temple work.
+
+@1083.2
+Taoists should work at the Temple.
+
+@1083.3
+Taoists seem to like working at the Temple.
+
+@1083.4
+Temple work really does suit a Taoist.
+
+@1083.5
+A Taoist will surely show his skill at Temple work.
+
+@1083.6
+At the Temple, let the Taoists do the work.
+
+@1083.7
+Taoists seem good at Temple work.
+
+@1084
+It may seem eerie to others.
+
+@1084.1
+This building looks like it has a dark past.
+
+@1084.2
+I don't like the atmosphere.
+
+@1084.3
+A Temple is just a building, after all.
+
+@1084.4
+Feels like something's going to jump out.
+
+@1084.5
+Let's sweep and purify the floor.
+
+@1084.6
+Places like this really aren't for me.
+
+@1084.7
+I don't come here much usually.
+
+@1085
+The more charms we gather, the better.
+
+@1085.1
+What am I supposed to do here?
+
+@1085.2
+Will a charm I make even work?
+
+@1085.3
+These charms will surely come in handy.
+
+@1085.4
+Oops, I tore a charm.
+
+@1085.5
+Let's make the charms with care.
+
+@1085.6
+Will charms like these do any good?
+
+@1085.7
+Time to put my heart into charm-making.
+
+@1086
+The more charms, the stronger the effect.
+
+@1086.1
+With so many, charms stop feeling special.
+
+@1086.2
+What are charms, anyway?
+
+@1086.3
+A charm looks like plain paper to me.
+
+@1086.4
+Every charm is handmade, one by one.
+
+@1086.5
+I don't know much about charms.
+
+@1086.6
+What exactly is a charm?
+
+@1087
+I must train harder.
+
+@1087.1
+Why are Taoists all men?
+
+@1087.2
+Making charms is such a tedious job.
+
+@1087.3
+Taoist masters are amazing.
+
+@1087.4
+Making charms is part of the job, I guess.
+
+@1087.5
+I do any job properly.
+
+@1087.6
+Dreary work.
+
+@1087.7
+It's different from other jobs.
+
+@1088
+Charms are essential to sorcery.
+
+@1088.1
+The Temple is dim.
+
+@1088.2
+Bats are flying...
+
+@1088.3
+The candle flame flickers.
+
+@1088.4
+Whoa, a rat ran by!
+
+@1088.5
+How to make a charm is a secret.
+
+@1088.6
+Sitting all day wears me out.
+
+@1089
+The Temple is an important place.
+
+@1089.1
+I like livelier places better.
+
+@1089.2
+Nice and quiet.
+
+@1089.3
+Not a soul around.
+
+@1089.4
+Hardly anyone comes here.
+
+@1089.5
+It's a quiet place.
+
+@1089.6
+Can't tell if anyone's here or not.
+
+@1089.7
+It's always quiet here.
+
+@1090
+Here you temper yourself.
+
+@1090.1
+Slap on a charm, slap on another...
+
+@1090.2
+The power of charms is immense.
+
+@1090.3
+Charms are mighty things.
+
+@1090.4
+I'd rather work somewhere livelier.
+
+@1090.5
+Use charms with care.
+
+@1090.6
+Making charms is monotonous work.
+
+@1090.7
+Feels like a ghost could turn up.
+
+@1091
+One should not flaunt one's powers.
+
+@1091.1
+Sorcerers are so cool!
+
+@1091.2
+With a charm, even I can cast sorcery.
+
+@1091.3
+With charms, maybe we could win a war.
+
+@1091.4
+Begone, evil spirits. Just kidding.
+
+@1091.5
+You shouldn't rely only on charms.
+
+@1091.6
+I trust my own strength over charms.
+
+@1091.7
+With a charm, anyone can cast sorcery.
+
+@1093
+Don't let it go to your head.
+
+@1093.1
+Is someone like me really fit to be a Taoist?
+
+@1093.2
+Who'd have thought I'd rise this high?
+
+@1093.3
+Hey, I'm pretty amazing!
+
+@1093.4
+The road to immortality is long.
+
+@1093.5
+Looks like my daily training has paid off.
+
+@1093.6
+Just more proof of my genius.
+
+@1093.7
+This is the fruit of my training.
+

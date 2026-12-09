@@ -1,0 +1,79 @@
+WAR:800dec68	%s was killed
+WAR:800dec7c	%s was badly hurt\nand taken prisoner
+WAR:800deca0	%s was taken prisoner
+WAR:800decb8	%s was badly hurt\nand knocked out
+WAR:800decd8	%s was freed from prison
+WAR:800decf4	Found an item!
+WAR:800ded0c	Got %s!
+WAR:800ded20	Got %s
+WAR:800ded30	The camp is burning!
+WAR:800ded44	The base is burning!
+WAR:800ded58	Prisoners
+WAR:800ded64	%s joined\n%s's band
+WAR:800ded80	%s wandered off\nto parts unknown
+WAR:800deda4	%s was thrown into\n%s's jail
+WAR:800dedc4	%s was executed
+WAR:800dedf0	Thanks to %s's care,\n%s fully recovered
+WAR:800dee18	%s was fooled\nby %s
+WAR:800dee30	%s was not fooled\nby %s
+WAR:800dee50	%s dozed off while\nlistening to %s's\nsmooth talk
+WAR:800dee84	%s was taken in by\n%s's glib talk\nand became confused
+WAR:800deeac	%s was yelled at by\n%s and snapped out of it
+WAR:800deed4	%s shrugged off\n%s's shouting
+WAR:800deefc	%s's ring entrance\nraised %s's morale
+WAR:800def24	%s's ring entrance\nwas lost on %s
+WAR:800def4c	%s retreated\non his own
+WAR:800def6c	%s started a\nfeast on his own
+WAR:800def90	%s is still\nfeasting
+WAR:800defb0	%s drank too much\nand got blind drunk
+WAR:800defdc	%s called off the feast\nand returned to the fight
+WAR:800df004	%s fell asleep
+WAR:800df024	%s is still asleep
+WAR:800df040	%s finally woke up
+WAR:800df060	Enemy attack!\nChoose a defense\nfor %s
+WAR:800df088	Counter needs Skill 80+\nand Body 10
+WAR:800df0cc	Evade needs Skill 80+\nand Body 5
+WAR:800df14c	%s's %s\nroared through the air!
+WAR:800df17c	%s's %s\nblocked every attack!
+WAR:800df1a0	%s fell into confusion
+WAR:800df1bc	%s was badly hurt\nand knocked out
+WAR:800df1dc	%s was killed instantly
+WAR:800df1f0	%s used a charm\nto cast sorcery!
+WAR:800df21c	%s used a charm\nto cure illness!
+WAR:800df244	%s used a charm\nto heal wounds!
+WAR:800df26c	%s used a charm\nto gather men!
+WAR:800df298	%s used a charm\nto restore Body!
+WAR:800df2c4	%s misused a charm\nand changed the weather
+WAR:800df2f8	%s misused a charm\nand started a fire
+WAR:800df32c	%s misused a charm\nand lost all\nhis Body
+WAR:800df368	%s misused a charm\nand fell badly ill
+WAR:800df39c	%s misused a charm\nand was badly hurt
+WAR:800df3d0	%s misused a charm\nand all the outlaws\nbecame confused!
+WAR:800df414	%s misused a charm\nand became confused
+WAR:800df444	%s misused a charm\nand all the outlaws\nfell asleep!
+WAR:800df488	%s misused a charm\nand fell asleep\nagainst his will!
+WAR:800df4cc	%s misused a charm\nand all the outlaws\nstarted a feast!
+WAR:800df514	%s misused a charm\nand started a feast\nagainst his will!
+WAR:800df55c	%s misused a charm\nand roused all\nthe outlaws!
+WAR:800df5a0	The charm had no effect
+WAR:800df5f4	%s's forces attacked\n%s!
+WAR:800df614	\nWatch this battle?
+WAR:800df62c	%s took over\n%s
+WAR:800df644	%s pulled back to %s
+WAR:800df65c	base
+WAR:800df664	camp
+WAR:800df66c	%s retreated
+WAR:800df680	%s took the field
+WAR:800df694	%s sensed that traps\nare set nearby
+WAR:800df6cc	Traps seem to be\nset around here
+WAR:800df6f8	Some traps seem to\nbe set around here
+WAR:800df730	There seem to be a great many\ntraps set around here
+WAR:800df784	%d men were swept away
+WAR:800df79c	%d men were swept away!
+WAR:800df7b4	Outlaw List
+WAR:800df7c0	Status
+WAR:800df7c8	Deploy
+WAR:800df7d0	End Turn
+WAR:800df990	Place outlaws\nautomatically?
+WAR:800df9d4	%s's forces attacked\n%s!
+WAR:800df9f8	Trouble!\n%s is attacking us!

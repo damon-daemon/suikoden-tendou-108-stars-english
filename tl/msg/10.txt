@@ -1,0 +1,1734 @@
+@10001
+The men are dismissed, I tell you.
+
+@10001.1
+Dismissed the men, no trouble at all.
+
+@10001.2
+I let the men go, all done.
+
+@10001.3
+Kicked the men out on their ears!
+
+@10001.4
+I dismissed the men. No problems.
+
+@10001.5
+The men were dismissed as planned.
+
+@10001.6
+Dismissed the men. Done.
+
+@10001.7
+I have dismissed the men.
+
+@10003
+Men come in handy in a war, you know.
+
+@10003.1
+Funny, I feel a little better somehow.
+
+@10003.2
+Looks like my entourage just grew.
+
+@10003.3
+I got more men! That's great!
+
+@10003.4
+It's reassuring to have lots of men.
+
+@10003.5
+Men are handy to have around.
+
+@10003.6
+The more men, the more clout.
+
+@10003.7
+The more men, the better our odds in war.
+
+@10005
+We ought to build a few more barracks.
+
+@10005.1
+Without enough barracks, we can't draft as many as we'd like.
+
+@10005.2
+If only we had barracks, we could gather more men...
+
+@10005.3
+Our men and barracks don't add up.
+
+@10005.4
+We still don't have enough barracks.
+
+@10005.5
+With too few barracks, the draft fell short of plan.
+
+@10005.6
+To gather more men, it seems we must build more barracks.
+
+@10005.7
+Looks like we're short of barracks.
+
+@10007
+With so few people about, men are slow to gather, eh?
+
+@10007.1
+If only there were more people, gathering men would be easy.
+
+@10007.2
+Too few folks here, so men are hard to come by.
+
+@10007.3
+Hardly anyone lives here, so no men.
+
+@10007.4
+Men aren't gathering because the population is small.
+
+@10007.5
+Owing to the small population, the number of men is limited.
+
+@10007.6
+This place seems too thinly populated to raise men.
+
+@10007.7
+The population is small, so men won't gather as hoped.
+
+@10009
+If we lose this fort, we have no tomorrow. Not one step back, everyone!
+
+@10009.1
+If we lose this fort, we're finished too.
+
+@10009.2
+If we lose this fort, what will become of us?
+
+@10009.3
+Want to live, hon? Then hold this fort to the death.
+
+@10009.4
+If you wanna live, hold this fort to the death.
+
+@10009.5
+Without the fort, where would we go home to?
+
+@10009.6
+Let's defend our fort at all costs.
+
+@10009.7
+Whatever happens, we hold our fort with our own hands.
+
+@10009.8
+Lose the fort and we have no place to return to.
+
+@10012
+I'll leave the rest to my comrades.
+
+@10012.1
+We seem to be ahead, so you'd win even without an old man like me.
+
+@10012.2
+Looks like I'm not needed here.
+
+@10012.3
+I make a point of not fighting weaklings.
+
+@10012.4
+What a dull fight. I quit, I quit!
+
+@10012.5
+It looks like a win, so I'll take my leave.
+
+@10012.6
+We hold the advantage, so with your leave I'll head back ahead of you.
+
+@10012.7
+Fighting such a weak foe offends my pride.
+
+@10012.8
+Victory seems certain. No harm in leaving early.
+
+@10013
+I leave the rest to you.
+
+@10013.1
+Our victory looks settled. Well, time I went home.
+
+@10013.2
+The war seems to be ours, so I'll be off first.
+
+@10013.3
+Huh, there was no work for me after all.
+
+@10013.4
+Call me when the enemy has more bite.
+
+@10013.5
+I seem to be only in the way here.
+
+@10013.6
+We seem a bit overmanned here.
+
+@10013.7
+This is no better than bullying the weak. Distasteful.
+
+@10013.8
+Seems I'm not needed this time.
+
+@10014
+Seems there's no part for me to play.
+
+@10014.1
+You'd win even without me, I'd wager.
+
+@10014.2
+Nothing for me to do here, so I'm going home.
+
+@10014.3
+So boring. Going home to sleep.
+
+@10014.4
+This fight's no fun at all. Home to bed.
+
+@10014.5
+I seem to be a hindrance, so I'll head home first.
+
+@10014.6
+You'll win easily without me.
+
+@10014.7
+Boring fight. I'm going home.
+
+@10014.8
+I want a stronger foe. I'll pull out for today.
+
+@10017
+Don't underrate the enemy's drive. Wisest to pull out now.
+
+@10017.1
+When we're losing, let's just pull back.
+
+@10017.2
+I'll pull out for now. Just you wait!
+
+@10017.3
+I don't fight battles I can't win.
+
+@10017.4
+Oh, I just remembered an urgent errand... I must hurry home.
+
+@10017.5
+Sadly, we have no chance of winning. Let us retreat.
+
+@10017.6
+Heh, let's back off for now.
+
+@10017.7
+Fighting on is pointless. I'm retreating.
+
+@10018
+A pity, but retreat is all that's left.
+
+@10018.1
+Oh, how vexing! But I'll withdraw for today.
+
+@10018.2
+No chance of winning, looks like. While there's life, there's hope.
+
+@10018.3
+The enemy fights splendidly. I'll pull back for today.
+
+@10018.4
+I leave the rest to you. Farewell.
+
+@10018.5
+We had better rethink our plans.
+
+@10018.6
+Sadly, defeat looks certain. Bitter as it is, I'll pull back.
+
+@10018.7
+Our defeat is certain, I see... Let's pull out.
+
+@10019
+There's no shame in retreat.
+
+@10019.1
+In a losing fight, it takes courage to just retreat.
+
+@10019.2
+I'll own I'm beaten, for today.
+
+@10019.3
+You got me this time.
+
+@10019.4
+He who runs away lives to fight another day.
+
+@10019.5
+Sometimes it takes courage to flee.
+
+@10019.6
+I'll swallow today's humiliation for tomorrow's victory.
+
+@10019.7
+Nobody can win every battle.
+
+@10021
+Haven't been well lately. I'll be off first, if you'll excuse me.
+
+@10021.1
+I don't want to die yet. See you.
+
+@10021.2
+I'll swallow this shame for tomorrow's sake.
+
+@10021.3
+Looks like a lost battle. I'll come back later.
+
+@10021.4
+Ow, a sudden stomachache... Sorry, but I have to pull out.
+
+@10021.5
+Regrettably, I believe retreat is unavoidable.
+
+@10021.6
+Well fought, enemy. Farewell!
+
+@10021.7
+Retreating gracefully when losing is what the art of war demands.
+
+@10024
+Let's have a hearty drink before we go to battle.
+
+@10024.1
+A toast to victory in advance, then.
+
+@10024.2
+Come on, let's start the victory party early.
+
+@10024.3
+Who can do this sober?
+
+@10024.4
+I'd rather drink than fight a war.
+
+@10024.5
+Let's celebrate victory in advance.
+
+@10024.6
+No need for me to fight... Well, time for a drink.
+
+@10024.7
+I'll fight after a drink.
+
+@10025
+Showing an opening is part of the game.
+
+@10025.1
+It's a plan to make the enemy fret.
+
+@10025.2
+A feast'll show 'em how unruffled we are.
+
+@10025.3
+I fight wilder when I'm drunk.
+
+@10025.4
+Drunk, I'd fight like a madman, I'm sure.
+
+@10025.5
+Keeping the enemy waiting has its charm.
+
+@10025.6
+Can't fight a war without a drink.
+
+@10025.7
+One drink to get fired up.
+
+@10026
+All that tension in battle just wears a body out.
+
+@10026.1
+I like drinking better.
+
+@10026.2
+You need to unwind from the fighting too.
+
+@10026.3
+I like war, but I love drinking even more.
+
+@10026.4
+Let's drink and take our minds off it.
+
+@10026.5
+Even on a battlefield, one needs a breather.
+
+@10026.6
+Don't rush me. After a drink is soon enough.
+
+@10026.7
+The battle's outcome is clear. No need to hurry the victory.
+
+@10027
+No need to rush; the enemy won't run.
+
+@10027.1
+A grim battlefield is just where a lively feast is needed.
+
+@10027.2
+A farewell drink to this world, then.
+
+@10027.3
+If I die without a drink, I'll never rest!
+
+@10027.4
+Without a drink I'm scared stiff!
+
+@10027.5
+Let's hold a feast to soothe our frayed spirits.
+
+@10027.6
+Drinking at leisure here proves a man's nerve.
+
+@10027.7
+A feast on the battlefield? Quite the whim.
+
+@10028
+Bad weather. War's off, off, I say!
+
+@10028.1
+It's raining out, so let's hold a feast and cheer up.
+
+@10028.2
+Let's take it easy on a rainy day, at least.
+
+@10028.3
+Best thing on a rainy day is to drink and sleep.
+
+@10028.4
+On a rainy day, sit tight and drink. The enemy's feasting too, I bet.
+
+@10028.5
+Let's warm up with wine after getting chilled by the rain.
+
+@10028.6
+It's raining. Who can fight a war in this?
+
+@10028.7
+It's raining, so the enemy must still be asleep.
+
+@10028.8
+Cold today, eh? Let's warm up with a drink.
+
+@10028.9
+It's snowing and cold. I don't feel like fighting.
+
+@10028.10
+How about a snow-viewing drink?
+
+@10028.11
+Brr! I can't stand this without a drink.
+
+@10028.12
+Snowing and cold, so let's sit tight and drink.
+
+@10028.13
+Sipping wine as the snow falls has a charm words can't capture.
+
+@10028.14
+Time for some snow-viewing wine.
+
+@10028.15
+Nothing beats drinking while watching the snow.
+
+@10028.16
+Not in the mood today.
+
+@10028.17
+I like feasts better than war.
+
+@10028.18
+Can't do this sober.
+
+@10028.19
+I never let go of my wine, come what may.
+
+@10028.20
+Let's drink, raise a ruckus, and forget the war!
+
+@10028.21
+A feast now and then helps one stay calm even on the battlefield.
+
+@10028.22
+Even on a battlefield, I can't give up wine.
+
+@10028.23
+Let's show the enemy how relaxed we are.
+
+@10031
+Time to get back to the battle, eh?
+
+@10031.1
+Well then, shall we get started?
+
+@10031.2
+Well, now I've got nothing left to regret.
+
+@10031.3
+Man, did I drink! Time to start the ruckus.
+
+@10031.4
+That drink got me fired up. Let's do this!
+
+@10031.5
+It seems the time has come to return to the field.
+
+@10031.6
+I hate to leave, but the revels end here.
+
+@10031.7
+Well, I can't just keep drinking.
+
+@10032
+Well, time to get back to work.
+
+@10032.1
+Hard to say goodbye, but the feast is over.
+
+@10032.2
+Well, let's go put in some work.
+
+@10032.3
+Now I'm full of fight!
+
+@10032.4
+Guess I'll get on with the war, then.
+
+@10032.5
+The time is ripe. Sortie, now!
+
+@10032.6
+I'll swallow the enemy whole!
+
+@10032.7
+At last, it's my turn.
+
+@10033
+Now then, one more round of fighting!
+
+@10033.1
+The wine's all gone. About time to go.
+
+@10033.2
+Well, time to raise a little hell.
+
+@10033.3
+I love wine, but I love war more.
+
+@10033.4
+Switching gears. Time to fight!
+
+@10033.5
+Let us return to our real work.
+
+@10033.6
+At last, the headliner takes the stage.
+
+@10033.7
+I could die any time now with no regrets. Here we go!
+
+@10036
+Don't take an old man's pleasures away.
+
+@10036.1
+Forget about the war and make a racket!
+
+@10036.2
+I'm not satisfied yet.
+
+@10036.3
+Ah, I can't give up drinking.
+
+@10036.4
+I can't get drunk at all. Let's drink harder.
+
+@10036.5
+I haven't had nearly enough.
+
+@10036.6
+Out of wine! Bring more wine!
+
+@10036.7
+Once a feast begins, you can't stop.
+
+@10037
+Let an old man drink his wine in peace.
+
+@10037.1
+I'm having fun drinking, so don't bother me.
+
+@10037.2
+Nowhere near enough yet, hon.
+
+@10037.3
+No wine, no fighting.
+
+@10037.4
+Wine is my only pleasure.
+
+@10037.5
+Now that it's come to this, I'll drink my fill.
+
+@10037.6
+Come on, drink, drink!
+
+@10037.7
+Wine tastes special on a battlefield.
+
+@10038
+I'd be happy to drink like this forever.
+
+@10038.1
+Hey, you there, we're out of wine! Bring more, quick.
+
+@10038.2
+No snacks? Where are the snacks?
+
+@10038.3
+The more I drink, the stronger I feel!
+
+@10038.4
+I'm drowning my worries in wine.
+
+@10038.5
+Let me drink my fill, so I'll have no regrets.
+
+@10038.6
+Ooh, that hits the spot! Wine on a battlefield!
+
+@10038.7
+This may be my last drink. Let me savor it.
+
+@10041
+Hahaha, how jolly! This is such fun, eh?
+
+@10041.1
+Ugh... I may have had a bit too much.
+
+@10041.2
+What? Am I not allowed to drink? Hic.
+
+@10041.3
+Urgh, can't drink another drop... Thud, out cold.
+
+@10041.4
+I'm sleepy. Please leave me alone.
+
+@10041.5
+Ugh, urp...
+
+@10041.6
+W-wine... ugh, I'm done for.
+
+@10041.7
+Such fun... Huh? What was I doing here?
+
+@10042
+Haha, I'm good and drunk. What a fine feeling.
+
+@10042.1
+What? Do you have a problem with me?
+
+@10042.2
+I-I may be slurring my words a bit.
+
+@10042.3
+War? Never heard of it.
+
+@10042.4
+Ugh, ugh. My head hurts...
+
+@10042.5
+I seem to have had a bit too much, which isn't like me.
+
+@10042.6
+What? Who says I'm drunk?
+
+@10042.7
+Ugh, I feel sick.
+
+@10043
+Eh? Where am I? What am I doing here?
+
+@10043.1
+Ahh, what a party! Shall we head home, then?
+
+@10043.2
+Huh, what was I doing here?
+
+@10043.3
+My belly is full of wine. Can't move.
+
+@10043.4
+I-I can't drink any more...
+
+@10043.5
+I was drinking, and now I can't remember a thing.
+
+@10043.6
+Well, I've had my wine, so off to bed.
+
+@10043.7
+I-I can still drink! I'm totally fine...
+
+@10046
+I tire so easily at my age. Oof, let me sit.
+
+@10046.1
+Just let me rest a little... zzz
+
+@10046.2
+No enemies about. Time for a little rest.
+
+@10046.3
+I'm beat. I'm gonna sleep.
+
+@10046.4
+I'm so tired I can't move. Please let me rest a bit.
+
+@10046.5
+You'll win without me... zzz zzz
+
+@10046.6
+A man who can sleep on a battlefield is truly strong.
+
+@10046.7
+Tired... With no enemy near, I'll nap a bit.
+
+@10047
+When the enemy's away, the old man will doze.
+
+@10047.1
+I can't keep my eyes open. Good night.
+
+@10047.2
+I'll take a break here a while.
+
+@10047.3
+Nobody wins a fight with sleep.
+
+@10047.4
+No enemies around, so it's fine to rest a little.
+
+@10047.5
+I'm tired, so I'll rest while I can.
+
+@10047.6
+I'll rest up while there are no foes about.
+
+@10047.7
+On a battlefield, you rest when you can.
+
+@10048
+Old folks get sleepy all the time.
+
+@10048.1
+Looks like it's safe to rest now.
+
+@10048.2
+I don't care what anyone says, I'm going to sleep.
+
+@10048.3
+I can sleep anywhere... zzz
+
+@10048.4
+No enemies. Heh heh, I'll sleep here.
+
+@10048.5
+There seem to be no enemies nearby. It should be fine to rest.
+
+@10048.6
+I can't move another inch. I'm lying down.
+
+@10048.7
+I'll sleep now and build up my strength.
+
+@10051
+Time to get up, I suppose.
+
+@10051.1
+Ah, I slept so well.
+
+@10051.2
+Rested up and good as new.
+
+@10051.3
+Ah, what a refreshing wake-up.
+
+@10051.4
+I'm glad I could sleep soundly.
+
+@10051.5
+I slept very well.
+
+@10051.6
+Ahh, slept like a log. Yawwn.
+
+@10051.7
+Time to get up, I guess.
+
+@10052
+First thing after waking, a cup of tea.
+
+@10052.1
+Oh, the war is still going?
+
+@10052.2
+I wanted to sleep a little more.
+
+@10052.3
+Sheesh, I could've used more sleep.
+
+@10052.4
+I'm always foggy when I first wake up.
+
+@10052.5
+Now, how is the battle going?
+
+@10052.6
+Hope we didn't lose while I slept.
+
+@10052.7
+Now, what's become of the war?
+
+@10053
+Hm, what happened while I slept?
+
+@10053.1
+Sleeping soundly on a battlefield! I've really grown up.
+
+@10053.2
+Let's see, who's winning?
+
+@10053.3
+Sleep well, eat well, fight well. That's the secret of health.
+
+@10053.4
+Aaah, they're killing me! ...Oh, just a dream.
+
+@10053.5
+In a place like this, I couldn't sleep well.
+
+@10053.6
+I dreamed I was the star of the battle!
+
+@10053.7
+Sleeping and waking on a battlefield makes one truly strong.
+
+@10056
+...
+
+@10056.1
+Mmm... zzz...
+
+@10056.2
+Snooze...
+
+@10056.3
+Zzz... zzz...
+
+@10056.4
+Snrrk... zzz...
+
+@10056.5
+Nod nod...
+
+@10056.6
+SNORRRK! SNORRRK!
+
+@10056.7
+Mumble mumble
+
+@10057
+...Ahh, bliss, bliss... zzz
+
+@10057.1
+...Mmm, I can't eat any more... zzz
+
+@10057.2
+...Hee hee... zzz
+
+@10057.3
+...I'm stuffed... mumble mumble
+
+@10057.4
+...Sob... sob...
+
+@10057.5
+...Mutter mutter... mumble mumble
+
+@10057.6
+Zzz... Hahaha, we won... zzz
+
+@10057.7
+...Mmm, mmm...
+
+@10058
+...When I was young, you know... zzz
+
+@10058.1
+...That's it, I can't take it... mutter mutter
+
+@10058.2
+...These buns are delicious... mumble mumble
+
+@10058.3
+...I'm the hero who killed the tiger... zzz
+
+@10058.4
+...Damn, you just wait... mumble mumble
+
+@10058.5
+...Oh, Mystic Lady of the Ninth Heaven... zzz
+
+@10058.6
+...(sits up)... (flops back)... zzz
+
+@10058.7
+...Oh, it's nothing, really... zzz
+
+@10060
+Now, let me check how you're feeling.
+
+@10061
+Now then, allow me to heal your body.
+
+@10063
+Well, my body's completely back to normal!
+
+@10063.1
+Amazing, I'm all better already.
+
+@10063.2
+Healed in no time. You're really something, you know that.
+
+@10063.3
+Fixed up perfect! Thanks, Doc, as expected.
+
+@10063.4
+I feel remarkably better.
+
+@10063.5
+Fully healed. As expected of you.
+
+@10063.6
+Much obliged. I'm full of vigor again.
+
+@10063.7
+Wow, I'm completely well again!
+
+@10066
+Even your angry face is stunning, miss.
+
+@10067
+Quit the squabbling. How about a drink together?
+
+@10070
+Ah, your gallant figure. I'm entranced.
+
+@10071
+...Blush... I'm so happy.
+
+@10074
+Is that your idea of a come-on? You're still green. Come back when you've grown up.
+
+@10075
+Are you stupid? Haven't you got any better lines?
+
+@10078
+Ah, that strapping figure of yours. I'm smitten.
+
+@10079
+Come over here... Won't you have a drink with me?
+
+@10082
+Ah, it's hard being such a ladies' man.
+
+@10083
+Suddenly, who cares about the war?
+
+@10086
+I'm not a man to be swayed by a woman's charms.
+
+@10087
+A true hero is not led astray by seduction.
+
+@10089
+War only breeds hatred. Throw down your sword and end the strife.
+
+@10091
+Why wage such a heartless war? The people are suffering.
+
+@10092
+Only by ending useless fighting are you a true hero.
+
+@10094
+Hmm, that may well be sound reasoning.
+
+@10094.1
+Ah, I no longer know what is right.
+
+@10094.2
+Now that you say it, I'm starting to think so too.
+
+@10094.3
+That's oddly convincing.
+
+@10094.4
+That may be so, but...
+
+@10094.5
+What on earth is right, I wonder...
+
+@10094.6
+Was I the one in the wrong?
+
+@10094.7
+I can see your point, but...
+
+@10096
+What fussy arguments you spin. I'd rather be asleep.
+
+@10096.1
+I'm getting sleepy. It's such a boring talk.
+
+@10096.2
+I'm going to nap, so wake me when you're done.
+
+@10096.3
+Hard talk makes me sleepy...
+
+@10096.4
+All this preaching's made me sleepy all of a sudden.
+
+@10096.5
+Droning talk makes me sleepy...
+
+@10096.6
+Your talk is far too dull. Wake me when it's over. Zzz.
+
+@10096.7
+Listening to this, sleep is creeping up on me.
+
+@10098
+Don't you lecture me like you know it all.
+
+@10098.1
+Pretty talk alone won't make the world better.
+
+@10098.2
+Ha, what a fine opinion. Doesn't work on me, though.
+
+@10098.3
+I listened quietly, and you just blather on... Shut up!
+
+@10098.4
+Enough! Shut up, shut up, you moldy Confucian!
+
+@10098.5
+That's just armchair theorizing.
+
+@10098.6
+Forget theory. It's muscle that counts!
+
+@10098.7
+You moldy pedant. What would the likes of you know?
+
+@10100
+Come on, quit loafing around here and get up!
+
+@10102
+Hey, hey, get up already!
+
+@10103
+We're in the thick of a battle! This is no time for a nap!
+
+@10105
+Good grief, how unlike me!
+
+@10105.1
+Oh, sorry.
+
+@10105.2
+Huh, was I asleep?
+
+@10105.3
+Ahh, what a nap.
+
+@10105.4
+Oh, was I sleeping?
+
+@10105.5
+Ah, I've finally woken from my dream.
+
+@10105.6
+Whoa, I'm awake!
+
+@10105.7
+Whoa, you startled me.
+
+@10107
+Old men are slow to wake, you know.
+
+@10107.1
+Mmm, let me sleep a little more...
+
+@10107.2
+...zzz...
+
+@10107.3
+...snore...
+
+@10107.4
+J-just five more minutes...
+
+@10107.5
+I'll get up soon, so please wait... zzz
+
+@10107.6
+I'm sleepy. Leave me be.
+
+@10107.7
+I haven't slept enough yet... zzz
+
+@10109
+This is no time to be drinking.
+
+@10111
+What are you doing? We're in the middle of a battle!
+
+@10112
+This is no time to be guzzling wine!
+
+@10114
+Whew, that'll do me. No regrets now.
+
+@10114.1
+Oh my, pardon me.
+
+@10114.2
+Oh, that's right. Sorry, sorry!
+
+@10114.3
+Hey, my bad.
+
+@10114.4
+My goodness, how unlike me.
+
+@10114.5
+I seem to have gotten carried away.
+
+@10114.6
+Right, can't be helped. Let's call it a night.
+
+@10114.7
+Ah, I drank my fill. Now, back to the battle.
+
+@10116
+Don't take an old man's fun away, will you?
+
+@10116.1
+No need to panic, it'll be fine.
+
+@10116.2
+Here, latecomer's cup! Knock one back, you too.
+
+@10116.3
+Whoo, hic. Wahaha!
+
+@10116.4
+Glug glug glug... Huh, did you say something?
+
+@10116.5
+Let me drink a bit more, pleeease.
+
+@10116.6
+Don't be so stiff. Have a drink too.
+
+@10116.7
+Oh, look, another drinking buddy!
+
+@10118
+A woman in the ring? Is that allowed, I wonder.
+
+@10120
+Let me show you my ring entrance.
+
+@10121
+Behold my ring entrance, and tell your children's children of it!
+
+@10123
+Oh, magnificent. I could die now with no regrets.
+
+@10123.1
+Wonderful... what a wonderful ring entrance.
+
+@10123.2
+Now that was worth seeing.
+
+@10123.3
+Yo! Bravo, what a man!
+
+@10123.4
+I feel courage welling up.
+
+@10123.5
+That stirred my very soul.
+
+@10123.6
+...That moved me, big time.
+
+@10123.7
+My heart's burning hot!
+
+@10125
+You fledgling! You're ten years too green for a ring entrance.
+
+@10125.1
+Your ring entrance is just form, with no soul in it.
+
+@10125.2
+What a botch. I can't even watch.
+
+@10125.3
+You look pretty weak.
+
+@10125.4
+That's a feeble ring entrance.
+
+@10125.5
+An unremarkable ring entrance.
+
+@10125.6
+Honestly, what are you thinking, at a time like this?
+
+@10125.7
+Don't do that in the middle of a fight...
+
+@10127
+To be felled in a place like this...
+
+@10129
+Uhhhhh
+
+@10129.1
+Eeeek!
+
+@10129.2
+Ugh...
+
+@10129.3
+Gwaah
+
+@10129.4
+Gyaaaah!
+
+@10129.5
+Waah
+
+@10129.6
+Guh
+
+@10129.7
+Ngh
+
+@10130
+Agh... curses.
+
+@10130.1
+N-no... how...
+
+@10130.2
+Me, beaten?
+
+@10130.3
+W-what the heck!
+
+@10130.4
+I-impossible...
+
+@10130.5
+I never thought I'd be beaten...
+
+@10130.6
+C-careless of me.
+
+@10130.7
+To fall here...
+
+@10131
+Wh-what's happening?!
+
+@10131.1
+W-why me...
+
+@10131.2
+Has my devil's luck run out?
+
+@10131.3
+Ah!
+
+@10131.4
+H-help me!
+
+@10131.5
+Oh n-no!
+
+@10131.6
+I let my guard down.
+
+@10131.7
+Waah
+
+@10134
+Hmph, I've been wounded, have I?
+
+@10134.1
+Ah!
+
+@10134.2
+Damn, me of all people.
+
+@10134.3
+Ow, that hurts!
+
+@10134.4
+Owww, hurts like hell.
+
+@10134.6
+Damn, I'm hit!
+
+@10134.7
+Ah, they got me!
+
+@10135
+Hah!
+
+@10135.1
+Ugh...
+
+@10135.2
+Gnn
+
+@10135.3
+Whoa
+
+@10135.4
+Waah
+
+@10135.5
+Ah!
+
+@10135.6
+Ugh!
+
+@10135.7
+Whoa!
+
+@10136
+Uhhhhh
+
+@10136.1
+Eeeek!
+
+@10136.2
+Ugh...
+
+@10136.3
+Gwaah
+
+@10136.4
+Gyaaaah!
+
+@10136.5
+Waah
+
+@10136.6
+Guh
+
+@10136.7
+Ngh
+
+@10139
+Hmph, to think I'd be caught napping...
+
+@10139.1
+I've been caught...
+
+@10139.2
+Never thought I'd get nabbed...
+
+@10139.3
+Me, getting caught? No way...
+
+@10139.4
+Ah, I've been caught. It's all over.
+
+@10139.5
+I-I let my guard down.
+
+@10139.6
+Me, captured? This must be some mistake.
+
+@10139.7
+To suffer the shame of captivity...
+
+@10140
+Has Heaven abandoned me...
+
+@10140.1
+Oh... how galling...
+
+@10140.2
+Guess I was out of luck.
+
+@10140.3
+Caught, huh. What a mess.
+
+@10140.4
+P-please, help me...
+
+@10140.5
+Victory and defeat are up to fate.
+
+@10140.6
+To be taken prisoner. I'm ashamed of myself.
+
+@10140.7
+To think I'd be defeated...
+
+@10141
+C-curses, I was careless!
+
+@10141.1
+You've bested me.
+
+@10141.2
+Guess I wasn't on form today.
+
+@10141.3
+I-I give up.
+
+@10141.4
+So I lost after all.
+
+@10141.5
+Mm, what a pity.
+
+@10141.6
+I-I'm beaten.
+
+@10141.7
+Bl-blast it!
+
+@10144
+Hm, my head's spinning.
+
+@10144.1
+What on earth is happening?
+
+@10144.2
+W-what's wrong with me?
+
+@10144.3
+My head's all muddled!
+
+@10144.4
+What on earth should I do?
+
+@10144.5
+I can't grasp the situation at all.
+
+@10144.6
+Steady now, mustn't panic.
+
+@10144.7
+Damn, my body won't obey me!
+
+@10145
+For shame, letting myself get confused.
+
+@10145.1
+I seem to be confused.
+
+@10145.2
+I'm badly confused.
+
+@10145.3
+Hm, I've gotten confused, have I?
+
+@10145.4
+Total confusion!
+
+@10145.5
+I'm too confused to do a thing.
+
+@10145.6
+Damn, how unlike me to get confused...
+
+@10145.7
+I'm confused!
+
+@10146
+Whoa, I don't know what I'm doing anymore.
+
+@10146.1
+Eek eek!
+
+@10146.2
+I feel so rattled.
+
+@10146.3
+Huh? Huh? Huh?
+
+@10146.4
+Oh dear, this is trouble.
+
+@10146.5
+I don't know what to do.
+
+@10146.6
+Huh?
+
+@10146.7
+Hm, what's going on here?
+
+@10148
+Not only wounded, but captured as well.
+
+@10148.1
+Hurt and caught, what rotten luck.
+
+@10148.2
+Hurt and then caught, how pathetic.
+
+@10148.3
+Hurt and then caught. Talk about insult to injury!
+
+@10148.4
+Hurt, and caught... boo hoo.
+
+@10148.5
+To be caught after being wounded...
+
+@10148.6
+Hurt and caught. That's no joke.
+
+@10148.7
+To be wounded and then caught...
+
+@10150
+{020264} is attacking us! This is bad!
+
+@10150.1
+Trouble! {020264} is attacking!
+
+@10150.2
+Looks like {020264} is attacking us.
+
+@10150.3
+Damn! {020264} is storming in on us.
+
+@10150.4
+This is serious. {020264} is closing in on us. What do we do?
+
+@10150.5
+{020264} has attacked us. Prepare to meet them.
+
+@10150.6
+{020264} is attacking! Let's rout them.
+
+@10150.7
+{020264}'s army has attacked us!
+
+@10152
+Everyone, gather at the base at once!
+
+@10152.1
+Heh, I'll make them regret attacking.
+
+@10152.2
+{020264}? They must think I'm a pushover.
+
+@10152.3
+The nerve! Boys, let 'em have it!
+
+@10152.4
+How can this be? {020264}, attacking us?
+
+@10152.5
+Emergency! Everyone gather at the base.
+
+@10152.6
+Hah! We'll send them packing.
+
+@10152.7
+Curse you, {020264}! Everyone assemble at the base!
+
+@10155
+I'll take command at the front myself.
+
+@10155.1
+Seems they can't manage without me, hm.
+
+@10155.2
+Seems my moment has come.
+
+@10155.3
+I'm taking the field, so you can relax.
+
+@10155.4
+All right! My turn!
+
+@10155.5
+At last my turn has come.
+
+@10155.6
+I've been waiting ages.
+
+@10155.7
+Okay, leave it to me!
+
+@10155.8
+With me in the field, it's like having a hundred men.
+
+@10156
+Right, sortie! Out of my way, boys.
+
+@10156.1
+Don't underestimate me just because I'm old.
+
+@10156.2
+Watch how gracefully I fight.
+
+@10156.3
+Anyone who wants a piece of me, come out now.
+
+@10156.4
+Hey hey, who wants to die?
+
+@10156.5
+Come on, run while you still can!
+
+@10156.6
+Enemy soldiers, engrave my name in your minds!
+
+@10156.7
+Yaaah! Here I go!
+
+@10156.8
+Now, let me cut loose all I like.
+
+@10157
+I'll send the enemy flying!
+
+@10157.1
+I'm still a match for the young ones.
+
+@10157.2
+Underestimate me for being a woman, and you'll get hurt.
+
+@10157.3
+So it's my turn at last.
+
+@10157.4
+Where's my enemy?
+
+@10157.5
+But I'm not ready yet...
+
+@10157.6
+Now that I'm here, you can rest easy.
+
+@10157.7
+Here I come. Feel my power!
+
+@10157.8
+My arms have been itching for this.
+
+@10159
+Ah, at last I'm free!
+
+@10159.1
+You took your sweet time rescuing me.
+
+@10159.2
+You could've come sooner!
+
+@10159.3
+Now I can rampage to my heart's content again!
+
+@10159.4
+Ahh, freedom is nice.
+
+@10159.5
+I've waited for this moment all along.
+
+@10159.6
+Took you long enough, damn it.
+
+@10159.7
+Ahh, the outside air tastes good.
+
+@10161
+Plundered the cart's supplies, I did.
+
+@10161.1
+I'll be taking the cart's supplies, thank you.
+
+@10161.2
+Got the cart's supplies.
+
+@10161.3
+Grabbed the cart's supplies!
+
+@10161.4
+I have seized the supplies from the cart.
+
+@10161.5
+I have obtained the cart's supplies.
+
+@10161.6
+Snatched the cart's supplies, heh.
+
+@10161.7
+Got hold of the cart's supplies.
+
+@10163
+The rest is up to you, boys.
+
+@10163.1
+I'll fall back a while and watch.
+
+@10163.2
+I'll pull out for this time.
+
+@10163.3
+Didn't get my chance this time, huh.
+
+@10163.4
+Next time I'll rampage for sure.
+
+@10163.5
+I'll leave the rest to the others.
+
+@10163.6
+You'll be fine without me.
+
+@10163.7
+This is no job for the likes of me.
+
+@10163.8
+Next time my turn comes, I'll try harder.
+

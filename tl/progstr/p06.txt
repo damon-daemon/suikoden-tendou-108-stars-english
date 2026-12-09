@@ -1,0 +1,78 @@
+CMD:800dfcb0	Treasury
+PROG:800119c8	Relocate
+PROG:800119d4	%s has begun\nmoving to %s
+PROG:800119f4	%s has been\nsucceeded by %s
+PROG:800aed94	Banner
+PROG:80011a14	%s raised the\nbanner at %s
+PROG:80011a30	%s raised the\nbanner at %s
+PROG:80011a70	Set out to wander the land
+PROG:80011a48	%s left the fort and\nset out as a wanderer
+PROG:80011a8c	The band of %s\nhas been wiped out
+PROG:80011ab4	Recruit
+PROG:80011b38	Find Food
+PROG:80011b84	Nearby farmers gave you\n%d food.\nFood is now %d
+PROG:80011b44	You seized %d food\nfrom nearby bandits.\nFood is now %d
+PROG:800aedcc	Find Gold
+PROG:80011c00	Nearby farmers gave you\n%d gold.\nGold is now %d
+PROG:80011bc4	You seized %d gold\nfrom nearby bandits.\nGold is now %d
+PROG:80011c3c	Muster
+PROG:80011c6c	%d nearby farmers joined\nas a volunteer army
+PROG:80011c48	%d nearby bandits\njoined your band
+PROG:80011c9c	Desertion
+PROG:80011ccc	%d men lost heart and\nran away
+PROG:80011ca8	Bandits attacked and\n%d men were lost
+PROG:80011e84	At %s, %s was caught\nsneaking in
+PROG:80011e54	At %s, %s sneaked in\nand stole goods
+PROG:80011f1c	At %s, %s sneaked in\nand freed %s
+PROG:80011f48	%s managed to give\n%s drugged wine
+PROG:80011f78	%s was fed\ndrugged wine by %s
+PROG:800120b8	%s was blown away by a\nwhirlwind and wounded
+PROG:80012170	%s captured\n%s
+PROG:80012154	%s was captured\nby %s
+PROG:800121a0	%s was attacked by %s\nand wounded
+PROG:80012188	%s drove off %s
+PROG:80012560	Overfishing at %s seems\nto be thinning the fish\nout from last year
+PROG:80012538	A new school of fish\nseems to have come to %s
+PROG:800125c8	The catch is feared to\nfall from last year
+PROG:800125a0	The catch is expected to\nrise from last year
+PROG:80012624	There seem to be fewer\nanimals than before
+PROG:800125f0	You see more animals\nthan before
+PROG:800126a8	At %s, less of the fort is\nforest, which seems to be\nhurting the beasts'\nbreeding!!
+PROG:80012650	At %s, more of the fort is\nforest, which seems to be\nhelping the beasts'\nbreeding!!
+PROG:80012700	At %s, %s has\nquit %s's band\nfor the wilds
+PROG:8001273c	.
+PROG:8001272c	, it seems.
+PROG:800af364	Drought
+PROG:80012748	%s is suffering\na drought
+PROG:80012768	No rain, so the crops\nare growing poorly
+PROG:800af378	Rains
+PROG:80012798	Long rains have hit %s\nand the crops are not\ndoing well
+PROG:800127d4	Rain after rain, and the\ncrops are starting to rot
+PROG:800af38c	Yield
+PROG:800127fc	Good weather at %s,\nand the crops seem to\nbe growing well
+PROG:80012834	The crops are growing\nwell this year
+PROG:80012854	%s has caught\nthe plague
+PROG:800af3a4	Wind
+PROG:80012874	A whirlwind has\nstruck %s
+PROG:8001288c	A whirlwind is coming
+PROG:800af3bc	Locusts
+PROG:800128a4	Locusts have\nswarmed %s
+PROG:800128c0	Oh no, locusts...
+PROG:80012900	%s broke out of\njail and escaped
+PROG:800128d8	%s and %d others broke\nout of jail and escaped
+PROG:80012948	%s\nsuccessfully escaped\nfrom %s
+PROG:8001291c	%s and %d others\nsuccessfully escaped\nfrom %s
+PROG:80012a20	%s gave up on the\nchief and left
+PROG:80013528	Quit the current game and\nreturn to the menu.\nAre you sure?
+PROG:80013500	Quit the game.\nAre you sure?
+PROG:8001364c	Yes    No
+CMD:800df924	No fort to move to
+CMD:800dfb60	No fort can be given\na policy
+CMD:800dfbec	No fort can send\ntransport
+CMD:800decdc	Choose the kind of\ngoodwill visit
+CMD:800decfc	 Base Stock
+CMD:800ded08	 Give
+CMD:800ded14	OK
+CMD:800ded1c	%s has brought\nthe following goods
+CMD:800ded44	Demand from fort   pct of its goods
+CMD:800ded68	  OK     Cancel

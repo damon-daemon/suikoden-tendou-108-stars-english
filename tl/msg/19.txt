@@ -1,0 +1,222 @@
+@19000
+War can't be avoided, can it?
+
+@19001
+What should I check before war?
+
+@19002
+Short on men. How do I get more?
+
+@19003
+Whom should I send to war?
+
+@19004
+How do Plunder and Occupy differ?
+
+@19005
+Tips for placing outlaws at the start?
+
+@19006
+I don't know basic tactics!
+
+@19007
+How do I win a war?
+
+@19008
+How do I lose a war?
+
+@19009
+How do I attack?
+
+@19010
+Go Easy (attack) - what's it like?
+
+@19011
+Steady (attack) - what's it like?
+
+@19012
+Mob (attack) - what's it like?
+
+@19013
+"Rush" (charge) - what's it like?
+
+@19014
+How do I defend against attacks?
+
+@19015
+How do I shoot?
+
+@19016
+Basic (shooting) - what's it like?
+
+@19017
+Volley (shooting) - what's it like?
+
+@19018
+Snipe (shooting) - what's it like?
+
+@19019
+How do I defend against shots?
+
+@19020
+How do I use fire attacks?
+
+@19021
+How do I use Charms?
+
+@19022
+Heal Body (Charm) - what's it like?
+
+@19023
+Raise Men (Charm) - what's it like?
+
+@19024
+Heal (Charm) - what's it like?
+
+@19025
+Confuse (Charm) - what's it like?
+
+@19026
+How do I use sorcery?
+
+@19027
+How do I wreck buildings?
+
+@19028
+I want info on the enemy!
+
+@19029
+What if I can't think of a good plan?
+
+@19030
+Trouble! No Charms left. What now?
+
+@19031
+Why are men swept away?
+
+@19032
+Why are outlaws swept away?
+
+@19033
+Outlaws sleep or drink during war. Help?
+
+@19034
+Some fighters move awfully fast. Who are they?
+
+@19035
+What are the red and blue bars?
+
+@19036
+What do I do with prisoners?
+
+@19037
+It brings supplies and talents, but the biggest gain is a huge jump in Fame. Remember, without Fame you can't beat Gao Qiu.\pWinning wars raises Fame, and if you run the forts you win well, their population grows and Fame rises more. Losing a war drops Fame, of course, and all your hard work goes down the drain. So prepare carefully.
+
+@19038
+Check these before going to war.\nEnough men? Is their morale high? Are they armed well enough? Enough Ships? Do the men of outlaws with Horse aptitude have Horses? Do high-Wits outlaws carry Charms?\nAnd think about whether the outlaws left behind can hold the fort.
+
+@19039
+Build Barracks. Men gather there. Then use Military orders to assign Barracks men to outlaws.
+
+@19040
+Might and Skill matter, but so does Wits. Low-Wits outlaws fall easily to fire and sorcery and recover slowly from confusion. They can't use Charms well either. The ideal outlaw has high Might and Skill and decent Wits.\nBut the better the outlaw, the more often he ignores orders in battle. Mixing some obedient middling outlaws into the army is one trick.
+
+@19041
+Whether your march aims to Plunder or Occupy changes how Fame moves.\nPlunder doesn't raise Fame much, but a retreat isn't a loss, so Fame doesn't drop.\pOccupy raises Fame a lot if you win, but a retreat counts as a loss and Fame drops.
+
+@19042
+Securing the shortest path to the enemy base matters, but watch that Fences or rivers don't split your side. Scattered, you're at a disadvantage at once.\pAs defender, you have few places to set up, so little choice, but don't let your main outlaws get far from the enemy.
+
+@19043
+Don't waste Body! The bigger an order's effect, the more Body it costs. Don't fight all-out all the time. Save big moves for the moment that counts.\pCapturing enemies or wrecking facilities can rouse an outlaw and raise his Body. Make good use of it.
+
+@19044
+As attacker, you win by wrecking the defender's base, or by wiping out the enemy or making it retreat. As defender, you win by wrecking the attacker's camp, or by wiping out the enemy or making its whole force retreat.\pBut if the attacker came to Plunder, its whole force retreating is a draw.
+
+@19045
+As attacker, you lose if your camp is wrecked or you're wiped out. If you came to Occupy, a full retreat is a loss too.\nAs defender, you lose if your base is wrecked, you're wiped out, or you fully retreat. Then the fort is lost, of course.
+
+@19046
+To attack, first get next to the enemy. Then pick how to fight: "Go Easy", "Steady", "Mob" or "Rush" (charge). Each costs a different amount of Body. Read the situation and choose wisely.
+
+@19047
+"Go Easy" does little damage but costs little Body. Use it on fallen or confused enemies to take them prisoner without wasting Body.\n"Go Easy" needs 5 Body.
+
+@19048
+"Steady" lets an outlaw use his full strength. "Steady" needs 10 Body.
+
+@19049
+In a "Mob", all your outlaws around one enemy attack him together. Even outlaws with little Might deal big damage when many gang up.\n"Mob" needs 15 Body from the one who starts it and 5 Body from each helper.
+
+@19050
+"Rush" is a do-or-die charge into the enemy. Such a big move drains a lot of Body. And if you have far fewer men than the enemy, you may be beaten back. Be careful.\n"Rush" needs 30 Body.
+
+@19051
+Naturally you defend when attacked. There are four ways: "Go Easy", "Steady", "Parry" (counter) and "Wall" (iron wall), each costing a different amount of Body.\n"Parry" is a Steady defense followed at once by a Steady attack.\nWhen an outlaw is on Auto, he defends by himself too. If you don't like that, cancel Auto.
+
+@19052
+To shoot, an outlaw needs enough Skill to hit an enemy from afar. There are three ways: "Basic", "Volley" and "Snipe". The fancier the move, the more Skill and Body it needs.\nArrows reach 2 to 3 squares.
+
+@19053
+To shoot "Basic" you need 10 Body. Basic or not, it still takes Skill 60 or more.
+
+@19054
+"Volley" fires several arrows in a row. The higher the Skill, the more shots.\n"Volley" needs Skill 60 and 20 Body.
+
+@19055
+"Snipe" demands the high Skill to hit a far-off enemy. In exchange, a hit damages the enemy's Body as well as his men, enough to wound or confuse him.\n"Snipe" needs Skill 80 and 30 Body.
+
+@19056
+Against shooting there are three defenses: "Basic", "Evade" and "Parry" (counter). But stopping arrows takes real agility, and countering even more so.\pWhen an outlaw is on Auto, he defends by himself too. If you don't like that, cancel Auto.
+
+@19057
+A fire attack sets the square next to you alight. It needs Wits 60 and 5 Body. It damages facilities as well as enemies.\pDepending on the wind, the fire spreads. If it goes well, many enemies catch fire, but make sure your own side isn't caught.\nRain puts it out, so it's not a sure plan.
+
+@19058
+Charms are lifesavers when you're in trouble. Anyone holding them can use them. Each use costs 5 Body and some Charms.\nThere are four uses: "Heal Body", "Raise Men", "Heal" and "Confuse", each using a different number of Charms. With Wits 80 or more it always works; the lower the Wits, the likelier it fails. A failure can do anything, and rarely anything good, so be careful.
+
+@19059
+"Heal Body" is just that. The higher the user's Wits, the more he heals, but only himself. He can't heal others.\n"Heal Body" needs 40 Charms and 5 Body.
+
+@19060
+"Raise Men" musters men on the spot. Fewer men means less attack power and more damage to the outlaw, so do it early.\n"Raise Men" needs 60 Charms and 5 Body.
+
+@19061
+"Heal" cures a wound or illness in an instant. Use it to get back into the fight fast. If he's both wounded and ill, the wound is cured first; it can't cure both at once.\n"Heal" needs 80 Charms and 5 Body.
+
+@19062
+"Confuse" is a divine art that bewilders the enemy with sorcery, so it works only in cloudy weather. It reaches 2 squares. Even when it works, high-Wits enemies often shrug it off.\n"Confuse" needs 100 Charms and 5 Body.
+
+@19063
+Only Taoists can cast sorcery, and they need Wits 80 or more. It confuses enemies so they can't fight. Its range is 2 squares at Wits 80 and 4 squares at Wits 90.\pTwo warnings. It works only in cloudy weather. And one casting costs a full 40 Body.\nIf Body is a worry, a Charm's "Confuse" is another way.
+
+@19064
+Wreck the building an outlaw stands on or next to. Big buildings take several tries. Wrecking the enemy's base or camp completely wins the war. Wrecking Fences in your way can help too.\pWreck enemy facilities and you get the supplies there. You may even find an item.
+
+@19065
+Fighting without knowing your foe is walking into death. Before the battle, check your own and the enemy's strength.\nFor your outlaws, choose "Info". For an enemy, select the outlaw himself to see his info.
+
+@19066
+Then go ahead and "Entrust" them: let each outlaw act on his own will. If you don't like it, cancel it.\pOutlaws not on Auto show their actions in white, those on Auto in yellow, so tell them apart by color.
+
+@19067
+Out of Body and no Charms? Go back to the base or camp, recover Body, then Deploy again. While one rests, you can deploy a replacement.\pIf it's hopeless, you can "Retreat" from the field. But once you retreat, you can't deploy again, so be ready.
+
+@19068
+You're short of Ships. One Ship carries one man. Without as many Ships as men, they're swept away before crossing a river or lake.\nWhen you arm up, don't forget Ships for all your men.
+
+@19069
+Rivers flow, right? Water runs downstream. So if you end your turn with an outlaw's boat in the river, it may be swept away. Near the edge of the field, it can be swept off and never get back.\nCross the river fully, or stop before it and cross next turn.\nOutlaws with Naval aptitude, or Sailors, are swept away less.
+
+@19070
+Proud outlaws, when they think they'll win, may fall asleep or start a Feast. To prevent it, raise your Fame, or make outlaws you don't want acting on their own your sworn brothers.\pBut proud ones rarely become sworn brothers...
+
+@19071
+Those are masters of the Magic Speed art. Some Taoists and others have learned an art of moving at godlike speed.\nIt works best with no men at all. The more men, the slower they move.
+
+@19072
+These bars next to an outlaw show only in war. Of the two, the left is Body and the right is the number of men. The longer the bar, the more.\pBar colors differ for enemy and ally, so you won't attack allies by mistake. Oh, and press the Square button to hide the bars. Use it well.
+
+@19073
+If you have gold to spare, make as many allies as you can. If they refuse, jail them. As your Fame grows, they'll join someday.\nOutlaws just recruited may have low Loyalty, so hold a Feast right away.
+

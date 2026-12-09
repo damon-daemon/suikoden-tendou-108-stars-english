@@ -1,0 +1,1161 @@
+@13001
+Looks like we're in for a bumper crop.
+
+@13001.1
+The crops are coming up fine, I tell you.
+
+@13001.2
+Oh, the crops are growing so well.
+
+@13001.3
+Look at those crops shoot up, would you!
+
+@13001.4
+The crops are doing well. I can't wait for the harvest.
+
+@13001.5
+The crops are doing well. I can't wait for the harvest.
+
+@13001.6
+The crops are doing well. I can't wait for the harvest.
+
+@13001.7
+Looks like a bumper crop this time.
+
+@13001.8
+The crops are doing well. I can't wait for the harvest.
+
+@13003
+The drought is stunting the crops.
+
+@13003.1
+No rain, so the crops are doing poorly.
+
+@13003.2
+We just aren't getting enough rain.
+
+@13003.3
+Nothing grows when it won't rain like this.
+
+@13003.4
+With the water shortage, we can't expect much of a harvest.
+
+@13003.5
+With the water shortage, we can't expect much of a harvest.
+
+@13003.6
+With the water shortage, we can't expect much of a harvest.
+
+@13003.7
+No rain, no crops. Simple as that.
+
+@13003.8
+With the water shortage, we can't expect much of a harvest.
+
+@13005
+The rain won't let up, and the crops won't ripen.
+
+@13005.1
+These long rains are rotting the crops.
+
+@13005.2
+Such miserable weather. Nothing will grow.
+
+@13005.3
+With rain this long, nothing grows.
+
+@13005.4
+All this rain is hurting the crops.
+
+@13005.5
+All this rain is hurting the crops.
+
+@13005.6
+Nothing but rain. The crops aren't growing well.
+
+@13005.7
+The long rains washed away the seed rice.
+
+@13005.8
+All this rain is hurting the crops.
+
+@13007
+Locusts! What terrible luck.
+
+@13007.1
+Locusts. It's all over for us.
+
+@13007.2
+The locusts are covering the whole sky.
+
+@13007.3
+Disaster! The locusts are here!
+
+@13007.4
+Oh no, locusts.
+
+@13007.5
+Oh no, locusts.
+
+@13007.6
+Oh no, locusts.
+
+@13007.7
+The locusts have blacked out the sky.
+
+@13007.8
+Oh no, locusts.
+
+@13009
+The locusts are finally gone.
+
+@13009.1
+Phew, the locusts are finally gone.
+
+@13009.2
+At last, the locusts are gone.
+
+@13009.3
+The locusts cleared out at last.
+
+@13009.4
+The locusts are gone at last.
+
+@13009.5
+The locusts have finally left.
+
+@13009.6
+Good, the locusts are finally gone.
+
+@13009.7
+Finally, no more locusts.
+
+@13011
+Looks like the plague has broken out.
+
+@13011.1
+Plague. We're done for.
+
+@13011.2
+People are dying of the plague, one after another.
+
+@13011.3
+The plague's spreading like wildfire.
+
+@13011.4
+The plague is killing people...
+
+@13011.5
+The plague is spreading.
+
+@13011.6
+The plague is spreading.
+
+@13011.7
+The plague is killing people...
+
+@13011.8
+The plague is spreading.
+
+@13013
+The plague seems to be over.
+
+@13013.1
+The plague has run its course, it seems.
+
+@13013.2
+Looks like the plague is finally over.
+
+@13013.3
+Seems the plague's done with, then.
+
+@13013.4
+The plague seems to be over.
+
+@13013.5
+The plague appears to have ended.
+
+@13013.6
+The plague appears to have ended.
+
+@13013.7
+The plague seems to be over.
+
+@13013.8
+The plague appears to have ended.
+
+@13015
+To think I'd catch the plague.
+
+@13015.1
+Falling ill at my age is no joke.
+
+@13015.2
+Cough, cough... I've gone and fallen ill.
+
+@13015.3
+I caught the sickness. Just my luck.
+
+@13015.4
+The plague got me.
+
+@13015.5
+I've caught the sickness going around.
+
+@13015.6
+I've caught the sickness going around.
+
+@13015.7
+The plague got me.
+
+@13015.8
+I've caught the sickness going around.
+
+@13017
+Looks like a whirlwind has struck.
+
+@13017.1
+A whirlwind. It's the end of the world.
+
+@13017.2
+The whirlwind is tearing the houses apart.
+
+@13017.3
+Whew, that whirlwind packs a punch!
+
+@13017.4
+The whirlwind is smashing the buildings.
+
+@13017.5
+The whirlwind is wrecking our buildings.
+
+@13017.6
+The whirlwind is wrecking our buildings.
+
+@13017.7
+The whirlwind is smashing the buildings.
+
+@13017.8
+The whirlwind is wrecking our buildings.
+
+@13019
+The whirlwind has passed!
+
+@13019.1
+The whirlwind seems to have passed.
+
+@13019.2
+Looks like the whirlwind's finally gone.
+
+@13019.3
+That whirlwind has blown off somewhere.
+
+@13019.4
+The whirlwind seems to be gone.
+
+@13019.5
+The whirlwind has moved on.
+
+@13019.6
+The whirlwind has moved on.
+
+@13019.7
+The whirlwind seems to be gone.
+
+@13019.8
+The whirlwind has moved on.
+
+@13021
+That blasted whirlwind got me hurt.
+
+@13021.1
+The whirlwind swept me off my feet. Took a nasty fall.
+
+@13021.2
+The whirlwind blew me away. I'm badly hurt!
+
+@13021.3
+Got caught up in the whirlwind and hurt myself.
+
+@13021.4
+A flying roof tile hit me. I'm hurt.
+
+@13021.5
+I was swept up by the whirlwind and badly hurt.
+
+@13021.6
+I was swept up by the whirlwind and badly hurt.
+
+@13021.7
+A flying roof tile hit me. I'm hurt.
+
+@13021.8
+I was swept up by the whirlwind and badly hurt.
+
+@13023
+Hurt by a wild beast. A blunder on my part.
+
+@13023.1
+A wild beast attacked me.
+
+@13023.2
+Eek!
+
+@13023.3
+Me, of all people, done in by a wild beast...
+
+@13023.4
+Me, bested by a mere beast. Ugh...
+
+@13023.5
+Whoa, it got me!
+
+@13023.6
+A wild beast got me.
+
+@13023.7
+To think a mere beast could lay me low...
+
+@13023.8
+Whoa, it got me!
+
+@13025
+Looks like a flood of refugees has arrived.
+
+@13025.1
+Well now, refugees have come to this fort.
+
+@13025.2
+Oh dear! Crowds of homeless people are pouring in here.
+
+@13025.3
+What's this crowd all about?
+
+@13025.4
+What's this crowd all about?
+
+@13025.5
+A great many refugees have come to our fort for help.
+
+@13025.6
+A great many refugees have come to our fort for help.
+
+@13025.7
+What on earth? Look at this mob.
+
+@13025.8
+A great many refugees have come to our fort for help.
+
+@13028
+Peace reigns under Heaven, and these are my glory days!
+
+@13029
+Song bends to my every whim.
+
+@13030
+The Emperor does as I say.
+
+@13033
+My realm is safe for a good while yet.
+
+@13034
+All the wealth of the realm shall be mine.
+
+@13035
+Luxury is what I live for.
+
+@13038
+Seems some insolent rabble is disturbing the realm.
+
+@13039
+I hear bandits are running wild on the frontier.
+
+@13040
+If you're not a Gao, you're nobody.
+
+@13043
+{020164}'s rise is nothing to sneer at.
+
+@13044
+I hear someone called {020164} has been strutting about lately.
+
+@13045
+Some upstart called {020164} is disturbing the peace of Song.
+
+@13048
+{020164} must fall, or my own neck is at risk.
+
+@13049
+Perhaps I should send a force to crush {020164}.
+
+@13050
+{020164} is an eyesore.
+
+@13053
+Let {020164} attack. I'll send them packing.
+
+@13054
+The Emperor seems interested in {020164}. What to do?
+
+@13055
+Even if {020164} attacks, Kaifeng's defenses are perfect.
+
+@13057
+Gao Qiu lords it over the Song court as if he owned it.
+
+@13057.1
+Gao Qiu has begun to take notice of {020164}.
+
+@13057.2
+Gao Qiu seems to see {020164} as a dangerous foe.
+
+@13057.3
+Gao Qiu seems more and more alarmed by {020164}.
+
+@13060
+I am powerless against Gao Qiu's tyranny.
+
+@13061
+Song is Gao Qiu's to do with as he pleases.
+
+@13062
+Song will perish because of Gao Qiu...
+
+@13065
+Does Song have no loyal ministers left?
+
+@13066
+Ah, if only Gao Qiu were gone...
+
+@13067
+Will no one set Song right again?
+
+@13070
+Great Song's luck has not run out yet.
+
+@13071
+The will to topple Gao Qiu seems to be rising everywhere.
+
+@13072
+There seem to be loyal men on the frontier who can bring down Gao Qiu.
+
+@13075
+{020164} may be the one who can bring down Gao Qiu.
+
+@13076
+{020164}'s exploits have been remarkable in recent years.
+
+@13077
+I shall remember the name {020164}.
+
+@13080
+To save Great Song, perhaps I should turn to our brother state, Liao.
+
+@13080.1
+{020164} will surely bring Gao Qiu down.
+
+@13081
+If I ask Liao, they may well topple Gao Qiu for us.
+
+@13081.1
+{020164}'s deeds have been truly splendid.
+
+@13082
+To topple Gao Qiu, I must ask Liao for help. There is no other way.
+
+@13082.1
+Perhaps I should send {020164} an imperial edict.
+
+@13085
+Only Liao's army can strike down Gao Qiu.
+
+@13085.1
+{020164}, I trust you.
+
+@13086
+The time to borrow Liao's strength is near.
+
+@13086.1
+With {020164}'s help, Gao Qiu will surely fall.
+
+@13087
+If it brings Gao Qiu down, I don't care if Liao's army marches in.
+
+@13087.1
+{020164} is a truly loyal subject. I am most pleased.
+
+@13089
+Emperor Huizong is suffering under Gao Qiu's tyranny.
+
+@13089.1
+Emperor Huizong has taken an interest in {020164}.
+
+@13089.2
+Emperor Huizong has high hopes for {020164}.
+
+@13089.3
+Emperor Huizong is sure {020164} can bring Gao Qiu down.
+
+@13091
+An envoy has come from the Emperor.
+
+@13091.1
+Great news! An envoy from His Majesty has arrived!
+
+@13091.2
+An envoy of His Majesty has come to call.
+
+@13091.3
+Some envoy of the Emperor's wants to see you.
+
+@13091.4
+Big Brother, trouble! The Emperor's envoy is here!
+
+@13091.5
+H-His Majesty's envoy has arrived!
+
+@13091.6
+An envoy from His Majesty has arrived.
+
+@13091.7
+The Emperor's envoy is asking for an audience.
+
+@13091.8
+The Emperor has sent an envoy!
+
+@13093
+I bear a message from the Emperor of Song.
+
+@13093.1
+This is an edict from His Majesty. Listen well.
+
+@13095
+Oho, and what might this be?
+
+@13095.1
+Well? Quit stalling and spit it out.
+
+@13095.2
+Well, I'll hear you out.
+
+@13095.3
+What could you want with the likes of me?
+
+@13095.4
+Pray go on. I am listening.
+
+@13095.5
+Yes, sir!
+
+@13095.6
+What can this be about?
+
+@13095.7
+What does the Emperor want with me, anyway?
+
+@13095.8
+Yes, sir. What is it?
+
+@13095.9
+Hmph. What now, after all this time?
+
+@13095.10
+Hm, and what business might this be?
+
+@13097
+"Emperor of Great Liao, I beg you, strike down Gao Qiu and save Song from peril." Such is the message.
+
+@13097.1
+"{020164}, use your strength to strike down Gao Qiu, the corrupt minister who harms Great Song." Such is the edict.
+
+@13099
+Very well. I shall strike Gao Qiu down for you.
+
+@13099.1
+Is that all? Leave it to me. I'll give him a taste of my fist.
+
+@13099.2
+Ah, I have waited long for those words!
+
+@13099.3
+An honor beyond my worth. I shall carry out this great charge without fail.
+
+@13099.4
+Yes. I humbly accept.
+
+@13099.5
+Evil always gets what it deserves. Laugh while you can, Gao Qiu.
+
+@13099.6
+My loyal heart has reached Heaven at last.
+
+@13099.7
+Is that all? Easy. I'll bring back his head in no time.
+
+@13099.8
+Thank Heaven. Now I can finally avenge my wife.
+
+@13099.9
+A man like Gao Qiu? I'll cut him down with ease.
+
+@13099.10
+At last, my great dream of toppling Gao Qiu is within reach.
+
+@13101
+We trust you will march without delay.
+
+@13101.1
+Now I pray you will bring Gao Qiu down without delay.
+
+@13103
+The Emperor's envoy has come again.
+
+@13103.1
+Big news, I tell you! His Majesty has sent another envoy!
+
+@13103.2
+An envoy of His Majesty is here again.
+
+@13103.3
+Looks like another of the Emperor's envoys is here.
+
+@13103.4
+Big Brother, that envoy of the Emperor's is back again!
+
+@13103.5
+His Majesty's envoy has come again.
+
+@13103.6
+An envoy from His Majesty has arrived.
+
+@13103.7
+Another imperial envoy. What can it be this time?
+
+@13103.8
+Another envoy from the Emperor is here.
+
+@13105
+I bear another message from the Emperor of Song.
+
+@13105.1
+These are words from His Majesty. Listen well.
+
+@13107
+What is it this time?
+
+@13107.1
+You do turn up often, don't you?
+
+@13107.2
+I've got a bad feeling about this...
+
+@13107.3
+My, my. Such frequent visits. You honor me.
+
+@13107.4
+Now then, what business brings you here?
+
+@13107.5
+Doesn't sound like good news, somehow.
+
+@13107.6
+Oh? What brings you this time?
+
+@13107.7
+What now? Honestly.
+
+@13107.8
+I'm nearly ready to move against Gao Qiu, you know.
+
+@13107.9
+I'm busy preparing for war. Keep it short.
+
+@13107.10
+Two envoys in a row? I smell trouble.
+
+@13109
+"Please forget that I ever asked you to strike down Gao Qiu." Such is the message.
+
+@13109.1
+"{020164}, I hereby revoke my edict to you." Such is His Majesty's word.
+
+@13111
+What a fickle fool. Song's future is plain to see now.
+
+@13111.1
+I went to all the trouble of getting ready, and now this?
+
+@13111.2
+I was this close to Gao Qiu's neck...
+
+@13111.3
+Pray tell, what have I done wrong?
+
+@13111.4
+It can't be helped. I'll wait for another chance.
+
+@13111.5
+A pity. But hear me, Gao Qiu: one setback won't stop me.
+
+@13111.6
+So, Gao Qiu, you've been pulling strings, have you?
+
+@13111.7
+Kill him, don't kill him... Argh, that's it, I'm mad now!
+
+@13111.8
+No... What of my revenge for my wife?
+
+@13111.9
+What? Has Gao Qiu talked the Emperor around?
+
+@13111.10
+I wish you had trusted me a little more.
+
+@13113
+I know how selfish this sounds. I beg your forgiveness.
+
+@13113.1
+Well, don't lose heart. Keep working at it.
+
+@13115
+Well, well, I've come up with a new fertilizer.
+
+@13115.1
+Oh, we've made a new fertilizer.
+
+@13115.2
+We've cooked up a new fertilizer!
+
+@13115.3
+A new fertilizer is done. Not bad.
+
+@13115.4
+A new fertilizer has been developed.
+
+@13115.5
+We succeeded in developing a new fertilizer.
+
+@13115.6
+Whipped up a new fertilizer. Easy as that.
+
+@13115.7
+I did it! The new fertilizer works!
+
+@13117
+Found myself some mighty fine fertilizer.
+
+@13117.1
+My, I've got hold of some good fertilizer.
+
+@13117.2
+Got us some pretty good fertilizer here.
+
+@13117.3
+That's some decent fertilizer we've got.
+
+@13117.4
+We've got hold of some good fertilizer.
+
+@13117.5
+We have acquired some excellent fertilizer.
+
+@13117.6
+Picked up some top-notch fertilizer.
+
+@13117.7
+Hey, I got us some really good fertilizer!
+
+@13119
+I'll make my name last for the ages.
+
+@13119.1
+Everyone, follow me!
+
+@13119.2
+Government troops don't scare me.
+
+@13119.3
+Boys, it's time to raise the banner!
+
+@13119.4
+The time has come to make our mark.
+
+@13119.5
+I'll give you a rampage worth watching.
+
+@13119.6
+None but me can unify this age of chaos.
+
+@13119.7
+I am the true hero.
+
+@13122
+I'll use this myself.
+
+@13122.1
+Such kindness to these old bones! I'm deeply moved.
+
+@13122.2
+Thank you. I'm so happy.
+
+@13122.3
+Now ain't that sweet.
+
+@13122.4
+Big Brother, I'll follow you all my life!
+
+@13122.5
+Big Brother, you truly understand me.
+
+@13122.6
+I am grateful for your thoughtfulness.
+
+@13122.7
+Thanks.
+
+@13122.8
+Following Big Brother was the right call.
+
+@13123
+I like this a lot.
+
+@13123.1
+What a joy. I am most grateful.
+
+@13123.2
+I'll work hard to live up to your hopes.
+
+@13123.3
+Thanks. That makes me happy.
+
+@13123.4
+Sniff... I'm so moved!
+
+@13123.5
+I pledge even greater loyalty.
+
+@13123.6
+Reward merit, punish faults: the way of the world.
+
+@13123.7
+I won't let you down.
+
+@13123.8
+Now I'm even more fired up.
+
+@13126
+I'll give this to someone else.
+
+@13126.1
+They say a man who loses his men's trust comes to a sad end...
+
+@13126.2
+That hurt me deeply.
+
+@13126.3
+So that's the measure of you.
+
+@13126.4
+That got my back up.
+
+@13126.5
+I-I'll bear you a grudge for this.
+
+@13126.6
+You'd do well not to lose your men's loyalty...
+
+@13126.7
+I won't forget this cruel treatment.
+
+@13126.8
+A man dies for the one who truly knows him, they say. And yet...
+
+@13127
+This would only gather dust if I kept it.
+
+@13127.1
+Why, what a thing to do!
+
+@13127.2
+What? What did I do?
+
+@13127.3
+What's the meaning of this?
+
+@13127.4
+Big Brother, I can't trust you anymore!
+
+@13127.5
+Oh, how cruel of you!
+
+@13127.6
+What have I done?
+
+@13127.7
+Keep that up and you'll lose our trust.
+
+@13127.8
+What is going on here?
+
+@13129
+I'll use this myself.
+
+@13129.1
+Thank you for your thoughtfulness.
+
+@13129.2
+Received, with my thanks.
+
+@13129.3
+This looks handy.
+
+@13129.4
+Couldn't you be a bit more generous?
+
+@13129.5
+I've wanted this for a long time.
+
+@13129.6
+What a useful thing.
+
+@13129.7
+A fine piece, this.
+
+@13129.8
+This will come in quite handy.
+
+@13131
+I'll pass this to someone else.
+
+@13133
+I'll stay with you till my life ends.
+
+@13133.1
+I'm with you until I die.
+
+@13133.2
+I'll stick with you for life.
+
+@13133.3
+For you, Big Brother, through fire and water.
+
+@13133.4
+I'm truly honored. I'm in your hands.
+
+@13133.5
+Our bond is as firm as the Oath of the Peach Garden.
+
+@13133.6
+Even as a ghost, I'll follow you, Big Brother.
+
+@13133.7
+Let's fight together for the great cause.
+
+@13135
+I haven't long to live. I'd be of no use to you.
+
+@13135.1
+If you were worthy of me, I might think about it.
+
+@13135.2
+Come back when you're a bigger fish, and I'll think about it.
+
+@13135.3
+I don't want to call you brother.
+
+@13135.4
+A nobody like me as sworn brother would hurt your good name.
+
+@13135.5
+Kind of you to say so, but I must decline this time.
+
+@13135.6
+Frankly, I don't want you as a sworn brother.
+
+@13135.7
+I'll have to ask you to wait a while for my answer.
+
+@13137
+H-help me! What did I ever do?
+
+@13139
+I've no grudge against you, but die for my country.
+
+@13139.1
+Begging for your life now? At least die with some dignity.
+
+@13139.2
+Take up your sword. Let's end this with a fair duel.
+
+@13139.3
+Gao Qiu, your luck has run out! Feel the people's hatred and the heroes' wrath!
+
+@13139.4
+Gao Qiu! Have you no shame, even now?
+
+@13139.5
+What did you do? Ask your own conscience!
+
+@13139.6
+Gao Qiu! The time has come to pay for your evil.
+
+@13139.7
+So you're the head villain, huh?
+
+@13139.8
+At last we meet, Gao Qiu!
+
+@13139.9
+Is this the man who had the state in his grip...?
+
+@13139.10
+Gao Qiu, the game is up!
+
+@13141
+Please, let me go. You can have all my wealth. Rank and glory will be yours for the asking.
+
+@13143
+Who do you think you're talking to, insolent wretch? I'll have your head off at once.
+
+@13143.1
+...Vulgar worm. One blow of my monk's staff will finish you!
+
+@13143.2
+Pathetic, Gao Qiu. Have you no nerve left to fight? Then I'll put you out of your misery!
+
+@13143.3
+We fought for honor under the banner "Deliver justice on Heaven's behalf." Your life is mine!
+
+@13143.4
+Silence, villain. We fought for justice, not for wealth or fame. Prepare yourself, Gao Qiu!
+
+@13143.5
+Is that all you have to say? Take this to the underworld: I am Wu Song, the Pilgrim!
+
+@13143.6
+Silence. Not one day have I forgotten what the Flower and Rock convoys cost me. Prepare yourself!
+
+@13143.7
+Quit your yapping. I'll chop you down in one stroke. Hyah!
+
+@13143.8
+How I have longed for the day I avenge my wife! Now take this blow!
+
+@13143.9
+What a sorry sight. Men, execute him at once.
+
+@13143.10
+Heaven has decreed that your life ends today. Farewell, Gao Qiu!
+
+@13145
+I never thought you'd be this strong... Aaargh!
+
+@13147
+That weakens Song. Heh heh... And next...
+
+@13147.1
+Ha ha ha! That feels good. Now, a feast! A grand feast!
+
+@13147.2
+Now raise the victory cry. The win is ours!
+
+@13147.3
+Gao Qiu is slain! We owe this to everyone's help and the aid of the Mystic Lady of the Ninth Heaven.
+
+@13147.4
+It's over. Now Song can be born anew.
+
+@13147.5
+Evil always falls. Learned your lesson, Gao Qiu?
+
+@13147.6
+The long fight is over at last... My heart is full.
+
+@13147.7
+Ahh, that felt good!
+
+@13147.8
+My wife, I have avenged you. Did you see...?
+
+@13147.9
+With Gao Qiu gone, Song is mine for the taking.
+
+@13147.10
+Song is safe now. Let's raise a toast!
+
+@13149
+{020264}, please let me join you.
+
+@13149.1
+Wine with {020264} tastes so fine. Count me in too.
+
+@13149.2
+{020264}, I'm having such a lovely time drinking with you. I'll join you.
+
+@13149.3
+{020264}, we get along, you and me. All right, I'll join you too.
+
+@13149.4
+Me and {020264} hit it off, see. Take me in too, wouldja?
+
+@13149.5
+Hic... {020264} and I are childhood friends. Please let me join you.
+
+@13149.6
+{020264} and I seem to get along. Please take me in.
+
+@13149.7
+{020264} and me are best pals. Hic... Let me join, come on.
+
+@13149.8
+Wine with {020264} is something special. Take me along too.
+
+@13151
+I've sobered up. Was this really the right thing to do?
+
+@13151.1
+Be good to me, won't you?
+
+@13151.2
+I'm one of you now, so you're in safe hands!
+
+@13151.3
+I'm so glad to be one of you.
+
+@13151.4
+...In a drunken moment, I've gone and done something terrible.
+
+@13151.5
+I look forward to working with you.
+
+@13151.6
+All right, let's drink a toast together.
+
+@13151.7
+Expect great things from me.
+
+@13153
+Why do you refuse me? Have you no use for an old man?
+
+@13153.1
+Why won't you let me join?
+
+@13153.2
+What don't you like about me? Damn it, I'll give you an earful!
+
+@13153.3
+Turning me down? Looking for a fight, huh?
+
+@13153.4
+...And I was having such a nice drink, too...
+
+@13153.5
+Do you take me for useless?
+
+@13153.6
+What? Hic... Just 'cause I'm drunk... hic... don't make a fool of me... hic.
+
+@13153.7
+What a stiff-necked sort.
+

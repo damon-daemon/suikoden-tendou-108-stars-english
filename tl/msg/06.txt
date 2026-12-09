@@ -1,0 +1,1680 @@
+@6001
+I hear this fort is full of cowards. I came to see for myself.
+
+@6001.1
+This fort's full of weaklings, isn't it?
+
+@6001.2
+Rebels, and not one of you has any guts.
+
+@6001.3
+Nyah, nyah! You idiots!
+
+@6001.4
+I hear everyone in this fort is a coward.
+
+@6001.5
+I came to see your dim, foolish faces.
+
+@6001.6
+I'm here to pick a fight.
+
+@6001.7
+Rebels! Today I declare war on you!
+
+@6002
+Letting rebels like us run free? What a sorry lot.
+
+@6002.1
+I hear you can't even put down one band of rebels.
+
+@6002.2
+Pretty measly little fort you've got here.
+
+@6002.3
+If you're the good guys, come and put us down!
+
+@6002.4
+I came to see what losers look like.
+
+@6002.5
+You are nothing but a pack of bandits.
+
+@6002.6
+Can't lay a finger on us rebels, can you?
+
+@6002.7
+Spineless toadies, kowtowing to authority!
+
+@6003
+A cramped fort suits a small man like you.
+
+@6003.1
+I hear you're all cowards here who hate a fight.
+
+@6003.2
+This place'd make a nice little summer house for us.
+
+@6003.3
+Everybody here is a useless wimp.
+
+@6003.4
+You cowards, afraid of a fight!
+
+@6003.5
+Compared to my fort, this place is rather shabby.
+
+@6003.6
+So this is the puny fort full of weaklings.
+
+@6003.7
+What a cramped fort. It's like a stable in here.
+
+@6005
+If you mean to provoke me, say something cleverer.
+
+@6005.1
+Are you trying to provoke me?
+
+@6005.2
+Trying to get me mad? Nice try.
+
+@6005.3
+Like that's gonna rattle me.
+
+@6005.4
+Such taunts won't work on me.
+
+@6005.5
+It is pointless to try to anger me.
+
+@6005.6
+If you want to anger someone, use your head.
+
+@6005.7
+Your taunts are wasted on me!
+
+@6006
+Hmph. Idle prattle.
+
+@6006.1
+You're so obviously trying to provoke me.
+
+@6006.2
+So that's your idea of getting me mad, huh?
+
+@6006.3
+Rebel taunts? I see right through 'em.
+
+@6006.4
+You're plainly trying to provoke me, sir.
+
+@6006.5
+Is that all you have to say?
+
+@6006.6
+I'm not fool enough to take the bait.
+
+@6006.7
+Nothing a rebel says is worth my anger.
+
+@6007
+Bah, clumsy taunting.
+
+@6007.1
+Oh my, how kind of you to say so.
+
+@6007.2
+Want to make me mad? Go take some lessons first.
+
+@6007.3
+Nobody gets mad at stuff like that these days.
+
+@6007.4
+Heh. Laughable.
+
+@6007.5
+If you wish to anger someone, you should use a little more wit.
+
+@6007.6
+Taunting like a kid. Pathetic.
+
+@6007.7
+That was a clumsy provocation.
+
+@6009
+What a thing to say!
+
+@6009.1
+...Now I'm getting angry.
+
+@6009.2
+You've got some nerve.
+
+@6009.3
+You've got some mouth on you.
+
+@6009.4
+Hey. Are you trying to make me angry?
+
+@6009.5
+H-How rude!
+
+@6009.6
+I can't let that pass.
+
+@6009.7
+Who do you think you're talking to?
+
+@6010
+You rebels, saying whatever you please!
+
+@6010.1
+...You rebel.
+
+@6010.2
+Didn't anyone teach you how to talk?
+
+@6010.3
+Rebel scum, you'll pay for this!
+
+@6010.4
+What a rude fellow.
+
+@6010.5
+Rebels have no manners at all, it seems.
+
+@6010.6
+Rebel! You'll regret this soon enough.
+
+@6010.7
+Rebel, you've shown your true colors!
+
+@6011
+Such vile abuse! I won't stand for it.
+
+@6011.1
+What did you just say?
+
+@6011.2
+Don't get so full of yourself.
+
+@6011.3
+...I let you talk, and you get cocky.
+
+@6011.4
+How can you say such things to my face?
+
+@6011.5
+You have no manners.
+
+@6011.6
+You looking for a fight, huh?
+
+@6011.7
+What? Say that again!
+
+@6013
+Don't you value your life?
+
+@6013.1
+...Your head will make a fine example.
+
+@6013.2
+Shall I make sure you never talk like that again?
+
+@6013.3
+You're not leaving here alive.
+
+@6013.4
+Insolent fool! I'll lop that head off.
+
+@6013.5
+...It seems you don't value your life.
+
+@6013.6
+Men, tear this fellow apart!
+
+@6013.7
+Rude wretch. Cut off this fool's head!
+
+@6014
+Such insolence! This I cannot forgive.
+
+@6014.1
+Enjoy your big talk while it lasts.
+
+@6014.2
+You've really made me angry now.
+
+@6014.3
+You want a fight? You've got one!
+
+@6014.4
+Meet me on the battlefield and I'll show no mercy.
+
+@6014.5
+Curse you! I will crush you, mark my words.
+
+@6014.6
+Talk like that, and you'd better be ready.
+
+@6014.7
+Curse you! You won't leave here alive!
+
+@6015
+Now you've done it. I'm truly angry.
+
+@6015.1
+After talk like that, you'd better be prepared.
+
+@6015.2
+You sure don't hold back, do you?
+
+@6015.3
+You bastard. I'll pound you flat.
+
+@6015.4
+Men, prepare for battle!
+
+@6015.5
+You'll regret those words.
+
+@6015.6
+I'll trample your fort to dust.
+
+@6015.7
+So this is a declaration of war.
+
+@6017
+(Cooler-headed than I expected, eh?)
+
+@6017.1
+(I'm too nice for this kind of job.)
+
+@6017.2
+Huh, so you've got a brain. I'm a little impressed.
+
+@6017.3
+(I'll just have to come back another time.)
+
+@6017.4
+(How very galling...)
+
+@6017.5
+Well done, I must say.
+
+@6017.6
+(I feel like I was made a fool of.)
+
+@6017.7
+(I was neatly brushed off.)
+
+@6018
+(Not taking the bait. Admirable, for an enemy.)
+
+@6018.1
+You're smarter than you look.
+
+@6018.2
+Hmph, not bad at all.
+
+@6018.3
+(Feels like they're laughing at me.)
+
+@6018.4
+(Did they see through my plan?)
+
+@6018.5
+(It seems I need a better scheme.)
+
+@6018.6
+(Never thought they wouldn't take the bait.)
+
+@6018.7
+(It feels like I was the one provoked.)
+
+@6019
+(My taunts fell flat, it seems.)
+
+@6019.1
+(I need to learn better insults.)
+
+@6019.2
+Hm, you've got a level head on you.
+
+@6019.3
+(Hm, not as simple as I thought.)
+
+@6019.4
+(I seem to have failed to anger them.)
+
+@6019.5
+(I'll think up another plan.)
+
+@6019.6
+You're smarter than I thought.
+
+@6019.7
+(Hm, the provocation didn't work.)
+
+@6021
+(Go on, get angrier.)
+
+@6021.1
+(I do like simple people.)
+
+@6021.2
+(Provoking them is easy.)
+
+@6021.3
+(They fell for it so easily!)
+
+@6021.4
+(What a fool.)
+
+@6021.5
+(They took the bait. Heh heh heh.)
+
+@6021.6
+(Just as I planned.)
+
+@6021.7
+(Heh heh, all according to plan.)
+
+@6022
+(Heh heh, right where I want them.)
+
+@6022.1
+(Provoking them is a snap.)
+
+@6022.2
+(Ooh, scary! Heaven preserve me.)
+
+@6022.3
+(Get angry, get angry! Ha ha ha!)
+
+@6022.4
+(It worked! They took the bait!)
+
+@6022.5
+(The provocation worked. How delightful.)
+
+@6022.6
+(Easy as pie for the likes of me.)
+
+@6022.7
+(They fell for the provocation so easily. What a fool.)
+
+@6023
+(What a fool.)
+
+@6023.1
+(Heh, I've really gotten under their skin.)
+
+@6023.2
+(Looks like the provocation worked.)
+
+@6023.3
+(Pfft, taunting's a breeze.)
+
+@6023.4
+(Simple people are easy to deal with.)
+
+@6023.5
+(They took the bait. How simple.)
+
+@6023.6
+Come and attack anytime you like.
+
+@6023.7
+(Now the enemy will surely attack.)
+
+@6025
+(Angering rebels is easy.)
+
+@6025.1
+(This job was easy.)
+
+@6025.2
+(Rebels are so easy to play.)
+
+@6025.3
+(I made them angry!)
+
+@6025.4
+(A great success!)
+
+@6025.5
+(Come and attack my fort, then.)
+
+@6025.6
+(Rebels have no brains either, it seems.)
+
+@6025.7
+(The provocation worked better than expected.)
+
+@6026
+Well, best be running along, eh?
+
+@6026.1
+I'm rather fond of my life, so bye-bye!
+
+@6026.2
+Provoking envoys risk their necks, you know.
+
+@6026.3
+Don't get so mad. Well, see ya!
+
+@6026.4
+Provoking envoys risk their necks. I hate this job.
+
+@6026.5
+Well then, everyone, farewell.
+
+@6026.6
+That's all I came to say. So long.
+
+@6026.7
+Better run before they cut my head off.
+
+@6027
+I'll be waiting at my fort.
+
+@6027.1
+If you're mad, you're welcome to attack.
+
+@6027.2
+Come and attack my fort.
+
+@6027.3
+Come and get me!
+
+@6027.4
+Let's settle this in battle.
+
+@6027.5
+I look forward to the battle.
+
+@6027.6
+I'll be waiting, itching for a fight.
+
+@6027.7
+I'll be waiting, ready for war.
+
+@6029
+Oh dear, I've forgotten my errand. Must be my age.
+
+@6029.1
+Oh, um... N-never mind!
+
+@6029.2
+Oh, nah. I just got a sudden urge to see your face.
+
+@6029.3
+No goods here, so what's the use... Uh, never mind me.
+
+@6029.4
+Er, well, um... Nice weather today, isn't it?
+
+@6029.5
+Oh! I just remembered urgent business. Excuse me.
+
+@6029.6
+Nothing much. Thought we could share a drink.
+
+@6029.7
+Nothing here at all... Oh, I'm talking to myself. Pay no mind.
+
+@6030
+I just came to tease you a bit.
+
+@6030.1
+Oh, I forgot why I came. Sorry.
+
+@6030.2
+I just came to see that silly face of yours.
+
+@6030.3
+Truth is, I don't have any business here.
+
+@6030.4
+Well, I have no particular business.
+
+@6030.5
+I merely came on a whim.
+
+@6030.6
+Huh, a wasted trip.
+
+@6030.7
+Oh, I have no business here, really.
+
+@6031
+Thought I'd just drop by and say hello.
+
+@6031.1
+Won't you visit my fort sometime?
+
+@6031.2
+It was nothing important. Take care now.
+
+@6031.3
+I forgot my errand. Ha ha ha!
+
+@6031.4
+It was nothing important, really. Well then.
+
+@6031.5
+I simply wished to have a long talk with you.
+
+@6031.6
+Well, I'm done here. See you.
+
+@6031.7
+How about a drink together sometime?
+
+@6033
+Well, since you've come, do stay a while.
+
+@6033.1
+You seem so flustered. Why not stay for tea?
+
+@6033.2
+You're acting strange.
+
+@6033.3
+Anyway, let's have a drink.
+
+@6033.4
+Please, make yourself at home.
+
+@6033.5
+Something seems off about you.
+
+@6033.6
+Hm, what an odd fellow.
+
+@6033.7
+Shall we hold a grand feast tonight?
+
+@6034
+What a rude lout.
+
+@6034.1
+Well, how rude!
+
+@6034.2
+Trying to anger me, are you?
+
+@6034.3
+You bastard, making fun of me!
+
+@6034.4
+I will never forget this insult.
+
+@6034.5
+Even mockery has its limits, sir.
+
+@6034.6
+You've got guts, picking a fight with me.
+
+@6034.7
+Damn you, how dare you mock me!
+
+@6035
+Hmm, there's something odd about how they act.
+
+@6035.1
+What was that all about?
+
+@6035.2
+Bad lie. It's obvious.
+
+@6035.3
+Something fishy about this one.
+
+@6035.4
+Hm, what did they come here for?
+
+@6035.5
+I can't tell what you're thinking.
+
+@6035.6
+Something fishy about this one.
+
+@6035.7
+They seem to be plotting something...
+
+@6037
+We're allied, so you won't mind giving me this much in goods, eh?
+
+@6037.1
+As proof of our lasting pact, give me this much in goods.
+
+@6037.2
+Come on, we're allies. Give me this much in goods.
+
+@6037.3
+We're allies, so hand over this much in goods.
+
+@6037.4
+As proof of our pact, would you give us this much in goods?
+
+@6037.5
+As proof of our pact, I would like this much in goods.
+
+@6037.6
+We're allies, aren't we? Hand over this much in goods.
+
+@6037.7
+For the sake of our pact, I would like this much in goods.
+
+@6038
+Could you spare me this much in aid?
+
+@6038.1
+Won't you give me this much in goods?
+
+@6038.2
+I'd like this much in goods, you know.
+
+@6038.3
+Give me this much in goods.
+
+@6038.4
+How about this much in goods?
+
+@6038.5
+I would be glad of some goods.
+
+@6038.6
+I came to get this much in goods.
+
+@6038.7
+We'd really like this much in goods.
+
+@6039
+For the sake of our pact, spare me some goods, eh?
+
+@6039.1
+Might I have just a little in goods?
+
+@6039.2
+We're allies, so give me just a bit in goods.
+
+@6039.3
+Hand me this much in goods, huh?
+
+@6039.4
+Might I have this much in goods?
+
+@6039.5
+Forgive me, but could you give us this much in goods?
+
+@6039.6
+Spare me some goods, will you?
+
+@6039.7
+I'd like you to spare us some goods.
+
+@6040
+Might I have this much in goods, eh?
+
+@6040.1
+I'd like you to share this much in goods. How about it?
+
+@6040.2
+I want this much in goods. Can't you swing it?
+
+@6040.3
+C'mon, give me this much in goods.
+
+@6040.4
+Could I have this much in goods?
+
+@6040.5
+Would you aid us with this much in goods?
+
+@6040.6
+How about giving me this much in goods?
+
+@6040.7
+I'd like this much in goods, please.
+
+@6041
+For pity's sake, share this much in goods with me.
+
+@6041.1
+Please, I beg you. Spare us this much in goods.
+
+@6041.2
+Couldn't you give me this much in goods?
+
+@6041.3
+I want this much in goods, see.
+
+@6041.4
+Do a good deed and help us with this much in goods.
+
+@6041.5
+Forgive me, but could you possibly give us this much in goods?
+
+@6041.6
+I want this much in goods. What do you say?
+
+@6041.7
+We need this much in goods. Please!
+
+@6043
+Our pact is still young, you see.
+
+@6043.1
+We are only allies, nothing more.
+
+@6043.2
+I'd hate to lend it and never see it back.
+
+@6043.3
+I'm not lending you anything.
+
+@6043.4
+I don't trust you completely.
+
+@6043.5
+I have nothing on hand now, so I must decline.
+
+@6043.6
+We're not close enough for lending and borrowing.
+
+@6043.7
+We're not close enough for me to give you goods.
+
+@6044
+You came all this way to say that?
+
+@6044.1
+How very amusing.
+
+@6044.2
+Ha, good one.
+
+@6044.3
+Who do you think you're talking to?
+
+@6044.4
+Do you realize what you're asking?
+
+@6044.5
+As jokes go, that one is rather dull.
+
+@6044.6
+Enough with the jokes.
+
+@6044.7
+Are you talking in your sleep?
+
+@6045
+I've nothing to lend to rebels!
+
+@6045.1
+I have no money for bad people.
+
+@6045.2
+Rebel, and still acting so high and mighty!
+
+@6045.3
+Lend to a crook? No way!
+
+@6045.4
+I decline.
+
+@6045.5
+A rebel's jokes really are something else.
+
+@6045.6
+I'd sooner throw it away than give it to a rebel.
+
+@6045.7
+Lend to a rebel? Never!
+
+@6046
+I'm not so charitable as to give to strangers.
+
+@6046.1
+You can't just spring that on me.
+
+@6046.2
+Is that all? Then off with you.
+
+@6046.3
+I only lend to friends, pal.
+
+@6046.4
+You say the strangest things.
+
+@6046.5
+Why must I give it to you?
+
+@6046.6
+No.
+
+@6046.7
+I'm not so soft as to give things to a perfect stranger.
+
+@6047
+We are allied, but I must decline.
+
+@6047.1
+Sorry, even though we're allied.
+
+@6047.2
+I'll have to pass this time.
+
+@6047.3
+I'm sorry. I can't spare it now.
+
+@6047.4
+You may think it poor of us, with a pact and all...
+
+@6047.5
+It pains me, with our pact and all, but please forgive me.
+
+@6047.6
+I'm sorry, but I must say no.
+
+@6047.7
+I am sorry, but we are hard pressed ourselves.
+
+@6048
+I would like to do all I can, but really...
+
+@6048.1
+I'd help you if I could...
+
+@6048.2
+Sorry. Times are hard here, too.
+
+@6048.3
+We're scraping by ourselves.
+
+@6048.4
+Our own purse is thin as well. Sorry.
+
+@6048.5
+I am sorry. One cannot give what one lacks...
+
+@6048.6
+I can't spare any for others.
+
+@6048.7
+Please forgive us just this once.
+
+@6049
+We're hard up too. Don't take it badly.
+
+@6049.1
+I'm truly sorry. We're hard up, too.
+
+@6049.2
+You shouldn't lean on others so much, you know.
+
+@6049.3
+Not now. Come again.
+
+@6049.4
+Sorry, but I must decline. Please don't be offended.
+
+@6049.5
+We don't have much to spare, either...
+
+@6049.6
+We're not rich enough to give to others.
+
+@6049.7
+Sorry, but it seems we can't spare it.
+
+@6051
+Don't be greedy. Settle for half.
+
+@6051.1
+That's a bit too much. Half would be fine.
+
+@6051.2
+Half. That's all I can give.
+
+@6051.3
+Half should do.
+
+@6051.4
+I can't give that much. Please settle for half.
+
+@6051.5
+I can't hand over that much. How about half?
+
+@6051.6
+Cheeky fool. Settle for half.
+
+@6051.7
+That's a bit much. How about half?
+
+@6052
+Half, perhaps, I could part with.
+
+@6052.1
+Half, I could give you.
+
+@6052.2
+Half. Take it and be happy.
+
+@6052.3
+I'll give you only half.
+
+@6052.4
+I can't give that much. Half should be fine, though.
+
+@6052.5
+Out of pity, I'll give you half.
+
+@6052.6
+I'll grant you half.
+
+@6052.7
+Half, if that'll do. And be grateful!
+
+@6053
+I can only hand over half. Don't think badly of me.
+
+@6053.1
+I'm sorry. I can only give half.
+
+@6053.2
+You'll have to settle for half, sorry.
+
+@6053.3
+Then I'll give you half.
+
+@6053.4
+I can give half.
+
+@6053.5
+Half is the most I can give.
+
+@6053.6
+I can only give about half.
+
+@6053.7
+We're hard up, so please accept just half.
+
+@6054
+Half is all I can manage.
+
+@6054.1
+Half is the most I can give.
+
+@6054.2
+If half is all right, you can have it.
+
+@6054.3
+Half, then. Deal.
+
+@6054.4
+If half would do...
+
+@6054.5
+If half will do, here you are.
+
+@6054.6
+Half will have to do.
+
+@6054.7
+I can hand over only half.
+
+@6055
+Half, and be content with that.
+
+@6055.1
+Please be satisfied with half.
+
+@6055.2
+Half, and call it a deal.
+
+@6055.3
+Here, take half and scram.
+
+@6055.4
+Only half, but here you are.
+
+@6055.5
+I shall give you half, then.
+
+@6055.6
+Half won't break me.
+
+@6055.7
+I suppose I can give you half.
+
+@6057
+Well, all right. Take it.
+
+@6057.1
+All right. We are allies, after all.
+
+@6057.2
+Oh, why not.
+
+@6057.3
+All right, all right.
+
+@6057.4
+Very well. I'll give it to you.
+
+@6057.5
+Proof of our pact? Fine, why not.
+
+@6057.6
+I'll let you have it. Take it.
+
+@6057.7
+Hmm, well, all right.
+
+@6058
+I have goods to spare, so all right.
+
+@6058.1
+All right. Take it.
+
+@6058.2
+Sure. Take it.
+
+@6058.3
+Fine. Take it, take it.
+
+@6058.4
+Please, help yourself.
+
+@6058.5
+Very well. Take as much as you like.
+
+@6058.6
+Take it.
+
+@6058.7
+I'm in a good mood today. All right.
+
+@6059
+Don't hold back.
+
+@6059.1
+Just this much? That's easy.
+
+@6059.2
+Sure, why not.
+
+@6059.3
+Gotta help out a pal.
+
+@6059.4
+Certainly. Please, go ahead.
+
+@6059.5
+Certainly, I have no objection.
+
+@6059.6
+Sure. Take it.
+
+@6059.7
+Of course. Please take it.
+
+@6060
+For you, gladly.
+
+@6060.1
+Just this much? Then please, take it.
+
+@6060.2
+If this is enough, take it.
+
+@6060.3
+Fine. You'll put it to good use.
+
+@6060.4
+I'd be happy if you put it to use.
+
+@6060.5
+A famous hero visits us. How could I send you home empty-handed?
+
+@6060.6
+Huh, you're poorer than I thought. Fine.
+
+@6060.7
+I have long heard your name. Please, take it.
+
+@6061
+If you insist, it can't be helped.
+
+@6061.1
+Only because it's you.
+
+@6061.2
+I'm in a good mood today, so I'll make an exception.
+
+@6061.3
+Fine.
+
+@6061.4
+Understood. Here you are.
+
+@6061.5
+Yes, all right.
+
+@6061.6
+If you must have it, so be it.
+
+@6061.7
+If it's you asking, I can hardly refuse.
+
+@6063
+Bah, I don't have that many goods.
+
+@6063.1
+We're too poor to have that many goods.
+
+@6063.2
+Where would we get that many goods, huh?
+
+@6063.3
+I ain't got that much.
+
+@6063.4
+We don't have quite that many goods.
+
+@6063.5
+We lack the goods you ask for.
+
+@6063.6
+Got nowhere near that much.
+
+@6063.7
+We don't have that many goods.
+
+@6064
+In all my years, I've never seen that many goods!
+
+@6064.1
+We have nowhere near that many goods.
+
+@6064.2
+As if I'd have that many goods lying around!
+
+@6064.3
+No way I got that much stuff.
+
+@6064.4
+If only we had that many goods...
+
+@6064.5
+I'm sorry, but we don't have that many goods.
+
+@6064.6
+That many goods? Don't have 'em.
+
+@6064.7
+I'd love to give them, but we don't have that many goods...
+
+@6066
+Then let's deepen our friendship a little more, eh?
+
+@6066.1
+Looks like we'd better get closer first.
+
+@6066.2
+I see your point.
+
+@6066.3
+You have a point there.
+
+@6066.4
+You make a fair point.
+
+@6066.5
+Perhaps we should get to know each other better.
+
+@6066.6
+Maybe we should get closer first.
+
+@6066.7
+I see. Perhaps so.
+
+@6067
+I can't stand that insult.
+
+@6067.1
+How humiliating...
+
+@6067.2
+You've really made me angry.
+
+@6067.3
+I'll remember this day as long as I live!
+
+@6067.4
+You didn't have to put it like that.
+
+@6067.5
+Why, the insolence!
+
+@6067.6
+You went too far. Remember this!
+
+@6067.7
+I'll repay this humiliation a hundredfold.
+
+@6068
+You've a rude tongue, friend.
+
+@6068.1
+Is that how you treat a guest?
+
+@6068.2
+You've got guts, turning down our request.
+
+@6068.3
+Damn rebel!
+
+@6068.4
+It was a mistake to rely on a rebel.
+
+@6068.5
+You haven't a shred of manners.
+
+@6068.6
+Who do you think you're kidding?
+
+@6068.7
+Insolent rebel!
+
+@6069
+The talks seem to have failed.
+
+@6069.1
+Looks like the talks failed.
+
+@6069.2
+I guess it was too much to ask.
+
+@6069.3
+The talks failed.
+
+@6069.4
+Why did I ever come here?
+
+@6069.5
+There is a way to say no, you know.
+
+@6069.6
+Damn you, I won't forget this!
+
+@6069.7
+It seems we failed.
+
+@6070
+Forgive an old man for asking too much.
+
+@6070.1
+I'm sorry for asking too much.
+
+@6070.2
+I may have asked for too much. Sorry.
+
+@6070.3
+No, don't worry about it.
+
+@6070.4
+It seems we asked too much.
+
+@6070.5
+My demand was perhaps too harsh.
+
+@6070.6
+Maybe that was too much to ask.
+
+@6070.7
+I asked for too much. I'm sorry.
+
+@6071
+Nothing gained, then.
+
+@6071.1
+Got nothing this time.
+
+@6071.2
+I had a feeling it would fail.
+
+@6071.3
+I'll go home empty-handed today.
+
+@6071.4
+I beg your pardon, then.
+
+@6071.5
+I'll come again.
+
+@6071.6
+Looks like the talks failed.
+
+@6071.7
+I see. So that's how it is.
+
+@6072
+Well then, it can't be helped.
+
+@6072.1
+I asked too much, sorry.
+
+@6072.2
+If you're poor, it can't be helped.
+
+@6072.3
+Sorry for asking too much.
+
+@6072.4
+Then I'll come again another time.
+
+@6072.5
+I seem to have troubled you.
+
+@6072.6
+Fine. I'll leave it there for today.
+
+@6072.7
+I see. It can't be helped.
+
+@6074
+Yes, that will do.
+
+@6074.1
+That is quite enough.
+
+@6074.2
+Even half is fine.
+
+@6074.3
+Then that'll do.
+
+@6074.4
+That much will be fine.
+
+@6074.5
+I'll settle for that.
+
+@6074.6
+Fine. I'll take it.
+
+@6074.7
+That is enough.
+
+@6075
+This measly bit? Well, fine.
+
+@6075.1
+Thank you.
+
+@6075.2
+Even half is something.
+
+@6075.3
+Good thing I aimed high.
+
+@6075.4
+It pays to ask.
+
+@6075.5
+What a generous person you are.
+
+@6075.6
+Better than nothing.
+
+@6075.7
+I'll take what I'm given, even this.
+
+@6076
+Much obliged.
+
+@6076.1
+Thank you so much. That's why I like you.
+
+@6076.2
+Sorry, I keep taking from you.
+
+@6076.3
+That's enough.
+
+@6076.4
+We hope for your continued favor.
+
+@6076.5
+I am grateful.
+
+@6076.6
+Thanks. I owe you again.
+
+@6076.7
+Thank you very much.
+
+@6077
+Even this is plenty, truly.
+
+@6077.1
+I won't forget your kindness.
+
+@6077.2
+You're nicer than you look.
+
+@6077.3
+You're a good one.
+
+@6077.4
+I'm grateful.
+
+@6077.5
+A trusted friend is a treasure.
+
+@6077.6
+Thanks. I'll take it.
+
+@6077.7
+That's quite enough. Much obliged.
+
+@6078
+That will do.
+
+@6078.1
+I don't mind at all.
+
+@6078.2
+Even half is welcome.
+
+@6078.3
+Yeah, that's fine.
+
+@6078.4
+This much is quite enough.
+
+@6078.5
+Half is enough for me.
+
+@6078.6
+I'll let that do.
+
+@6078.7
+Half is perfectly all right.
+
+@6080
+Ah, a person of real character.
+
+@6080.1
+Thank you. I'm so happy.
+
+@6080.2
+That's what pacts are for, huh?
+
+@6080.3
+Thanks. You're a good one.
+
+@6080.4
+I'm glad we have a pact.
+
+@6080.5
+Thank you, as ever. I'm in your debt.
+
+@6080.6
+I have a new respect for you.
+
+@6080.7
+A friend in need is a friend indeed.
+
+@6081
+Well, well, much obliged.
+
+@6081.1
+I've a new respect for you.
+
+@6081.2
+Well, thanks for now.
+
+@6081.3
+You're awfully flush today, huh?
+
+@6081.4
+I never thought you'd agree.
+
+@6081.5
+I never thought you'd consent...
+
+@6081.6
+What's gotten into you?
+
+@6081.7
+...Well, thank you.
+
+@6082
+How fortunate. I am grateful.
+
+@6082.1
+Thank you for your warm friendship.
+
+@6082.2
+I'm glad we made a pact with you.
+
+@6082.3
+I won't forget this favor.
+
+@6082.4
+What a generous person.
+
+@6082.5
+To think someone like you lives in this age.
+
+@6082.6
+Thanks. I owe you.
+
+@6082.7
+You are a true hero.
+
+@6083
+What a big heart you have!
+
+@6083.1
+I was right to come here.
+
+@6083.2
+Let me thank you.
+
+@6083.3
+Deal.
+
+@6083.4
+Thank you for your generosity.
+
+@6083.5
+I look forward to working with you.
+
+@6083.6
+Thanks, that's a big help.
+
+@6083.7
+You're too kind, truly.
+
+@6084
+Most kind of you, most kind.
+
+@6084.1
+You're someone to rely on.
+
+@6084.2
+Almost feels like I'm imposing.
+
+@6084.3
+Wow, you're a real pal!
+
+@6084.4
+I'm almost embarrassed.
+
+@6084.5
+How courteous. I gratefully accept.
+
+@6084.6
+Well, that's real decent of you.
+
+@6084.7
+Now there's someone who listens to reason.
+
+@6086
+Bah, what a useless sort.
+
+@6086.1
+So you were that poor.
+
+@6086.2
+Looks like I came to the wrong place.
+
+@6086.3
+I should have gone to a richer fort.
+
+@6086.4
+Useless fellow.
+
+@6086.5
+Then I have no business here.
+
+@6086.6
+Got my hopes up for nothing.
+
+@6086.7
+That's unfortunate.
+
+@6087
+How careless of me.
+
+@6087.1
+I guess I asked for too much.
+
+@6087.2
+Oh well, it can't be helped.
+
+@6087.3
+Oh, my bad.
+
+@6087.4
+Oh, it was my fault. I'm sorry.
+
+@6087.5
+I'm sorry for asking too much.
+
+@6087.6
+Well, sorry about that.
+
+@6087.7
+Then it can't be helped.
+

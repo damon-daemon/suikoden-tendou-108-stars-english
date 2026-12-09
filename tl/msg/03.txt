@@ -1,0 +1,2091 @@
+@3001
+Well, well. After all the work of building it, eh?
+
+@3001.1
+What's the point of tearing it down?
+
+@3001.2
+I don't get you at all, honey.
+
+@3001.3
+Boss, I don't get what you're thinking.
+
+@3001.4
+What on earth do you mean by this, sir?
+
+@3001.5
+I confess I fail to grasp the intent here.
+
+@3001.6
+We built it, and now you wreck it?
+
+@3001.7
+Brother, I don't really understand your plan.
+
+@3002
+I'm feeling a bit worn out, I'm afraid...
+
+@3002.1
+Ugh, I just can't be bothered anymore.
+
+@3002.2
+I'm tired today, and that's that.
+
+@3002.3
+Even I want a day off now and then.
+
+@3002.4
+I'm completely wiped out.
+
+@3002.5
+My body won't do as I tell it.
+
+@3002.6
+Tough as I am, even I need a rest.
+
+@3002.7
+I don't want to work for a while.
+
+@3004
+We ought to look after what we've built.
+
+@3004.1
+Building is hard work, but wrecking is over in a moment.
+
+@3004.2
+Smashing things clears the head.
+
+@3004.3
+Smashing things is fun!
+
+@3004.4
+Smashing things feels so good.
+
+@3004.5
+Wrecking is easier than building.
+
+@3004.6
+Wrecking beats building. More fun!
+
+@3004.7
+It feels good to smash things.
+
+@3005
+Such a waste, that...
+
+@3005.1
+You shouldn't tear things down too often.
+
+@3005.2
+Then why build it in the first place?
+
+@3005.3
+I want to smash the rest too!
+
+@3005.4
+We built it, and now you'll wreck it...
+
+@3005.5
+I'm reluctant to remove what we built so carefully.
+
+@3005.6
+You should have planned ahead from the start.
+
+@3005.7
+This might hurt our reputation, sir.
+
+@3006
+Clearing things away is vital for the fort to grow.
+
+@3006.1
+If it's for the fort's growth, it can't be helped.
+
+@3006.2
+Sometimes you have to clear things out.
+
+@3006.3
+Who cares why we're tearing it down?
+
+@3006.4
+Clearing it away is unavoidable.
+
+@3006.5
+It is necessary so the fort may keep growing.
+
+@3006.6
+This is a move to help the fort grow.
+
+@3006.7
+It's for the good of the fort.
+
+@3007
+Phew, somehow we got it torn down.
+
+@3007.1
+The demolition's finished.
+
+@3007.2
+Tore it down, just as planned.
+
+@3007.3
+Whew, finally got it torn down!
+
+@3007.4
+I managed to get it torn down somehow. Ah, I'm beat.
+
+@3007.5
+The demolition is complete.
+
+@3007.6
+Tearing it down was easy.
+
+@3007.7
+The demolition's done!
+
+@3009
+Ach, I've gone and hurt myself.
+
+@3009.1
+Eek!
+
+@3009.2
+How careless of me, of all people. Ouch!
+
+@3009.3
+Whoa, ow!
+
+@3009.4
+Oops! I wasn't paying attention.
+
+@3009.5
+I was careless, I'm sorry.
+
+@3009.6
+D-damn!
+
+@3009.7
+A moment's lapse, and now this...
+
+@3011
+Did you have to drag me down with you?
+
+@3011.1
+Hey, watch out! Eek!
+
+@3011.2
+Keep the hurt to yourself, dear... Ahh!
+
+@3011.3
+Why do I have to get hurt too?
+
+@3011.4
+W-why me too...?
+
+@3011.5
+Please don't drag me down with you.
+
+@3011.6
+You rat, dragging me into it too!
+
+@3011.7
+H-hey, let go of my clothes! Waah!
+
+@3013
+My back's bad, you see.
+
+@3013.1
+I don't like this smelly fish work.
+
+@3013.2
+I can't put up with this kind of work.
+
+@3013.3
+I don't much want to work.
+
+@3013.4
+All we do is work, work, work.
+
+@3013.5
+Show us a little consideration now and then, sir.
+
+@3013.6
+We're worked to the bone.
+
+@3013.7
+This is a drag.
+
+@3015
+Old age goes straight to the back.
+
+@3015.1
+Ah, I'm exhausted.
+
+@3015.2
+I don't feel well.
+
+@3015.3
+Man, I'm kinda beat.
+
+@3015.4
+I've reached my limit.
+
+@3015.5
+I'd like to ask for a little rest.
+
+@3015.6
+Give us a break already.
+
+@3015.7
+I'm worn out. I've got no strength.
+
+@3016
+It's a bit hard on an old man.
+
+@3016.1
+You could give us a break now and then.
+
+@3016.2
+Give me a little rest, will you?
+
+@3016.3
+I'm feeling worn out.
+
+@3016.4
+Without rest my body will fall apart.
+
+@3016.5
+We've worked, so please give us a rest.
+
+@3016.6
+Even a great man like me gets a bit tired.
+
+@3016.7
+Phew, I'm getting tired.
+
+@3018
+The fish are flopping about!
+
+@3018.1
+There sure are a lot of fish.
+
+@3018.2
+Lots and lots of fish!
+
+@3018.3
+Those fish look tasty.
+
+@3018.4
+There are plenty of fish here.
+
+@3018.5
+Fish swarming all over the place!
+
+@3018.6
+Fish, fish everywhere!
+
+@3019
+The river water's clear and lovely.
+
+@3019.1
+This river's pretty.
+
+@3019.2
+The river water sparkles.
+
+@3019.3
+What if I fall in the river?
+
+@3019.4
+What a beautiful river.
+
+@3019.5
+This river is fine and clear.
+
+@3020
+Grabbing fish is gross!
+
+@3020.1
+You catch fish bare-handed.
+
+@3020.2
+Let's catch fish by hand.
+
+@3020.3
+Ow! A fish bit me!
+
+@3020.4
+Careful unhooking it, or it'll get away.
+
+@3020.5
+I'll spear the fish with a harpoon!
+
+@3020.6
+Fish go in the creel.
+
+@3021
+I'd love a dip.
+
+@3021.1
+Shall we go for a swim?
+
+@3021.2
+The water's cold!
+
+@3021.3
+What if I drown in the river?
+
+@3021.4
+Let's keep the river clean.
+
+@3021.5
+This river's dirty.
+
+@3021.6
+Let's clean up this river.
+
+@3022
+I do like fish soup.
+
+@3022.1
+Fish is good, isn't it?
+
+@3022.2
+I'll crunch it down, bones and all!
+
+@3022.3
+Fish just smells too fishy for me...
+
+@3022.4
+White fish is my favorite.
+
+@3022.5
+River fish aren't bad at all.
+
+@3022.6
+Fish is quite tasty.
+
+@3023
+I hooked a boot!
+
+@3023.1
+Huh? All I caught was a boot.
+
+@3023.2
+My line's snagged.
+
+@3023.3
+The bait's gone.
+
+@3024
+There are plenty of ways to cook fish, you know.
+
+@3024.1
+Raw fish is good too.
+
+@3024.2
+Wonder if this fish is edible.
+
+@3024.3
+Fish must never be eaten raw.
+
+@3024.4
+Let's grill the fish we caught.
+
+@3025
+A swan's bathing over there.
+
+@3025.1
+The wild geese are flying off.
+
+@3025.2
+A carp climbing the falls!
+
+@3025.3
+A fine catch today, isn't it?
+
+@3025.4
+What a haul!
+
+@3026
+The fish got away. How annoying!
+
+@3026.1
+It got away? I'm crushed.
+
+@3026.2
+Oh, the fish got away.
+
+@3026.3
+Lost the fish. What a letdown.
+
+@3026.4
+The one that got away is always the big one.
+
+@3026.5
+Tch, the fish got away from me!
+
+@3026.6
+The fish I hooked got away.
+
+@3027
+My rod got swept away!
+
+@3027.1
+A fish snapped my line.
+
+@3027.2
+There's a hole in the net.
+
+@3027.3
+Uh, there's a hole in the bottom of the boat.
+
+@3027.4
+Looks like I'm going home empty-handed.
+
+@3027.5
+Damn, the rod snapped! Who's paying for it?
+
+@3027.6
+Can't get a bite.
+
+@3028
+Now I stink of fish. Yuck!
+
+@3028.1
+I hate the smell of fish.
+
+@3028.2
+Fishing all day, every day.
+
+@3028.3
+I'm sick of fishing already.
+
+@3028.4
+Fish don't bite when you want them to.
+
+@3028.5
+The fish have thinned out lately.
+
+@3028.6
+We'd better not overfish.
+
+@3029
+What a catch!
+
+@3029.1
+Hooked one clean on a single line!
+
+@3029.2
+Heave-ho, heave-ho!
+
+@3029.3
+I want to eat a golden carp.
+
+@3029.4
+Fishing is no easy job.
+
+@3029.5
+Put your back into hauling that net!
+
+@3029.6
+Carp is a must for any feast.
+
+@3030
+The scales glitter so prettily.
+
+@3030.1
+The sunset on the river is lovely.
+
+@3030.2
+The sun's setting beyond the river.
+
+@3030.3
+It's lonely around here.
+
+@3030.4
+The river's so quiet, it's creepy.
+
+@3030.5
+The water's stagnant.
+
+@3030.6
+A river with nobody around is eerie.
+
+@3031
+A crab is crawling by the stream.
+
+@3031.1
+It makes me cranky when nothing bites.
+
+@3031.2
+So many creatures live in the river.
+
+@3031.3
+Watching the water, I feel like it'll pull me in.
+
+@3031.4
+Patience is the heart of fishing.
+
+@3031.5
+Not a single bite!
+
+@3031.6
+Bet this is a secret fishing spot.
+
+@3032
+It takes more strength than you'd think.
+
+@3032.1
+Fishing is all about skill.
+
+@3032.2
+Catch fish. Eat fish. Catch more fish.
+
+@3032.3
+It's a surprisingly dull job.
+
+@3032.4
+Let's look for where the fish are.
+
+@3032.5
+I'll haul in a whole netful!
+
+@3032.6
+Fishing all the time isn't good for you.
+
+@3033
+Whoa, this fish has jagged teeth!
+
+@3033.1
+Any fish is good eating!
+
+@3033.2
+Which fish are the tastiest, I wonder?
+
+@3033.3
+Can you even eat this fish?
+
+@3033.4
+Fish is fine food.
+
+@3034
+Anyone who gets seasick is half a man.
+
+@3034.1
+I think I'm a little seasick.
+
+@3034.2
+I may have a touch of seasickness.
+
+@3034.3
+The boat's rocking. I feel sick.
+
+@3034.4
+I can't take the seasickness.
+
+@3034.5
+I seem to be seasick.
+
+@3034.6
+Ugh, seasick.
+
+@3035
+There's a knack to handling a boat.
+
+@3035.1
+Hey, somebody row the boat!
+
+@3035.2
+Rowing a boat is such a drag.
+
+@3035.3
+Rowing's fun, too!
+
+@3035.4
+Rowing is tiring.
+
+@3035.5
+My boat handling is no match for a sailor's.
+
+@3035.6
+Fishing starts with rowing the boat.
+
+@3036
+It feels great to swim in the river.
+
+@3036.1
+Messing about in boats is fun too.
+
+@3036.2
+Let's relax on the boat.
+
+@3036.3
+Shall we nap on the boat?
+
+@3036.4
+Isn't the boat rocking a bit much?
+
+@3036.5
+So this river flows all the way to the sea.
+
+@3037
+I wish I were a fish.
+
+@3037.1
+That fish looks delicious.
+
+@3037.2
+The fish look so happy swimming.
+
+@3037.3
+Fish are free. How nice.
+
+@3037.4
+What do fish live for, I wonder.
+
+@3038
+Leave the fishery work to me!
+
+@3038.1
+Sailors seem to be good at fishery work.
+
+@3038.2
+Sailors seem to like fishery work.
+
+@3038.3
+Put a sailor on fishery work and he'll get better!
+
+@3039
+Carp is a classic dish.
+
+@3039.1
+I want some eel.
+
+@3039.2
+I want to drink fresh softshell turtle blood.
+
+@3039.3
+I want to eat carp.
+
+@3040
+Do mermaids exist, I wonder?
+
+@3040.1
+Are there really mermaids?
+
+@3040.2
+Rivers must be where dragons live.
+
+@3040.3
+Where is the Dragon Palace, I wonder?
+
+@3040.4
+They say there's a land of fish-men in the south...
+
+@3041
+We mustn't overfish, either.
+
+@3041.1
+We'd better watch out for floods.
+
+@3041.2
+Let's fish where the fish are.
+
+@3041.3
+We must beware of floods.
+
+@3042
+The weather's so nice, I'm getting sleepy.
+
+@3042.1
+Lovely weather, isn't it?
+
+@3042.2
+Nice weather makes me sleepy.
+
+@3042.3
+Fine weather makes me drowsy.
+
+@3042.4
+Fine weather, perfect for fishing.
+
+@3042.5
+Working on a rainy day, of all things...
+
+@3042.6
+I'd rather be indoors.
+
+@3042.7
+The river's running fast.
+
+@3042.8
+You shouldn't do this on a rainy day.
+
+@3042.9
+With this rain, I can't even spot any fish.
+
+@3042.10
+The rain has the river rising.
+
+@3042.11
+This is no work for a snowy day.
+
+@3042.12
+I can't stand the cold.
+
+@3042.13
+Snow as far as the eye can see. What fun!
+
+@3042.14
+I want to knock off work soon.
+
+@3042.15
+I don't think we'll catch anything.
+
+@3042.16
+Cold, cold!
+
+@3042.17
+Fish are jumping all over the river!
+
+@3042.18
+Looks like rain's coming.
+
+@3042.19
+On days like this, they bite well.
+
+@3042.20
+The sky is dark. It's creepy.
+
+@3042.21
+There look to be lots of fish.
+
+@3042.22
+Will I catch anything?
+
+@3043
+Too many boatmen and the boat climbs a mountain.
+
+@3043.1
+Know the tale of Jiang Taigong and his straight hook, eh?
+
+@3043.2
+This view is like a landscape painting.
+
+@3043.3
+You shouldn't drink wine on a boat.
+
+@3043.4
+It's rough if you can't swim.
+
+@3043.5
+The river is a treasure house of life.
+
+@3043.6
+I'm all thumbs at this sort of thing.
+
+@3043.7
+Fishing takes skill too.
+
+@3043.8
+A fisherman's life is hard.
+
+@3043.9
+Maybe I'll go steal a golden carp.
+
+@3043.10
+You should fish at the crack of dawn.
+
+@3043.11
+Do fish get sick too, I wonder?
+
+@3043.12
+Better to eat fish than to catch them.
+
+@3043.13
+This is man's work, isn't it?
+
+@3043.14
+A river is a key defense point.
+
+@3044
+Rivers are vital highways.
+
+@3044.1
+They say dragons live at the bottom of rivers...
+
+@3044.2
+They say there's an island called Penglai across the sea.
+
+@3044.3
+I'm good at filleting fish.
+
+@3044.4
+I'm not cut out for fishing.
+
+@3044.5
+I like hunting better.
+
+@3044.6
+Let's dance and pray for a big catch!
+
+@3044.7
+Maybe we should build a ship.
+
+@3044.8
+Naval troops sure come in handy.
+
+@3044.9
+I hear some ferrymen rob their passengers.
+
+@3044.10
+The Flower and Rock convoys are crushing the people.
+
+@3044.11
+Seasickness is all in the mind.
+
+@3044.12
+A ladies' man doesn't do this kind of labor.
+
+@3044.13
+Fishing bait is gross.
+
+@3044.14
+I'd rather fight a war than fish.
+
+@3045
+Let's learn how to fish properly.
+
+@3045.1
+Sorcery has no spell for catching fish.
+
+@3045.2
+A fine carp fetches a good price.
+
+@3045.3
+Perfect to snack on with wine.
+
+@3045.4
+Eating fish makes your bones strong.
+
+@3045.5
+Let's eat fish once in a while, not just meat.
+
+@3045.6
+Fishing might be a kind of art.
+
+@3045.7
+Better tackle might raise the catch.
+
+@3045.8
+I can swim like a fish!
+
+@3045.9
+Guess I'll steal a few fishing tricks.
+
+@3045.10
+Could we raise fish on a farm?
+
+@3045.11
+Sashimi is basically dissecting a fish.
+
+@3045.12
+Women hate a man who smells of fish.
+
+@3045.13
+Goldfish are pretty.
+
+@3045.14
+As long as I can eat fish, I'm happy.
+
+@3047
+I won't lose to the youngsters yet!
+
+@3047.1
+My boat handling isn't bad, is it?
+
+@3047.2
+I could make it as a sailor.
+
+@3047.3
+I'm a proper sailor now.
+
+@3047.4
+I wonder if that makes me a full-fledged sailor.
+
+@3047.5
+I've gotten better at handling boats.
+
+@3047.6
+No one beats me at boat handling!
+
+@3047.7
+My sailor skill went up!
+
+@3049
+I don't like clinics.
+
+@3049.1
+So many little chores. I hate it.
+
+@3049.2
+I'll work if you give me money.
+
+@3049.3
+I'm just not in the groove.
+
+@3049.4
+It smells awful in here.
+
+@3049.5
+I don't have much heart for it.
+
+@3049.6
+I can't be bothered nursing the wounded.
+
+@3049.7
+Clinic work is heavy labor.
+
+@3051
+I'm the one who needs a bed.
+
+@3051.1
+I'm not well. Could you examine me?
+
+@3051.2
+I could use a bed here myself.
+
+@3051.3
+I'm taking a break!
+
+@3051.4
+Perfect. I'll sleep right here.
+
+@3051.5
+I'm the one who wants a rest.
+
+@3051.6
+I'll pull a blanket over me and sleep.
+
+@3051.7
+I'd like a rest myself.
+
+@3052
+The Reaper could come for me any day now.
+
+@3052.1
+I'm worn out.
+
+@3052.2
+Are you trying to kill me?
+
+@3052.3
+Down I go... thud.
+
+@3052.4
+Give me a rest or I'll drop dead!
+
+@3052.5
+I'm exhausted...
+
+@3052.6
+I'm not working anymore!
+
+@3052.7
+My body won't move.
+
+@3054
+Now then, let me have a look at you.
+
+@3054.1
+The sight of blood makes me faint.
+
+@3054.2
+Quit your bellyaching.
+
+@3054.3
+Treating patients is manual labor too.
+
+@3054.4
+Where does it hurt?
+
+@3054.5
+I'll look at the patients myself.
+
+@3054.6
+Next, please.
+
+@3055
+A broken bone. Rest and it'll mend.
+
+@3055.1
+Take care of yourself.
+
+@3055.2
+Come on, quit thrashing around.
+
+@3055.3
+Anyone who sees a doctor is soft.
+
+@3055.4
+I wish somebody would look at me.
+
+@3055.5
+I'll help with the treatment as best I can.
+
+@3055.6
+There's nothing wrong with you.
+
+@3055.7
+I'll help the doctor.
+
+@3056
+Leave it to me. I'm a master physician.
+
+@3056.1
+Doctors are so dreamy.
+
+@3056.2
+Watch out, there are quacks too.
+
+@3056.3
+Doctors are amazing.
+
+@3056.4
+I'll boil some water.
+
+@3056.5
+I'll be useful as an assistant.
+
+@3056.6
+I don't trust doctors.
+
+@3056.7
+They say there's a doctor called the Divine Physician.
+
+@3057
+In my hands, any illness is cured at once.
+
+@3057.1
+Could a woman like me become a doctor?
+
+@3057.2
+Come on, don't make me fuss over you.
+
+@3057.3
+Could I become a doctor too?
+
+@3057.4
+Doctors make good money.
+
+@3057.5
+Patients, please stay quiet.
+
+@3057.6
+Hey, don't thrash around!
+
+@3057.7
+Maybe I'll take up the medical arts.
+
+@3058
+Behold my celebrated knife work!
+
+@3058.1
+Hmm, so that's what the insides look like.
+
+@3058.2
+So this is the anesthetic... zzz.
+
+@3058.3
+My job is holding the wounded down.
+
+@3058.4
+Watching the surgery, I feel kind of faint...
+
+@3058.5
+Medicine is advancing remarkably.
+
+@3058.6
+Want me to do the cutting?
+
+@3058.7
+Learning medicine can't hurt.
+
+@3059
+Physician, heal thyself.
+
+@3059.1
+Keep quiet in the clinic, please.
+
+@3059.2
+Hey! Stop running around!
+
+@3059.3
+It's so quiet here it's stifling.
+
+@3059.4
+We can't skip the daily cleaning.
+
+@3059.5
+Let's keep the clinic clean.
+
+@3059.6
+I hate how quiet it is here.
+
+@3059.7
+Let's keep quiet in the clinic.
+
+@3060
+Even doctors catch colds, you know.
+
+@3060.1
+All they bring in are drunks.
+
+@3060.2
+Just dump the wounded anywhere.
+
+@3060.3
+I've never been sick a day in my life.
+
+@3060.4
+I'd hate to catch a patient's cold.
+
+@3060.5
+Treat a cold early.
+
+@3060.6
+They say fools never catch cold.
+
+@3060.7
+None of this lot would die of a mere illness.
+
+@3061
+Surgery sharpens my skill.
+
+@3061.1
+Where are the bandages?
+
+@3061.2
+Nursing all night is exhausting.
+
+@3061.3
+Be like Guan Yu! He sat calm while they scraped his bone.
+
+@3061.4
+The sight of blood makes me feel faint, sir.
+
+@3061.5
+Wine disinfects wounds.
+
+@3061.6
+Oh, so this is a liver.
+
+@3061.7
+Patients, lie still and keep quiet.
+
+@3062
+Sometimes an operation goes wrong! Wahaha!
+
+@3062.1
+Oh, sorry! Did that hurt?
+
+@3062.2
+I'll nurse you, so be grateful.
+
+@3062.3
+I'll punch any patient who makes noise.
+
+@3062.4
+Most injuries come from brawls.
+
+@3062.5
+Wrap bandages carefully.
+
+@3062.6
+Oops, I tied that bandage too tight.
+
+@3062.7
+Let's learn first aid.
+
+@3063
+We must guard against plague.
+
+@3063.1
+Treat sickness early.
+
+@3063.2
+Sickness cuts how much work you get done.
+
+@3063.3
+When you're sick, just lie in bed.
+
+@3063.4
+When I'm sick, my heart's not in the work.
+
+@3063.5
+When sick, rest comes first.
+
+@3063.6
+Illness starts in the mind.
+
+@3063.7
+Don't push yourself when you're sick.
+
+@3064
+Pills have strange effects.
+
+@3064.1
+Do pills taste good?
+
+@3064.2
+I mixed the medicine wrong.
+
+@3064.3
+I hate medicine.
+
+@3064.4
+Some people were killed with arsenic, you know.
+
+@3064.5
+They say some pills change a person's abilities.
+
+@3064.6
+They say pills work wonders.
+
+@3064.7
+Pills are hard to come by.
+
+@3065
+The effect of a divine elixir is frightening.
+
+@3065.1
+There are many kinds of pills.
+
+@3065.2
+If I slipped you some arsenic... hee hee.
+
+@3065.3
+Pills are bitter. I don't like them.
+
+@3065.4
+For a drunk, a sobering pill is the thing.
+
+@3065.5
+The golden elixir cures illness.
+
+@3065.6
+Some pills reportedly change the spirit.
+
+@3065.7
+Some pills reportedly change the body.
+
+@3066
+Saved another life today.
+
+@3066.1
+They say ghosts come out at night.
+
+@3066.2
+A clinic is the perfect setting for ghost stories.
+
+@3066.3
+When you're sick, just eat and eat.
+
+@3066.4
+A clinic is kind of scary at night.
+
+@3066.5
+At night, moans come from nowhere in the clinic...
+
+@3066.6
+When a man dies, it's Heaven's will.
+
+@3066.7
+There's a graveyard next to the clinic.
+
+@3067
+There's no sickness I don't know.
+
+@3067.1
+I don't want to get sick.
+
+@3067.2
+I brought back the medicinal herbs.
+
+@3067.3
+Time to brew the herbs.
+
+@3067.4
+The only illness I know is a cold.
+
+@3067.5
+Let's mix up some powders.
+
+@3067.6
+What sickness is this, anyway?
+
+@3067.7
+The patients here have all sorts of symptoms.
+
+@3068
+There aren't many doctors as good as me.
+
+@3068.1
+A clinic ought to have a doctor.
+
+@3068.2
+Doctors should work here.
+
+@3068.3
+A doctor belongs in a clinic.
+
+@3068.4
+A doctor would do well to work in a clinic.
+
+@3068.5
+If a doctor works in a clinic, his skill will grow.
+
+@3068.6
+Let's put a doctor to work here.
+
+@3068.7
+At a clinic, the doctor should do the work, of course.
+
+@3070
+Nobody beats my medicine!
+
+@3070.1
+At last I'm a full-fledged doctor.
+
+@3070.2
+I'm a match for any doctor around.
+
+@3070.3
+My doctoring's not bad, eh?
+
+@3070.4
+I've gained confidence as a doctor.
+
+@3070.5
+My grasp of medicine has deepened.
+
+@3070.6
+My skill's gone up again!
+
+@3070.7
+My medical knowledge keeps growing.
+
+@3072
+I don't feel well today.
+
+@3072.1
+I'm not well today, I'm afraid.
+
+@3072.2
+I'm not in good shape today.
+
+@3072.3
+I'm off today.
+
+@3072.4
+My body won't move today.
+
+@3072.5
+I'm not feeling well.
+
+@3072.6
+I'm in poor health today.
+
+@3072.7
+I'm not over my illness yet!
+
+@3072.8
+I haven't recovered from my illness yet.
+
+@3073
+I may have had a bit too much to drink.
+
+@3073.1
+I still haven't sobered up.
+
+@3073.2
+I feel sick.
+
+@3073.3
+Let me drink a little more.
+
+@3073.4
+I'm drinking right now!
+
+@3073.5
+Ahhh... hic!
+
+@3073.6
+There's still wine left, I see.
+
+@3073.7
+Drinking comes before everything else!
+
+@3073.8
+I haven't had enough yet!
+
+@3074
+My wounds haven't healed yet.
+
+@3074.1
+I'm hurt right now, you know.
+
+@3074.2
+I'm still not well...
+
+@3074.3
+Even I'm no match for an injury.
+
+@3074.4
+My wound's still not healed.
+
+@3074.5
+My wound still hurts like mad.
+
+@3074.6
+My wounds aren't fully healed.
+
+@3074.7
+Looks like I still can't move.
+
+@3074.8
+My wound still hasn't healed.
+
+@3075
+I just don't feel like it today.
+
+@3075.1
+I'd like to take it easy once in a while.
+
+@3075.2
+I don't feel like working today.
+
+@3075.3
+I'm not working today.
+
+@3075.4
+I'm not up to it today.
+
+@3075.5
+...Ah, is that so.
+
+@3075.6
+I think a rest now and then is needed.
+
+@3075.7
+I just can't get motivated.
+
+@3075.8
+Rest is necessary at times.
+
+@3077
+Can't be helped, I suppose.
+
+@3077.1
+What, work?
+
+@3077.2
+I hate working, though.
+
+@3077.3
+I'm not in the mood.
+
+@3077.4
+Yes, yes, understood.
+
+@3077.5
+I suppose it can't be helped.
+
+@3077.6
+If you want a favor, pay up first.
+
+@3077.7
+Well, let's do it...
+
+@3078
+You're picking on an old man.
+
+@3078.1
+You're a slave driver, aren't you?
+
+@3078.2
+I don't trust you.
+
+@3078.3
+Pay me and I'll work.
+
+@3078.4
+Sniff... I'm tired, you know.
+
+@3078.5
+I won't work for free.
+
+@3078.6
+I'm not feeling it.
+
+@3078.7
+I'd rather whoop it up at a feast than work...
+
+@3080
+I'd rather be sleeping, you know.
+
+@3080.1
+How cruel, when I'm so tired.
+
+@3080.2
+Let me rest a little, will you?
+
+@3080.3
+I'm dead beat.
+
+@3080.4
+I'm half dead already.
+
+@3080.5
+I'm not feeling well, sir.
+
+@3080.6
+Give me a break, would you?
+
+@3080.7
+I've been tired lately.
+
+@3081
+If I drop dead, I'll come back and haunt you!
+
+@3081.1
+Ugh, I feel so sluggish...
+
+@3081.2
+I'm tired, though.
+
+@3081.3
+Ugh, fine... up I get.
+
+@3081.4
+Aww, more work, sir?
+
+@3081.5
+Please give me a little rest.
+
+@3081.6
+You like working people to the bone, don't you?
+
+@3081.7
+I'd like a rest, but...
+
+@3083
+Leave it to this old man.
+
+@3083.1
+Leave it to me.
+
+@3083.2
+Leave it to me, honey.
+
+@3083.3
+Count on me!
+
+@3083.4
+I'll do my very best.
+
+@3083.5
+Please leave it to me.
+
+@3083.6
+Looks like it's my turn.
+
+@3083.7
+My turn at last.
+
+@3084
+Nobody will say I'm too old for this.
+
+@3084.1
+I'll work my hardest.
+
+@3084.2
+An easy job.
+
+@3084.3
+This is a piece of cake.
+
+@3084.4
+Please don't get angry if I fail.
+
+@3084.5
+Yes, understood.
+
+@3084.6
+Now see what I'm made of.
+
+@3084.7
+Allow me to show my strength.
+
+@3085
+I didn't grow old for nothing.
+
+@3085.1
+I'll show you what I can do.
+
+@3085.2
+I could do it with my eyes shut.
+
+@3085.3
+When I work, it's like a hundred men!
+
+@3085.4
+I'll work diligently.
+
+@3085.5
+I humbly accept.
+
+@3085.6
+Easy as pie.
+
+@3085.7
+I won't let you down.
+
+@3086
+You can count on me, young fellow.
+
+@3086.1
+Maybe I'll give it a try.
+
+@3086.2
+A good way to kill time.
+
+@3086.3
+All right, let's do it!
+
+@3086.4
+Well, let's give it a try.
+
+@3086.5
+I'll do my humble best.
+
+@3086.6
+Might be a nice change of pace.
+
+@3086.7
+I'm glad to take it on.
+
+@3087
+These young pups have nothing on me yet!
+
+@3087.1
+I'll be a help to you.
+
+@3087.2
+Only I can do this job.
+
+@3087.3
+I'm so happy to be of help.
+
+@3087.4
+I'm honored to be of use.
+
+@3087.5
+I'm glad I can work.
+
+@3087.6
+Heh, a job worthy of me.
+
+@3087.7
+If I may be so bold, I accept.
+
+@3089
+Forward, to the field!
+
+@3089.1
+Now, we take the field!
+
+@3089.2
+I'll fight with everything I have.
+
+@3089.3
+Everyone, put some spirit into it!
+
+@3089.4
+I'll squash them in one go!
+
+@3089.5
+Right, time to sortie!
+
+@3089.6
+Time to show what all our drilling is worth.
+
+@3089.7
+War at last. I'm itching for a fight!
+
+@3089.8
+We'll make them feel our strength!
+
+@3091
+All right, let's head out.
+
+@3091.1
+Let us move with all speed.
+
+@3091.2
+Yes, understood.
+
+@3091.3
+Well then, I'll be off for a bit.
+
+@3091.4
+Yeah, got it!
+
+@3091.5
+Let's be quick about it.
+
+@3091.6
+Then let's set out at once.
+
+@3091.7
+Understood. Let's go right away.
+
+@3091.8
+Yes sir! I'll head there immediately.
+
+@3093
+Time to put my many years of experience to use.
+
+@3093.1
+Thank you for trusting me.
+
+@3093.2
+I never get it wrong.
+
+@3093.3
+Just leave it all to me!
+
+@3093.4
+Huh? I can act as I please?
+
+@3093.5
+Please leave everything to me.
+
+@3093.6
+I'll do it my way.
+
+@3093.7
+I'll do my best to act wisely.
+
+@3095
+This is no work for an old man.
+
+@3095.1
+What'll you do if I get hurt?
+
+@3095.2
+You mean to work me for nothing?
+
+@3095.3
+I don't want to work anymore!
+
+@3095.4
+I don't want to do hard work.
+
+@3095.5
+I'd like danger pay, please.
+
+@3095.6
+What a tedious job.
+
+@3095.7
+It's hard work, so I want something in return.
+
+@3097
+Ugh, this is hard work for an old man.
+
+@3097.1
+Any more work and I'll get hurt.
+
+@3097.2
+I'm taking a rest now.
+
+@3097.3
+I'm completely worn out.
+
+@3097.4
+Guess I'll just sneak off to bed.
+
+@3097.5
+I'd like some time off.
+
+@3097.6
+You really work us hard.
+
+@3097.7
+I need plenty of rest.
+
+@3098
+Working an old man this hard is too cruel.
+
+@3098.1
+How cruel, when I'm so tired.
+
+@3098.2
+Make me work any more and I'll get angry.
+
+@3098.3
+Ah, I've had it!
+
+@3098.4
+Nothing but work. My days are gray.
+
+@3098.5
+My body won't do as I tell it.
+
+@3098.6
+We need rest.
+
+@3098.7
+Couldn't you hold a feast or give us a rest?
+
+@3100
+Building ships is a craftsman's art.
+
+@3100.1
+Warships are big, aren't they?
+
+@3100.2
+This job takes patience.
+
+@3100.3
+I don't like fiddly work.
+
+@3100.4
+How does a thing like this float?
+
+@3100.5
+What a splendid ship.
+
+@3100.6
+You need nimble hands for this.
+
+@3100.7
+Building ships is a huge job.
+
+@3101
+It takes many hands to finish one.
+
+@3101.1
+Mind you don't get hurt.
+
+@3101.2
+I'm bad at fine work.
+
+@3101.3
+Manual labor from morning till night.
+
+@3101.4
+Building a ship is a huge job.
+
+@3101.5
+It costs a great deal of money.
+
+@3101.6
+On the water, we're unbeatable!
+
+@3101.7
+Even on the water, it's comfortable.
+
+@3102
+A ship is a work of art.
+
+@3102.1
+My hands are getting rough.
+
+@3102.2
+Come on, everybody, work hard!
+
+@3102.3
+Who ever thought up ships?
+
+@3102.4
+This timber is heavy.
+
+@3102.5
+Carving wood is hard work.
+
+@3102.6
+Training sailors is hard work too.
+
+@3102.7
+Song ships are the best in the world!
+
+@3103
+Leave the shipbuilding to me.
+
+@3103.1
+Artisans should work at the shipyard.
+
+@3103.2
+Artisans are good at shipyard work.
+
+@3103.3
+Artisans seem to like working at the shipyard.
+
+@3103.4
+Artisans are best suited to the shipyard.
+
+@3103.5
+An artisan at the shipyard improves his skill.
+
+@3103.6
+Put artisans to work at the shipyard!
+
+@3103.7
+Let's give the shipyard work to artisans.
+
+@3104
+Shipbuilding improves every day.
+
+@3104.1
+I can't wait to go boating.
+
+@3104.2
+Amazing that they can build ships at all.
+
+@3104.3
+The ships are coming along fast!
+
+@3104.4
+Whoa! Timber on my foot...
+
+@3104.5
+Sawdust is stinging my eyes.
+
+@3104.6
+Ships give us an edge in battle.
+
+@3104.7
+With ships, it's easier to cross rivers.
+
+@3105
+I can't wait for the launch.
+
+@3105.1
+Maybe I like this kind of work, oddly enough.
+
+@3105.2
+I'll work in my own way.
+
+@3105.3
+It's hot at the shipyard.
+
+@3105.4
+Bang bang clang bang bang!
+
+@3105.5
+No shoddy work allowed.
+
+@3105.6
+My skills aren't bad, are they?
+
+@3105.7
+I've been swinging a hammer all day.
+
+@3106
+This job demands precision.
+
+@3106.1
+It's surprisingly fiddly work.
+
+@3106.2
+How do you even build a ship?
+
+@3106.3
+Time to carve some wood.
+
+@3106.4
+Careful not to get hurt.
+
+@3106.5
+I enjoy planing boards.
+
+@3106.6
+We need stronger naval forces too.
+
+@3106.7
+Let's mass-produce ships!
+
+@3107
+I shape it so it won't leak.
+
+@3107.1
+Everyone, don't get hurt.
+
+@3107.2
+Amazing that they ever get finished.
+
+@3107.3
+Why does a ship float, anyway?
+
+@3107.4
+Let's pick up a trade.
+
+@3107.5
+Making things is fun.
+
+@3107.6
+Pure craftsmanship.
+
+@3107.7
+I've been pulling a saw all day.
+
+@3108
+Don't scratch the hull!
+
+@3108.1
+What should I do?
+
+@3108.2
+My whole body aches.
+
+@3108.3
+A shiny new ship!
+
+@3108.4
+I don't know what my job is.
+
+@3108.5
+Let's fit a dragon carving.
+
+@3108.6
+Let's paint the hull vermilion.
+
+@3108.7
+Shipbuilding is an assembly line.
+
+@3109
+I hope they take good care of these ships.
+
+@3109.1
+Never thought I'd be swinging a hammer.
+
+@3109.2
+I'll cheer everybody on!
+
+@3109.3
+Let's put some guts into it!
+
+@3109.4
+My arms are stiff as boards.
+
+@3109.5
+The timber digs into my shoulder.
+
+@3109.6
+Do I have to work too?
+
+@3109.7
+Ships are indispensable.
+

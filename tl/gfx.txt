@@ -1,0 +1,22 @@
+# GRP/GRP.BIN icon plates (tools/gfx.py): icon.N<TAB>label (caps, <= 14 px)
+icon.15	ILL # 病 plague
+icon.16	YLD # 豊 bumper crop
+icon.17	RAIN # 雨 long rains
+icon.18	DRY # 干 drought
+icon.19	BST # 獣 wild beasts
+icon.20	EDT # 勅 imperial edict
+icon.21	LOC # 蝗 locusts
+icon.22	WND # 竜 whirlwind
+icon.23	MGT # 腕 Might
+icon.24	SKL # 技 Skill
+icon.25	WIT # 知 Wits
+icon.26	BDY # 体 Body
+icon.27	HON # 義 Honor
+icon.28	MER # 仁 Mercy
+icon.29	VAL # 勇 Valor
+icon.30	LOY # 忠 Loyalty
+icon.31	JOB # 職 Job
+icon.49	WPN # 武 weapon
+icon.50	DEF # 防 armor
+icon.51	HRS # 馬 steed
+btl.title	TOURNAMENT # GRP/BTL_BG.BIN plate 武道大会

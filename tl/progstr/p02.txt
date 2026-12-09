@@ -1,0 +1,72 @@
+PROG:800ae87c	March
+PROG:800ae874	Envoy
+PROG:800ae86c	Plots
+PROG:800ae864	Move
+PROG:800ae85c	Desert
+PROG:800ae854	Clear
+PROG:800ae84c	Build
+PROG:800ae844	Hunt
+PROG:800ae83c	Plant
+PROG:800ae834	Raze
+PROG:80010494	Work Sluice
+PROG:800ae82c	Military
+PROG:800ae824	Work
+PROG:800ae81c	Recruit
+PROG:800ae814	Patrol
+PROG:800ae80c	Rest
+PROG:800ae804	Break
+PROG:800ae7fc	Heal
+PROG:800ae7f4	Feast
+PROG:800ae7ec	Haul
+PROG:800ae7e4	Visit
+PROG:800ae7dc	Roam
+PROG:800104d0	Goodwill
+PROG:800104c4	Ally
+PROG:800104b8	Break Pact
+PROG:800104ac	Provoke
+PROG:800104a0	Demand
+PROG:800ae894	Theft
+PROG:800104dc	Rescue
+PROG:800ae88c	Drug Wine
+PROG:80010580	%s was badly wounded\nand cannot join the march.
+PROG:80010548	%s has fallen ill\nand cannot join the march.
+PROG:80010518	%s is dead drunk and\nhas forgotten the march.
+PROG:80010650	Begin the march on %s.\nAre you sure?
+PROG:80010614	The march from %s\nto %s is ready.\nAllow the march?
+PROG:800105e0	%s looks set to\nattack %s's fort\nat %s.
+PROG:800105b8	It seems %s is about\nto attack %s.
+PROG:800ae8e8	Food
+PROG:800ae8e0	Charm
+PROG:800ae8d8	Arms
+PROG:800ae8d0	Horse
+PROG:800ae8c8	Ships
+PROG:800ae8c4	Gold
+PROG:800ae9a0	Sluice
+PROG:800ae99c	Fence
+PROG:800ae998	Trap
+PROG:800ae990	Drill Yard
+PROG:800ae988	Barracks
+PROG:800ae984	Outpost
+PROG:800ae97c	Base
+PROG:800ae974	Market
+PROG:800ae96c	Smithy
+PROG:800ae964	Shipyard
+PROG:800ae95c	Fields
+PROG:800ae954	Pasture
+PROG:800ae94c	Bazaar
+PROG:800ae944	Temple
+PROG:800ae93c	Clinic
+PROG:800ae934	Fishery
+PROG:800ae92c	Tavern
+PROG:800ae928	Wolf
+PROG:800ae924	Bear
+PROG:800ae920	Tiger
+PROG:800ae918	Locusts
+PROG:800ae910	Whirlwind
+PROG:800ae908	Carts
+PROG:800ae900	Person
+PROG:800ae8f8	Items
+PROG:800ae9e0	Emperor Taizong
+PROG:800ae9d8	Officer
+PROG:800ae9d0	Official
+PROG:800ae9c8	Villager

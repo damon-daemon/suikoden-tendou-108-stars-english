@@ -1,0 +1,15 @@
+cmn:prefd:000:desc	Over 3,000 households, ruled by the Zeng clan of Jin. A natural moat, high hills and willow groves guard four forts. The Zeng brothers hold the north one.
+cmn:prefd:001:desc	Daming Prefecture, one of Song's four capitals, first city of Hebei and a key government base. Prefect Liang Shijie, Cai Jing's son-in-law, has deep ties to Liangshan.
+cmn:prefd:002:desc	Guan Sheng's home. A large city with a big army, led by Holy Water General Shan Tinggui and Divine Fire General Wei Dingguo. Battleground with Liangshan's army under Guan Sheng.
+cmn:prefd:003:desc	A hill near Qingfeng Fort, key to Qingzhou. Base of Yan Shun, Wang Ying and Zheng Tianshou. A wooden palisade rings it; the bandits live in a thatched hall.
+cmn:prefd:004:desc	A fortress hemmed in by mountains. The road to Baozhu Temple on top has three gates. Lu Zhishen and Yang Zhi killed its master Deng Long and took it; Wu Song joined later.
+cmn:prefd:005:desc	Modern Shandong. Mt. Taohua, Mt. Qingfeng and Mt. Erlong, three notorious peaks, lie in its domain, so nearby Qingfeng Town has a fort. Prefect Murong Yanda. Big; temples and homes outside.
+cmn:prefd:006:desc	A water fort built on mountains and a lake. Impregnable, with a circuit of 800 li. The key fort of the Water Margin, where the 108 heroes gather.
+cmn:prefd:007:desc	A mountain near Huayin County, Shaanxi. First ruled by Divine Strategist Zhu Wu with Chen Da and Yang Chun. Later they took in their friend Shi Jin, Nine Dragons, as chief.
+cmn:prefd:008:desc	Kaifeng Prefecture, Song's capital. Over a million people, the center of culture. Rich with goods squeezed from the people while nearby prefectures suffer. The villain Gao Qiu rules in all but name.
+cmn:prefd:009:desc	One of the eight prefectures Wang Qing took. Near Kaifeng, it drew the Emperor's notice; Tong Guan and others were sent to crush Wang Qing, but were routed and had to call on Song Jiang.
+cmn:prefd:010:desc	A mountain in Pei County, Xuzhou, where Emperor Gaozu of Han slew a snake and rose. Demon King of Chaos Fan Rui holds it with 3,000 men, eyeing Liangshan, and fights the army sent against him.
+cmn:prefd:011:desc	One of three villages of Dulong Ridge, east of Zhu Manor. Its lord is Li Ying. Allied with Zhu Manor, they fell out over how to treat Liangshan.
+cmn:prefd:012:desc	In the center of Dulong Ridge, about 20,000 homes. Lord Zhu Chaofeng. The strongest village; its lanes wind, and you exit only by turning at the white poplar crossing.
+cmn:prefd:013:desc	A busy, populous town near the Xunyang River, with salt smuggling. It and Jieyang Ridge on the road to it are held by River-Churning Dragon Li Jun and his gang.
+cmn:prefd:014:desc	Populous and rich in goods. Governed by Cai Dezhang, Cai Jing's ninth son, who abuses his power. Dai Zong once served here as a jailer.

@@ -1,0 +1,819 @@
+@1
+Right, let's get to it.
+
+@2
+I can only count on myself.
+
+@3
+A chief leads by example.
+
+@4
+I'll set an example for all.
+
+@5
+Work yourself, and men follow.
+
+@6
+Let me show you how.
+
+@7
+Watch how it's done.
+
+@8
+Well, one more round.
+
+@9
+I'll stake my life on this fort.
+
+@10
+I build my own fort.
+
+@12
+Making an old man farm, eh?
+
+@12.1
+Is this work for a girl?
+
+@12.2
+How long do I gotta farm?
+
+@12.3
+I'm sick of this job.
+
+@12.4
+Enough of this sweaty work.
+
+@12.5
+I'm tired of this.
+
+@12.6
+I want a showier job.
+
+@12.7
+Ugh, I wanna quit.
+
+@14
+Ow, my back's gone!
+
+@14.1
+I'm about to collapse.
+
+@14.2
+Out of breath... dizzy...
+
+@14.3
+Man, I'm beat.
+
+@14.4
+I'm exhausted.
+
+@14.5
+I'd like a little rest.
+
+@14.6
+Time I had a break.
+
+@15
+Hard on old bones, this.
+
+@15.1
+I can't lift my arms.
+
+@15.2
+Ugh, my shoulders.
+
+@15.3
+My back's creaking!
+
+@15.4
+Wheeze... huff, puff...
+
+@15.5
+My muscles ache terribly.
+
+@15.6
+I need a breather.
+
+@15.7
+Need a rest now and then.
+
+@17
+Eek, a mole!
+
+@17.1
+Oh, a mole!
+
+@17.2
+Whoa, a mole! Scared me.
+
+@17.3
+Just a mole. Don't spook me!
+
+@17.4
+Ah, a mole!
+
+@18
+My own crops must taste great.
+
+@18.1
+My crops? Great, no doubt.
+
+@18.2
+My crops taste great!
+
+@18.3
+Wonder if my crops are good.
+
+@18.4
+My crops? Bound to be tasty.
+
+@18.5
+My crops should be tasty.
+
+@19
+Nice work, if I say so!
+
+@19.1
+A fine job, I must say.
+
+@19.2
+Fine work, heh, if I say so.
+
+@19.3
+I've done a fine job.
+
+@19.4
+A fine piece of work.
+
+@19.5
+Good job, if I say so.
+
+@20
+I won't lose to anyone.
+
+@20.1
+Lose to them? Never!
+
+@20.2
+Nobody's beating me.
+
+@20.3
+I'd hate to lose to anyone.
+
+@20.4
+I won't lose to the others.
+
+@20.5
+Not losing to these guys.
+
+@20.6
+No one outdoes me.
+
+@21
+This stump is in the way.
+
+@21.1
+This stump's in the way!
+
+@21.2
+This stump is a nuisance.
+
+@21.3
+This stump is a pain.
+
+@21.4
+Stump's in the way.
+
+@22
+Oh, a rabbit! So cute!
+
+@22.1
+A rabbit! Startled me.
+
+@22.2
+A rabbit. Looks tasty.
+
+@22.3
+Oh, a rabbit.
+
+@23
+Stepped on a shard! Owww!
+
+@23.1
+A pottery shard. Bother.
+
+@23.2
+Buried pottery. Smash it!
+
+@23.3
+Oh, a pottery shard.
+
+@24
+A buried clay doll! Cute!
+
+@24.1
+A buried clay doll. Ugly.
+
+@24.2
+A clay doll shard. Toss it.
+
+@24.3
+Oh, a bit of a clay doll.
+
+@25
+Oh, the Imperial Seal! Kidding.
+
+@25.1
+The Imperial Seal! Only joking.
+
+@25.2
+Hey, the Imperial Seal! Not.
+
+@26
+Growing crops is hard work.
+
+@26.1
+Growing crops sure is hard.
+
+@26.2
+Growing crops is so hard...
+
+@26.3
+Growing crops is tough.
+
+@26.4
+Growing crops is hard.
+
+@27
+Supper will taste wonderful.
+
+@27.1
+Dinner's best after work.
+
+@27.2
+Food's good after work!
+
+@27.3
+Work makes me hungry.
+
+@27.4
+Ah, I'm starving.
+
+@27.5
+Work hard, eat well.
+
+@28
+Oops, I plowed over the seeds.
+
+@28.1
+Plowed seeds under. Oh well.
+
+@28.2
+Plowed the seeds under! Now what?
+
+@28.3
+Plowed up the seeds. My mistake.
+
+@28.4
+I plowed up the seeds.
+
+@29
+So nice when work goes well.
+
+@29.1
+Grand, when work goes well.
+
+@29.2
+Work going well feels good!
+
+@29.3
+It's pleasant when work goes well.
+
+@29.4
+Nothing beats smooth work.
+
+@29.5
+Good when it moves along.
+
+@30
+Let's put our hearts into it.
+
+@30.1
+Thirsty work, this.
+
+@30.2
+Let's do our best for all.
+
+@30.3
+Hard work, good results.
+
+@31
+Looks dull, but field work matters.
+
+@31.1
+Farming's dull. I hate it.
+
+@31.2
+Dull, but it matters.
+
+@31.3
+Important work is plain.
+
+@31.4
+Dull but vital: farming.
+
+@32
+Farming takes patience.
+
+@32.1
+Let's take our time.
+
+@32.2
+Let's farm with patience.
+
+@32.3
+Let's take it slow.
+
+@33
+Fields don't pay off overnight.
+
+@33.1
+The fields take time to yield.
+
+@33.2
+Fields take time to pay off.
+
+@34
+I kind of like farming.
+
+@34.1
+Farming is important work.
+
+@34.2
+Fields are the basis of a fort.
+
+@34.3
+Got to farm properly.
+
+@34.4
+We can't do without farming.
+
+@35
+My hands are all blisters.
+
+@35.1
+Blistered hands! Thanks a lot!
+
+@35.2
+Split the viper in two!
+
+@35.3
+My blisters hurt.
+
+@35.4
+Can't quit wine, even at work.
+
+@35.5
+Hack, hack, hack.
+
+@36
+I'm good at field work.
+
+@36.1
+Farmers seem good at fields.
+
+@36.2
+Farmers should do the fields.
+
+@36.3
+Farmers sure are good at fields.
+
+@36.4
+Leave fields to Farmers.
+
+@36.5
+Farmers excel at field work.
+
+@37
+Work going well feels great.
+
+@37.1
+Feels good when it moves along.
+
+@37.2
+Smooth work is pleasant.
+
+@37.3
+Work's going well. That's skill.
+
+@37.4
+Working feels good.
+
+@38
+Getting to plow! What joy.
+
+@38.1
+Plowing isn't so bad.
+
+@38.2
+Lucky me, I get to plow!
+
+@38.3
+Maybe I'm lucky to plow.
+
+@38.4
+Farming is the realm's base.
+
+@38.5
+Farming is the nation's bedrock.
+
+@39
+Mud on my fair skin. Yuck!
+
+@39.1
+Covered in mud. Not happy.
+
+@39.2
+All muddy and black, I am.
+
+@39.3
+So muddy. I've had enough.
+
+@39.4
+I'm black with mud.
+
+@39.5
+Clothes all mud, damn it.
+
+@39.6
+Bless me, all sweat and mud!
+
+@40
+Me? I only lift chopsticks!
+
+@40.1
+Don't lump me with weak girls.
+
+@40.2
+The hoe fits my hand now.
+
+@40.3
+Chopsticks are all I can lift.
+
+@40.4
+A hoe's heavier than you'd think.
+
+@40.5
+Let's make a fine field of it!
+
+@40.6
+Let's clear this land!
+
+@41
+Toss that rock away!
+
+@41.1
+Rocks in the way? I'll toss 'em!
+
+@41.2
+Those roots must come up.
+
+@41.3
+These rocks are a real problem.
+
+@41.4
+Let's pull out the roots.
+
+@41.5
+That rock must be moved.
+
+@42
+Let's farm with a will.
+
+@42.1
+Guess I'll farm a little, then.
+
+@42.2
+Plow away, full tilt!
+
+@42.3
+We're farming? Really?
+
+@42.4
+Shall we farm hard, then?
+
+@42.5
+This is how you farm.
+
+@42.6
+Lots of plowing today!
+
+@43
+Let's make this land fruitful.
+
+@43.1
+Make the land rich, that's it.
+
+@43.2
+Let's make this land bountiful.
+
+@43.3
+I'll make this land bear plenty!
+
+@43.4
+Let's make this land rich.
+
+@44
+Let's work up a sweat.
+
+@44.1
+I'm raring to go!
+
+@44.2
+Sweat at work is my joy.
+
+@44.3
+So we're to sweat, then?
+
+@44.4
+Honest sweat is what counts.
+
+@44.5
+Sweat's pouring out!
+
+@44.6
+Full of fire today!
+
+@45
+Eek, an earthworm!
+
+@45.1
+I'll outwork the men.
+
+@45.2
+For all, heave-ho!
+
+@45.3
+This h-hoe is heavy.
+
+@45.4
+Work's what a man lives for.
+
+@46
+Clear, clear, clear!
+
+@46.1
+My strength can make a field.
+
+@46.2
+Great forts begin with farming.
+
+@46.3
+Did Liu Bei do this too?
+
+@46.4
+Ow, my foot...
+
+@47.2
+Nice weather. Sleepy.
+
+@47.3
+Fine weather makes me drowsy.
+
+@47.4
+Lovely day.
+
+@47.5
+Rainy days are gloomy.
+
+@47.6
+A little rain does us good.
+
+@47.7
+Just a shower.
+
+@47.8
+Maybe we need some rain.
+
+@47.9
+Some rain is needed.
+
+@47.10
+A passing shower.
+
+@47.11
+Snow like feathers... I'm a poet!
+
+@47.13
+Fun when it piles up!
+
+@47.14
+Don't want to go out today.
+
+@47.15
+We'll have to shovel snow.
+
+@47.16
+Snow, snow!
+
+@47.17
+The sky looks dark.
+
+@47.18
+Nasty sky, eh?
+
+@47.19
+No sun, no spark.
+
+@47.20
+Cloudy days get me down.
+
+@47.21
+Cloudy days are pleasant.
+
+@47.22
+Cloudy sky.
+
+@48
+Plow when fair, read when wet.
+
+@48.1
+Check feng shui, then farm.
+
+@48.2
+Wish some gold turned up.
+
+@48.3
+Ripe rice means wine!
+
+@48.4
+Builds strong legs and back.
+
+@48.5
+Hunting is easier than this.
+
+@48.6
+Dance for a bumper crop!
+
+@48.7
+Even this hoe is a weapon.
+
+@48.8
+Fishing suits me better.
+
+@48.9
+I'm not cut out for this.
+
+@48.10
+My heart goes into every swing.
+
+@48.11
+Not like treating a body.
+
+@48.12
+This ruins my good looks.
+
+@48.13
+Why must a lady do this?
+
+@48.14
+I'd rather fight than farm.
+
+@49
+I prefer brain work.
+
+@49.1
+Grains ripen, people thrive.
+
+@49.2
+Farming yields profit in time.
+
+@49.3
+I'll grow greens to pickle.
+
+@49.4
+I'll farm with all my might!
+
+@49.5
+Driving out nature: man's way?
+
+@49.6
+Farming's harder than the stage.
+
+@49.7
+I'd invent a better tool.
+
+@49.8
+Never at ease off a boat.
+
+@49.9
+Harder than thieving.
+
+@49.10
+Farming is my calling.
+
+@49.11
+Never do what you're not used to.
+
+@49.12
+This work doesn't suit me.
+
+@49.13
+Farming is a man's job.
+
+@49.14
+I'd rather use this might in war.
+
+@50
+The spring sun feels lovely.
+
+@50.1
+Warm. Getting sleepy.
+
+@50.2
+Can't wait for the harvest.
+
+@50.3
+Spring, sleepy... work's a bore.
+
+@50.4
+I look forward to the harvest.
+
+@50.5
+Looking forward to harvest.
+
+@50.6
+Phew, so hot. Fan, fan.
+
+@50.7
+Hot and sluggish.
+
+@50.8
+It's hot, it is.
+
+@50.9
+Heatstroke. Dizzy.
+
+@50.10
+Especially hot today.
+
+@50.11
+The sun's too fierce.
+
+@50.12
+The rice is a golden sea.
+
+@50.13
+The harvest is my doing.
+
+@50.14
+Dragonflies are flying.
+
+@50.15
+Pretty sunset.
+
+@50.16
+Nothing beats toil paying off.
+
+@50.17
+Autumn is harvest time.
+
+@50.18
+Oh, a frog asleep in here!
+
+@50.19
+Animals are holing up for winter.
+
+@50.20
+The animals are all asleep.
+
+@50.21
+A frog sleeps in the soil.
+
+@50.22
+Found a sleeping frog.
+
+@52
+Nobody beats me at village work!
+
+@52.1
+Am I the village's best worker?
+
+@52.2
+Leave village work to me.
+
+@52.3
+I'll be the best Farmer in China!
+
+@52.4
+My Farmer skills have improved.
+
+@52.5
+Ask me about Farmer work.
+
+@52.6
+Leave Farmer work to me.
+
+@52.7
+I'm confident at Farmer work now.
+

@@ -1,0 +1,79 @@
+PROG:800115fc	Envoys' goodwill visit\n
+PROG:800115e8	Envoys' pact-making\n
+PROG:800115d4	Envoys' pact-breaking\n
+PROG:800115c0	Envoys' provoking visit\n
+PROG:800115ac	Envoys' demand for goods\n
+PROG:8001159c	The theft plot\n
+PROG:80011588	The rescue plot\n
+PROG:80011578	The drugged-wine plot\n
+PROG:8001156c	Fence construction\n
+PROG:80011560	Trap construction\n
+PROG:80011550	Drill Yard construction\n
+PROG:80011540	Barracks construction\n
+PROG:80011534	Outpost construction\n
+PROG:80011524	Market construction\n
+PROG:80011514	Smithy construction\n
+PROG:80011504	Shipyard construction\n
+PROG:800114f4	Fields construction\n
+PROG:800114e4	Pasture construction\n
+PROG:800114d4	Bazaar construction\n
+PROG:800114c4	Temple construction\n
+PROG:800114b4	Clinic construction\n
+PROG:800114a4	Fishery construction\n
+PROG:80011494	Tavern construction\n
+PROG:80011488	Hunting 
+PROG:80011994	The target fort was\nabandoned, so the\nmarch is called off
+PROG:8001196c	The target fort is\nalready under your rule
+PROG:80011934	The imperial order was\nrevoked, so the march\non Kaifeng is called off
+PROG:800118f8	Another band's fort has\nappeared on the route,\nso the march is called off
+PROG:80011b00	Might:%3d Skill:%3d Wits:%3d\nRecruit this person?
+PROG:80011ae4	%s became one of\n%s's men
+PROG:80011ac0	%s walked away\nwith head hung low
+PROG:80011e2c	Plotting at %s,\n%s was caught
+PROG:80011e04	%s failed to steal\nfrom %s's base
+PROG:80011de0	%s stole goods\nfrom %s's base
+PROG:80011ef0	In a rescue at %s,\n%s was caught
+PROG:80011ecc	%s failed to rescue\na prisoner at %s
+PROG:80011ea8	%s went to %s\nand freed %s
+PROG:800aeea8	Sword
+PROG:800aeea4	Fork
+PROG:800aeea0	Spear
+PROG:800aee9c	Staff
+PROG:800aee94	Gun
+PROG:800aee8c	Glaive
+PROG:800aee88	Axe
+PROG:800aee84	Mace
+PROG:800aee80	Whip
+PROG:800aee78	Rod
+PROG:800aee74	Pike
+PROG:800aee6c	Pudao
+PROG:800aee68	Club
+PROG:800aee64	Bow
+PROG:800aee5c	Sling
+PROG:800aee54	Armor
+PROG:800aee4c	Steed
+PROG:800aee44	Book
+PROG:800aee3c	Loot
+PROG:800aee38	Meds
+PROG:800120ac	Might +%d
+PROG:800120a0	Skill +%d
+PROG:80012094	Wits +%d
+PROG:80012088	Loyalty +%d
+PROG:80012078	Foot +%d
+PROG:80012068	Naval +%d
+PROG:80012058	Horse +%d
+PROG:8001204c	Player +%d
+PROG:80012040	Hillman +%d
+PROG:80012034	Scholar +%d
+PROG:80012028	Taoist +%d
+PROG:8001201c	Doctor +%d
+PROG:80012010	Artisan +%d
+PROG:80012000	Free Move
+PROG:80011ff4	Cure Illness
+PROG:80011fe4	Might/Skill +/-
+PROG:80011fd8	Wits Change
+PROG:800aeeac	Lethal
+PROG:80011fc8	Max Stats
+PROG:80011fbc	Cure Drunk
+PROG:80011fb0	Gunnery
+PROG:80011fa0	Less Injury

@@ -1,0 +1,100 @@
+cmn:item:000:desc	A treasure sword that flies to strike foes 100 paces away. The weapon of the sorcerer Bao Daoyi.
+cmn:item:001:desc	A treasure sword adorned with the seven stars of the Big Dipper.
+cmn:item:002:desc	The name of the sword Huang Xin carried.
+cmn:item:003:desc	A treasure sword named after an ancient famed blade. In the novel Gao Lian used it to cast sorcery.
+cmn:item:004:desc	The sword Gongsun Sheng used to cast sorcery.
+cmn:item:005:desc	The name for a pair of swords. In the novel, Hu Sanniang wielded them.
+cmn:item:006:desc	The name of the sword Li Jun carried.
+cmn:item:007:desc	A one-handed straight blade. Ancient: prototypes were used as early as the Stone Age.
+cmn:item:008:desc	An iron fork with a two-pronged head. A spear variant, originally a farm tool.
+cmn:item:009:desc	A throwing fork, about 20 cm, with a 2, 3 or 5-pronged tip. Nine came in one leather bag.
+cmn:item:010:desc	A spear variant with a three-pronged head. The weapon of Xie Zhen and Xie Bao.
+cmn:item:011:desc	A spear variant made of bamboo. In the novel, Zhang Heng used it.
+cmn:item:012:desc	A pole with a sharp iron head, used to thrust. The Western javelin.
+cmn:item:013:desc	A pole with a hook at the tip and crescent blades on the side. Hard to master.
+cmn:item:014:desc	A spear with a hook to pull foes down. In the novel Xu Ning made it against chained cavalry.
+cmn:item:015:desc	A throwing spear. Spears became true missile weapons only in the Song era.
+cmn:item:016:desc	An iron farming hoe. In the novel, Tao Zongwang used it.
+cmn:item:017:desc	A deep vermilion-lacquered spear.
+cmn:item:018:desc	A spear variant whose blade winds like a snake. The weapon of Lin Chong.
+cmn:item:019:desc	An iron flute. Also a self-defense weapon. In the novel, Ma Lin used it.
+cmn:item:020:desc	An iron club. The weapon of Luan Tingyu, Zhu Manor's arms master. Also his nickname.
+cmn:item:021:desc	A spindle-shaped metal head packed with sharp spikes, on a haft. Qin Ming's weapon.
+cmn:item:022:desc	An advanced mace with studs for more striking power. The Western morning star.
+cmn:item:023:desc	A Ball Mace with its haft lengthened to about 2 m, to strike from farther away.
+cmn:item:024:desc	A Song-era club: a wooden pole wrapped in metal for strength.
+cmn:item:025:desc	A club with a blade at the tip. Looks like a Sickle Spear, but shorter.
+cmn:item:026:desc	An advanced club with a ball of wood or iron on the end. The Western mace.
+cmn:item:027:desc	A Song-era club with spindle-shaped heads at both ends, set with spikes.
+cmn:item:028:desc	A cannon Ling Zhen used against Liangshan. Cannons then had bronze barrels and fired stone or iron shot.
+cmn:item:029:desc	A cannon Ling Zhen used against Liangshan.
+cmn:item:030:desc	A cannon Ling Zhen used against Liangshan.
+cmn:item:031:desc	A single-edged blade on a 2 m haft, hacking with its length and weight. Guan Sheng's weapon in the novel.
+cmn:item:032:desc	A 50-jin saber. In the novel, Wu Li used it.
+cmn:item:033:desc	A double-edged blade on a 2 m haft, named for its three-pointed tip.
+cmn:item:034:desc	The name of a saber. The weapon of Dongxian Wenrong.
+cmn:item:035:desc	A saber with a half-moon blade. The weapon of Qiu Yue.
+cmn:item:036:desc	A gleaming golden axe. The weapon Suo Chao used in the novel.
+cmn:item:037:desc	A one-handed chopping axe. The twin axes were Li Kui's weapon in the novel.
+cmn:item:038:desc	Another name for the broadaxe.
+cmn:item:039:desc	Another name for the Golden Axe. Zhou Ang's weapon.
+cmn:item:040:desc	A kind of axe. Kaishan (mountain-splitting) is an epithet for axes.
+cmn:item:041:desc	A hammer with a melon-shaped head. In the novel, Tang Long used it.
+cmn:item:042:desc	A throwing weapon: metal balls on a long rope. Snares weapons and pins foes down.
+cmn:item:043:desc	A knobby iron whip. Sun Li used it.
+cmn:item:044:desc	A metal club with a bamboo-jointed head. Huyan Zhuo used the bronze rods.
+cmn:item:045:desc	A metal rod under 1 m, grooved so its edges strike.
+cmn:item:046:desc	A monk's weapon: a spade blade at one end, a crescent blade (moon fang) hung with iron rings at the other.
+cmn:item:047:desc	A spear with crescent blades on both sides of the head. First seen in the Song era.
+cmn:item:048:desc	A spear variant with a jujube-wood shaft. In the novel, Han Tao used it.
+cmn:item:049:desc	A 30-jin saber. In the novel, Qian Zhenpeng used it.
+cmn:item:050:desc	A treasure sword said to cut triple armor like wind. Shi Bao's weapon.
+cmn:item:051:desc	A broad curved slashing blade, about 1 m long, made in Wu in the Warring States. Some are serrated.
+cmn:item:052:desc	Throwing knives about 30 cm long, with cloth on the hilt. Twelve per sheath.
+cmn:item:053:desc	A kind of saber. The weapon of Ma Lin.
+cmn:item:054:desc	The name of a headsman's blade. In the novel, Cai Fu used it.
+cmn:item:055:desc	A kind of segmented staff. In the novel, Cai Qing is its master.
+cmn:item:056:desc	Several rods joined by chains. Like nunchaku. In the West, a flail.
+cmn:item:057:desc	A common ranged weapon. Effective range about 100 m, and powerful.
+cmn:item:058:desc	A bow used mainly by cavalry. Weaker than a great bow, but can fire in volleys.
+cmn:item:059:desc	A lacquered crossbow. The weapon of Tianshan Yong.
+cmn:item:060:desc	Plain stones, picked up and thrown. Zhang Qing (Featherless Arrow) and Qiongying used them.
+cmn:item:061:desc	Shuriken-like darts about 10 cm long, carried tucked into a Round Shield or the like.
+cmn:item:062:desc	Iron caltrops, tetrahedral with a hole in the middle. Strung on cord to carry.
+cmn:item:063:desc	Horses dressed in armor (horse mail). Huyan Zhuo used them.
+cmn:item:064:desc	A round wooden shield painted with legendary beasts and demons. Used by foot soldiers.
+cmn:item:065:desc	Gold chain mail, its name meaning "stronger than a lion". Xu Ning's family heirloom.
+cmn:item:066:desc	A bronze shield carved with beasts and magic script. Gao Lian used it for sorcery.
+cmn:item:067:desc	The name of a suit of armor. In the novel, Zhu Biao wore it.
+cmn:item:068:desc	The name of a suit of armor. In the novel, Hao Siwen wore it.
+cmn:item:069:desc	A Jin prince's mount, snow-white all over. A famed horse said to run 1,000 li a day.
+cmn:item:070:desc	A chestnut horse. Ridden by Guan Sheng, descendant of Guan Yu of the Three Kingdoms.
+cmn:item:071:desc	A steed given to Huyan Zhuo to crush Liangshan. Ink-black, with hooves white as silk.
+cmn:item:072:desc	A famed horse that races over hills and rivers as if on flat ground, hence its name.
+cmn:item:073:desc	A white horse. Li Cheng lent it to Suo Chao for his bout with Yang Zhi before Liang Shijie.
+cmn:item:074:desc	A red horse. Liang Shijie lent it to Yang Zhi for his bout with Suo Chao before him.
+cmn:item:075:desc	The name of a horse. Zeng Kui's mount.
+cmn:item:076:desc	A black-and-white dappled horse. Suo Chao's mount.
+cmn:item:077:desc	A novel of the late Han, the Three Kingdoms and the rise of Jin. Raises a Player outlaw's job rank.
+cmn:item:078:desc	A map of the terrain of the land called Jin (Hebei and Henan). Raises a Hillman outlaw's job rank.
+cmn:item:079:desc	The treatise on war Sun Wu wrote in the Warring States. Raises a Scholar outlaw's job rank.
+cmn:item:080:desc	Given to Song Jiang in a dream by the Mystic Lady of the Ninth Heaven. Raises a Taoist outlaw's job rank.
+cmn:item:081:desc	A book of cures for illness. Raises a Doctor outlaw's job rank.
+cmn:item:082:desc	A book on making weapons. Raises an Artisan outlaw's job rank.
+cmn:item:083:desc	A book on commanding infantry. Raises an outlaw's Foot aptitude.
+cmn:item:084:desc	A book on commanding cavalry. Raises an outlaw's Horse aptitude.
+cmn:item:085:desc	A book on commanding fleets. Raises an outlaw's Naval aptitude.
+cmn:item:086:desc	A painting by Emperor Huizong, himself an artist. A masterpiece of Northern Song painting.
+cmn:item:087:desc	A lump of silver.
+cmn:item:088:desc	A strange rock Zhu Mian shipped in the Flower and Rock convoys on Huizong's orders. A palace garden ornament.
+cmn:item:089:desc	Brushwork by Cai Jing, one of Song's Four Masters. Highly prized: one of the Four Villains, he was a famed calligrapher.
+cmn:item:090:desc	Porcelain fired pale blue. One of the great art works of Song.
+cmn:item:091:desc	A lump of gold.
+cmn:item:092:desc	A glass jar from Rome via the Silk Road. Yet far more porcelain, as from Jingdezhen, went the other way.
+cmn:item:093:desc	A carpet woven by the peoples of West Asia.
+cmn:item:094:desc	Given to the heirs of the Later Zhou emperors at Song's founding. Its bearer is pardoned of all crimes.
+cmn:item:095:desc	A pill about 1 cm across. Cures the Ill status.
+cmn:item:096:desc	A pill of unknown nature.
+cmn:item:097:desc	A pill of unknown nature.
+cmn:item:098:desc	A pill of unknown nature.
+cmn:item:099:desc	A pill about 1 cm across. Cures the Drunk status.

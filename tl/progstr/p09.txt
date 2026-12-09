@@ -1,0 +1,82 @@
+CMD:800decd0	Gift
+CMD:800decc4	Greet Only
+CMD:800ded84	Demand
+CMD:800ded78	Cancel
+CMD:800df0f4	Hand over all
+CMD:800df0e4	Hand over half
+CMD:800df0d4	Refuse
+CMD:800df290	Emperor Huizong has ordered\n%s to crush Gao Qiu!
+CMD:800df260	%s has lost\nthe edict to crush Gao Qiu!
+CMD:800df404	Choose an outlaw to swear\nbrotherhood with\n\n(Sworn brothers %2d/%2d)
+CMD:800df444	Make %s\na sworn brother.\nIs that OK?
+CMD:800df46c	(Opt.)
+CMD:800df47c	Recruit
+CMD:800df474	Advice
+CMD:800df49c	Draft
+CMD:800df488	Drill
+CMD:800df544	Goodwill visits:\n
+CMD:800df530	Making pacts:\n
+CMD:800df51c	Breaking pacts:\n
+CMD:800df508	Provoking visits:\n
+CMD:800df4f4	Demanding goods:\n
+CMD:800df558	No one has taught you this.\n\nTeacher: an outlaw of\nScholar rank %d or up
+CMD:800df5dc	Bands you can visit:\n
+CMD:800df5cc	Bands you can ally with:\n
+CMD:800df5b0	Bands you are allied with:\n
+CMD:800df59c	Bands to demand goods from:\n
+CMD:800df5ec	none.
+CMD:800df6a0	Goodwill
+CMD:800df694	Ally
+CMD:800df688	Break Pact
+CMD:800df67c	Provoke
+CMD:800df670	Demand
+CMD:800df6ac	: Choose a band
+CMD:800df70c	To befriend %s,
+CMD:800df6f8	To ally with %s,
+CMD:800df6e4	To break the pact with %s,
+CMD:800df6d0	To provoke %s,
+CMD:800df6bc	To demand goods from %s,
+CMD:800df720	\nsend %s.\nIs that OK?
+CMD:800df878	Theft
+CMD:800df870	Drug Wine
+CMD:800df864	Rescue
+CMD:800df880	: Choose target fort
+CMD:800df8f0	Have %s steal\nsupplies from %s.\n%s\n
+CMD:800df8b4	Send %s to make\n%s's outlaws\ndrink drugged wine.\n%s\n
+CMD:800df890	Have %s rescue\nprisoners from %s.\n%s\n
+CMD:800df950	Choose origin fort
+CMD:800df940	Choose target fort
+CMD:800df980	 Occupy
+CMD:800df974	 Plunder
+CMD:800df9d4	 200 (5 deploy at once)
+CMD:800df9bc	 600 (10 deploy at once)
+CMD:800df9a4	1000 (15 deploy at once)
+CMD:800df98c	1400 (20 deploy at once)
+CMD:800dfa18	Target
+CMD:800dfa0c	Goal
+CMD:800dfa00	Funds
+CMD:800df9f4	Outlaws
+CMD:800dfad4	Choose target fort
+CMD:800dfae4	Choose the goal of the march
+CMD:800dfb00	Set the war funds
+CMD:800dfb88	Choose fort to set policy
+CMD:800dfbcc	Balanced
+CMD:800dfbc0	Domestic
+CMD:800dfbb4	Military
+CMD:800dfbe4	Allow
+CMD:800dfbdc	Forbid
+CMD:800dfc18	Choose origin fort
+CMD:800dfc08	Choose target fort
+CMD:800dfc50	Gold
+CMD:800dfc48	Food
+CMD:800dfc40	Arms
+CMD:800dfc38	Horse
+CMD:800dfc30	Ships
+CMD:800dfc28	Charm
+CMD:800dfca0	Name
+CMD:800dfc98	Type
+CMD:800dfc90	Owned
+CMD:800dfd3c	Lastly, choose how\n%s will work
+CMD:800dfd74	Work hard
+CMD:800dfd68	Work steadily
+CMD:800dfd5c	Work easy

@@ -1,0 +1,1608 @@
+@4001
+Why should I have to work, eh?
+
+@4001.1
+I won't take orders from someone I don't trust.
+
+@4001.2
+Just can't get in the mood, hon.
+
+@4001.3
+Work? I hate work.
+
+@4001.4
+I'll slack off a bit.
+
+@4001.5
+I can't quite trust you yet.
+
+@4001.6
+Maybe I'll cut a few corners.
+
+@4001.7
+Win a bit more of my loyalty first.
+
+@4003
+My back's been killing me lately.
+
+@4003.1
+Forget work, let's go drink!
+
+@4003.2
+I'm worn out...
+
+@4003.3
+Wear me out and I'm useless when it counts!
+
+@4003.4
+I can keep going!
+
+@4003.5
+You are flogging a man who is already down.
+
+@4003.6
+Damn this. I'm drinking!
+
+@4003.7
+I can't shake this fatigue.
+
+@4004
+Guess these old bones must work, eh?
+
+@4004.1
+I've lost all my drive lately.
+
+@4004.2
+My body's falling apart, hon.
+
+@4004.3
+I'll work till I drop!
+
+@4004.4
+...Thud.
+
+@4004.5
+I'm utterly exhausted.
+
+@4004.6
+I'm still fine.
+
+@4004.7
+I can't move anymore.
+
+@4006
+Let's liven this fort up a bit.
+
+@4006.1
+More buildings, more wealth.
+
+@4006.2
+I'd love a brand new house.
+
+@4006.3
+Building things is fun!
+
+@4006.4
+Everyone's happy about it.
+
+@4006.5
+It will help the fort develop.
+
+@4006.6
+I don't like building on a whim.
+
+@4006.7
+Build with a plan.
+
+@4007
+A growing fort is a good thing.
+
+@4007.1
+A busy fort is a fun fort.
+
+@4007.2
+More people in the fort is better.
+
+@4007.3
+Time to raise a fine building.
+
+@4007.4
+Let's make this fort rich.
+
+@4007.5
+I enjoy building.
+
+@4007.6
+What's this building for?
+
+@4007.7
+This will liven the place up!
+
+@4008
+Must mind the feng shui.
+
+@4008.1
+Let's hold a housewarming when it's done.
+
+@4008.2
+Looks like this'll come together.
+
+@4008.3
+Plastering walls is hard.
+
+@4008.4
+Bent another nail!
+
+@4008.5
+Let's paint the pillars red.
+
+@4008.6
+Stay alert or you'll get hurt.
+
+@4008.7
+Build it by the plans.
+
+@4009
+Funny, I'm pretty good at carpentry.
+
+@4009.1
+I like buildings with some culture.
+
+@4009.2
+Hey, what's this building?
+
+@4009.3
+I'm glad the fort is growing!
+
+@4009.4
+Out of the way! I'm busy here!
+
+@4009.5
+Building is vital to the fort's growth.
+
+@4009.6
+Leave the orders to me.
+
+@4009.7
+I'll make this fort our pride!
+
+@4010
+The villagers are pleased.
+
+@4010.1
+Leave the interior to me.
+
+@4010.2
+Building's no picnic.
+
+@4010.3
+Think I'll make this my house.
+
+@4010.4
+I'd like to live in a fine house.
+
+@4010.5
+The well's location matters.
+
+@4010.6
+It's taking shape.
+
+@4010.7
+This must be the best fort around!
+
+@4012
+What if I drown, eh?
+
+@4012.1
+Show your thanks with something solid.
+
+@4012.2
+You don't mean me to work for free?
+
+@4012.3
+A little reward wouldn't hurt.
+
+@4012.4
+Loyalty is bought with gold.
+
+@4012.5
+I'm not obliged to go this far.
+
+@4012.6
+I'd like someone else to take over.
+
+@4012.7
+Tiring work doesn't appeal to me.
+
+@4014
+Hard work for an old man.
+
+@4014.1
+I'd love to rest by the river.
+
+@4014.2
+I'd like to idle all day, hon.
+
+@4014.3
+...Huh? I dozed off.
+
+@4014.4
+Too much work. I ache all over.
+
+@4014.5
+I'd like to see a doctor and lie down.
+
+@4014.6
+When I'm tired, I don't push it.
+
+@4014.7
+I'll go fishing for a change.
+
+@4015
+Let's have some tea and relax, eh?
+
+@4015.1
+We had a lively chat at the well.
+
+@4015.2
+Work? Eh, whatever.
+
+@4015.3
+I've gotten out of shape lately.
+
+@4015.4
+...I'm tired...
+
+@4015.5
+Working while tired is inefficient.
+
+@4015.6
+Work or rest? Rest, every time.
+
+@4015.7
+I want to forget about work.
+
+@4017
+Sluices matter a lot in battle.
+
+@4017.1
+What's the point of building a dike?
+
+@4017.2
+Poor fish.
+
+@4017.3
+A job's a job. I'll do it right.
+
+@4017.4
+Tiring work.
+
+@4017.5
+We're damming the river.
+
+@4017.6
+Pile up the sandbags.
+
+@4017.7
+Let's work up a sweat!
+
+@4018
+Let's build a sluice in the dike.
+
+@4018.1
+What happens downstream?
+
+@4018.2
+So we dam up the river.
+
+@4018.3
+Damming a river? Wow.
+
+@4018.4
+Now that's a big dig.
+
+@4018.5
+Sluices can be used in battle.
+
+@4018.6
+A sluice comes in handy in a fight.
+
+@4018.7
+Let's dam the river.
+
+@4019
+Quite a big job.
+
+@4019.1
+This kind of work is hard.
+
+@4019.2
+How deep is it, I wonder.
+
+@4019.3
+It gets deep here!
+
+@4019.4
+My back hurts.
+
+@4019.5
+The water's cold.
+
+@4019.6
+The current's fast!
+
+@4019.7
+First, stack the sandbags.
+
+@4020
+A job where I can show my skill.
+
+@4020.1
+It's harder than it looks.
+
+@4020.2
+Hope the fish don't all leave, hon.
+
+@4020.3
+Let's sink stones and dam it.
+
+@4020.4
+Whoa, I'm drowning! Glub glub...
+
+@4020.5
+We'll build the dike by sheer manpower.
+
+@4020.6
+We'll need to survey too.
+
+@4020.7
+What will we do with the dammed water?
+
+@4021
+I hope it works in battle.
+
+@4021.1
+I don't want to do this too often.
+
+@4021.2
+Lots of sluices won't help, hon.
+
+@4021.3
+Rewarding work!
+
+@4021.4
+Will this be any use?
+
+@4021.5
+This is an important spot.
+
+@4021.6
+Throw in rocks, logs, anything!
+
+@4021.7
+With a sluice, we control the flow.
+
+@4024
+Well, I suppose I'll open the sluice.
+
+@4024.1
+I've opened the sluice.
+
+@4024.2
+Opening the sluice, are we?
+
+@4024.3
+Well, let's open the sluice.
+
+@4024.4
+The sluice is now open.
+
+@4024.5
+Let's open the sluice.
+
+@4024.6
+There! I've opened the sluice.
+
+@4024.7
+There, the sluice is open!
+
+@4025
+My, how the water rushes out!
+
+@4025.1
+The dammed water is flowing out.
+
+@4025.2
+Look at that water go!
+
+@4025.3
+The water's pouring out!
+
+@4025.4
+The water gushes downstream.
+
+@4025.5
+The dammed water is rushing out.
+
+@4025.6
+The water's flowing!
+
+@4025.7
+The water flows downstream.
+
+@4028
+Closing the sluice, eh?
+
+@4028.1
+Closing the sluice, then.
+
+@4028.2
+Closing the sluice, are we?
+
+@4028.3
+Let's shut the sluice.
+
+@4028.4
+Closing the sluice.
+
+@4028.5
+Let us close the sluice.
+
+@4028.6
+Closing the sluice!
+
+@4028.7
+Guess I'll close the sluice.
+
+@4029
+We must stop the river's flow.
+
+@4029.1
+So the water stops flowing.
+
+@4029.2
+Damming the river, are we?
+
+@4029.3
+Let's shut the sluice and hold the water.
+
+@4029.4
+Let's hold back the water.
+
+@4029.5
+Let's dam the water.
+
+@4029.6
+Shut the gate and dam it up!
+
+@4029.7
+So we dam the river.
+
+@4031
+Nothing in it for me? Then why work?
+
+@4031.1
+All right, all right! I'll work!
+
+@4031.2
+I don't work for free.
+
+@4031.3
+...Yes, yes, I get it.
+
+@4031.4
+Here we go again...
+
+@4031.5
+I expect some reward for this.
+
+@4031.6
+You'll be generous with the thanks, right?
+
+@4031.7
+You're a real slave driver.
+
+@4033
+By the time this tree's grown, I may well be dead.
+
+@4033.1
+If you're watering trees, give me a day off too.
+
+@4033.2
+People matter more than trees, right?
+
+@4033.3
+Trees don't need rest. I do.
+
+@4033.4
+Trees never get tired. Lucky them.
+
+@4033.5
+Who deserves care more, trees or men?
+
+@4033.6
+Think of the men before the trees.
+
+@4033.7
+Trees need water, I need rest.
+
+@4034
+I'm tired enough to drop dead.
+
+@4034.1
+I've got bags under my eyes.
+
+@4034.2
+My makeup won't stick, hon.
+
+@4034.3
+I'm feeling my strength fade.
+
+@4034.4
+My back's been awful lately.
+
+@4034.5
+A tree can't know how a man feels.
+
+@4034.6
+Don't trees ever feel tired?
+
+@4034.7
+I can barely keep my eyes open.
+
+@4036
+Let's plant the saplings.
+
+@4036.1
+I do love a forest.
+
+@4036.2
+I just follow Brother's orders.
+
+@4036.3
+Forests calm the heart.
+
+@4036.4
+Traps can be set in a forest.
+
+@4036.5
+Does planting trees do any good?
+
+@4036.6
+What are all these trees for, I wonder?
+
+@4037
+A fort wrapped in green. Lovely.
+
+@4037.1
+We must take care of the trees.
+
+@4037.2
+More trees, that's a good thing!
+
+@4037.3
+It's nice in the forest.
+
+@4037.4
+Let's plant the saplings carefully.
+
+@4037.5
+Anyone got a hoe I can borrow?
+
+@4037.6
+Will more trees bring more game?
+
+@4038
+Grow big, little one.
+
+@4038.1
+Plenty of water for you.
+
+@4038.2
+How big will it get?
+
+@4038.3
+Look at them shoot up!
+
+@4038.4
+I look forward to watching them grow.
+
+@4038.5
+Planting trees is a good deed.
+
+@4038.6
+Planting without a plan is no good.
+
+@4039
+How tall will it grow, I wonder.
+
+@4039.1
+I can smell the trees.
+
+@4039.2
+I'll raise them with care!
+
+@4039.3
+Let me sprinkle some water.
+
+@4039.4
+Watch out for pests.
+
+@4039.5
+Let only the strong trees survive.
+
+@4039.6
+We must thin them out too.
+
+@4040
+Planting is one of my specialties.
+
+@4040.1
+Let the Hillmen plant. They're best.
+
+@4040.2
+Hillmen seem good at planting.
+
+@4040.3
+Let the Hillmen do the planting.
+
+@4040.4
+Planting is a Hillman's job.
+
+@4040.5
+Planting is work Hillmen excel at.
+
+@4040.6
+Hillmen should do the planting.
+
+@4040.7
+Hillmen ought to handle the planting.
+
+@4042
+I'm not keen on this.
+
+@4042.1
+I just don't feel like working.
+
+@4042.2
+Ugh, what a bother.
+
+@4042.3
+I don't want to work today.
+
+@4042.4
+Ah, I want gold. I want gold!
+
+@4042.5
+I expect a reward for this.
+
+@4042.6
+I take orders from no one.
+
+@4042.7
+A man will die for one who truly knows him, they say...
+
+@4044
+This old wreck can't go on.
+
+@4044.1
+A delicate girl can't take any more.
+
+@4044.2
+Picking on a poor weak girl, are you?
+
+@4044.3
+That's enough for today.
+
+@4044.4
+I'm too frail. I can't go on.
+
+@4044.5
+May I rest now?
+
+@4044.6
+Even I need rest.
+
+@4044.7
+Even the strong want rest sometimes.
+
+@4045
+Ow! My old back again!
+
+@4045.1
+I'm worn out.
+
+@4045.2
+I can't lift my axe, hon.
+
+@4045.3
+My legs are wobbling!
+
+@4045.4
+My arms are shaking. I can't go on.
+
+@4045.5
+Felling trees is hard on the back.
+
+@4045.6
+Whew, that's me beat.
+
+@4045.7
+My arms have no strength left!
+
+@4047
+Is it all right to cut the trees?
+
+@4047.1
+It's sad to lose the forest.
+
+@4047.2
+Swinging an axe feels great!
+
+@4047.3
+Brother must have a plan.
+
+@4047.4
+What'll become of this place once the trees are gone?
+
+@4047.5
+We can use more cleared land.
+
+@4047.6
+Let's clear more land.
+
+@4048
+Look, the birds are flying off.
+
+@4048.1
+What will this place become, eh?
+
+@4048.2
+Timber! Here she comes!
+
+@4048.3
+The animals are running away.
+
+@4048.4
+More cleared land will help the fort grow.
+
+@4048.5
+It's for the fort's growth.
+
+@4048.6
+Logging without a plan is bad, but...
+
+@4049
+It's sad to see the green vanish.
+
+@4049.1
+Tree's coming down, watch out!
+
+@4049.2
+This'll build up my arms.
+
+@4049.3
+Chopping trees wears you out.
+
+@4049.4
+Everything needs balance.
+
+@4049.5
+Destroying a forest for our own sake?
+
+@4049.6
+We must leave some forest.
+
+@4050
+What will go here now?
+
+@4050.1
+If the fort prospers, so be it.
+
+@4050.2
+Chop 'em all down!
+
+@4050.3
+Level the woods and build.
+
+@4050.4
+Development makes the fort grow.
+
+@4050.5
+Now we'll grow even more.
+
+@4050.6
+Fell the trees and clear the land.
+
+@4051
+The fort will look different now.
+
+@4051.1
+The sound of chopping echoes.
+
+@4051.2
+Let's chop away again today!
+
+@4051.3
+Think I'll pack a lunch and get to work.
+
+@4051.4
+That was a good sweat.
+
+@4051.5
+Cutting trees clears the head.
+
+@4051.6
+The fort will be easier to live in.
+
+@4053
+Will you not fight beside us?
+
+@4053.1
+Say, won't you come live with me?
+
+@4053.2
+We need your muscle, see.
+
+@4053.3
+How about it? Join our gang!
+
+@4053.4
+Will you be our comrade?
+
+@4053.5
+I humbly ask you to lend us your strength.
+
+@4053.6
+Why not use your skill in this fort?
+
+@4053.7
+We truly need your strength. Please help us!
+
+@4056
+Very well. You have my word.
+
+@4056.1
+I'm not much, but I'll do my best.
+
+@4056.2
+If you say so... all right.
+
+@4056.3
+Fine. I'll gladly join you.
+
+@4056.4
+Very well. I look forward to working with you.
+
+@4056.5
+How can I refuse after that?
+
+@4056.6
+Fine. I'll join you.
+
+@4056.7
+Very well. I humbly join your ranks.
+
+@4057
+Let me give you my last years of service.
+
+@4057.1
+I'd be glad to join, even at the foot of the table.
+
+@4057.2
+You seem serious. All right, I'm in.
+
+@4057.3
+You ask so nicely, I can't say no.
+
+@4057.4
+How could I refuse such an invitation?
+
+@4057.5
+I'm no talent, but I humbly accept.
+
+@4057.6
+At last I can show what I can do.
+
+@4057.7
+A kind offer indeed. I gladly accept.
+
+@4058
+A kind offer. I'll put these old bones to work.
+
+@4058.1
+I'll follow you for life.
+
+@4058.2
+I'll live up to your hopes, as best I can.
+
+@4058.3
+I'll work like a dog for you!
+
+@4058.4
+I'll work as hard as I can.
+
+@4058.5
+Understood. I'll give my all.
+
+@4058.6
+I'm grateful you value my ability.
+
+@4058.7
+I think I've finally found a lord to serve.
+
+@4061
+I'm getting on in years, you see... Forgive me.
+
+@4061.1
+It's a kind offer, but...
+
+@4061.2
+My heart's just not in it, hon.
+
+@4061.3
+Being alone suits me better.
+
+@4061.4
+I'd be of no use to you at all.
+
+@4061.5
+I still want to see the world...
+
+@4061.6
+Thanks, but I'm not interested.
+
+@4061.7
+I lack virtue and talent. I'd be useless to you.
+
+@4062
+An old man like me would be no use.
+
+@4062.1
+I'd rather have an ordinary life.
+
+@4062.2
+I won't live in the shadows, hon.
+
+@4062.3
+I won't stoop to banditry.
+
+@4062.4
+I haven't the nerve to fight government troops.
+
+@4062.5
+I can't join troublemakers.
+
+@4062.6
+Me, an outlaw? No way.
+
+@4062.7
+I'm content with my life as it is...
+
+@4063
+I'm retired now. Sorry, but...
+
+@4063.1
+Sorry. I don't think I'd fit in.
+
+@4063.2
+I like my freedom better, hon.
+
+@4063.3
+I can't leave my sick old mother.
+
+@4063.4
+I just can't make up my mind.
+
+@4063.5
+I'm still in training. I must decline.
+
+@4063.6
+My aims are higher. I won't join you.
+
+@4063.7
+Sorry, but I can't defy Heaven's will.
+
+@4065
+If only I were ten years younger... A shame.
+
+@4065.1
+I'm so sorry. Please don't be offended.
+
+@4065.2
+A big step in life, hon. Can't rush it.
+
+@4065.3
+If fate allows, we'll meet again.
+
+@4065.4
+I prefer living alone and free.
+
+@4065.5
+I want to live free a while longer.
+
+@4065.6
+I, {020164}, don't serve just anyone!
+
+@4065.7
+I mean to serve the band that bids highest for me.
+
+@4068
+Let's fight together for the great cause!
+
+@4068.1
+I'm so glad you've joined us.
+
+@4068.2
+You've got an eye for people.
+
+@4068.3
+Another comrade! Great!
+
+@4068.4
+Now our fort will prosper all the more.
+
+@4068.5
+I'm overjoyed that you agreed.
+
+@4068.6
+From today we fight together.
+
+@4068.7
+Now we've got the strength of a hundred!
+
+@4069
+I'm glad you made up your mind.
+
+@4069.1
+I like people who decide fast.
+
+@4069.2
+Let's be good friends from here on.
+
+@4069.3
+From today we're all pals!
+
+@4069.4
+It's an honor to welcome you.
+
+@4069.5
+That's a weight off my shoulders.
+
+@4069.6
+Well, I'll be counting on you.
+
+@4069.7
+Let's hold a feast today!
+
+@4070
+Now we've nothing to fear!
+
+@4070.1
+Let's throw a big feast today!
+
+@4070.2
+Now the other bands will think twice.
+
+@4070.3
+The day we beat Gao Qiu draws near.
+
+@4070.4
+I'm deeply moved that you accepted.
+
+@4070.5
+A fine resolve.
+
+@4070.6
+Glad to welcome a hero of renown!
+
+@4070.7
+Let's go forward hand in hand.
+
+@4073
+This truly breaks my heart.
+
+@4073.1
+The gate will always be open for you.
+
+@4073.2
+What a proud one.
+
+@4073.3
+I won't give up after one try.
+
+@4073.4
+I'll come back again.
+
+@4073.5
+I see. That's a great pity.
+
+@4073.6
+You'll regret this soon enough!
+
+@4073.7
+Come any time if you change your mind.
+
+@4074
+So even talent picks its master.
+
+@4074.1
+Able people are in demand everywhere.
+
+@4074.2
+You're a stubborn one, hon.
+
+@4074.3
+Everyone picks who to serve.
+
+@4074.4
+Without Fame, nobody looks at us.
+
+@4074.5
+Maybe our fort lacks Fame.
+
+@4074.6
+The more able, the harder to win over.
+
+@4074.7
+Maybe raising our Fame is what matters.
+
+@4075
+What on earth is wrong, eh?
+
+@4075.1
+Don't be so cold.
+
+@4075.2
+I haven't given up yet, you know.
+
+@4075.3
+Thought it was a good offer.
+
+@4075.4
+What a curt refusal.
+
+@4075.5
+Take your time and think it over.
+
+@4075.6
+Do you hate this fort that much?
+
+@4075.7
+I'll leave it at that for today.
+
+@4077
+I am {020164}. Let us work together.
+
+@4077.1
+I am {020164}. From today I serve you.
+
+@4077.2
+I'm {020164}. I'm with you from today. Treat me well!
+
+@4077.3
+The name's {020164}. Glad to be with you!
+
+@4077.4
+My name is {020164}. Pleased to meet you.
+
+@4077.5
+I, {020164}, now join your ranks.
+
+@4077.6
+I'm {020164}. Guess I'm bunking here now.
+
+@4077.7
+I am {020164}. I'll work for you from today.
+
+@4079
+So I couldn't meet {020264}. Not meant to be.
+
+@4079.1
+{020264} isn't in this fort. Out traveling, maybe?
+
+@4079.2
+Looks like {020264} went off somewhere.
+
+@4079.3
+I came all this way and {020264} isn't here. Rotten!
+
+@4079.4
+I went to all that trouble, but {020264} wasn't here.
+
+@4079.5
+{020264} is not in this fort. Where could they be?
+
+@4079.6
+{020264} isn't here. Wasted trip.
+
+@4079.7
+Looks like {021f} isn't in this fort.
+
+@4081
+{020264} already joined us, eh.
+
+@4081.1
+Oh, {020264} has already joined.
+
+@4081.2
+{020264} joined ages ago. Quick on the uptake.
+
+@4081.3
+{020264} is already one of us!
+
+@4081.4
+{020264} has already joined us.
+
+@4081.5
+{020264} is already in our ranks.
+
+@4081.6
+{020264} joined us long ago.
+
+@4081.7
+{020264} has already joined!
+
+@4083
+I can't see us ever recruiting {020264}, eh.
+
+@4083.1
+{020264} won't give us the time of day at our current Fame.
+
+@4083.2
+{020264} is still far above us.
+
+@4083.3
+{020264} doesn't even know we exist, hon.
+
+@4083.4
+Recruit {020264}? You're joking.
+
+@4083.5
+There's no hope of {020264} joining.
+
+@4083.6
+{020264} won't even look at the likes of us.
+
+@4083.7
+Trying to recruit {020264} is a waste of effort.
+
+@4083.8
+With our Fame now, recruiting {020264} is impossible.
+
+@4085
+Recruiting {020264} is hopeless.
+
+@4085.1
+We still lack the Fame to recruit {020264}, eh.
+
+@4085.2
+Looks like we still lack the Fame for {020264}.
+
+@4085.3
+We haven't nearly enough Fame for {020264}.
+
+@4085.4
+I'd say {020264} will be hard to get.
+
+@4085.5
+Recruiting {020264} is out of the question.
+
+@4085.6
+{020264} is very unlikely to join.
+
+@4085.7
+With our Fame now, {020264} is out of reach.
+
+@4085.8
+Recruiting {020264} will be difficult.
+
+@4087
+Recruiting {020264} is nearly impossible.
+
+@4087.1
+I fear {020264} is out of our reach.
+
+@4087.2
+Recruit {020264}? Hmm... would they join?
+
+@4087.3
+Recruit {020264}? Well... who knows, hon.
+
+@4087.4
+Try for {020264} if you like, but expect to fail.
+
+@4087.5
+For {020264}, we'd want a bit more Fame...
+
+@4087.6
+{020264}? There's some chance, but...
+
+@4087.7
+{020264}? Best to leave it alone.
+
+@4087.8
+To get {020264}, we'd need real luck...
+
+@4089
+Whether {020264} joins is a toss-up.
+
+@4089.1
+Hmm, {020264} joining is a toss-up.
+
+@4089.2
+{020264} just might join us.
+
+@4089.3
+{020264} would join, I think... maybe.
+
+@4089.4
+{020264}? We could pull it off.
+
+@4089.5
+Will {020264} join? Hmm, hard to say.
+
+@4089.6
+It depends on {020264}'s mood.
+
+@4089.7
+We won't know until we try for {020264}.
+
+@4089.8
+Whether {020264} joins is up to luck.
+
+@4091
+{020264} is sure to join us.
+
+@4091.1
+{020264} would be glad to join us, I'd wager.
+
+@4091.2
+{020264} will certainly join us.
+
+@4091.3
+{020264} will join, no doubt about it.
+
+@4091.4
+From what I see, {020264} will join for sure!
+
+@4091.5
+{020264} will surely join us.
+
+@4091.6
+{020264} is certain to join, I believe.
+
+@4091.7
+{020264} will join, sure as I say so!
+
+@4091.8
+{020264} is unhappy with life as it is. Joining us is a sure thing.
+
+@4093
+No one in the wilds seems worth a look.
+
+@4093.1
+Nobody much in the wilds these days, I fear.
+
+@4093.2
+No one worth our notice in the wilds lately.
+
+@4093.3
+No talk of anyone in the wilds lately, hon.
+
+@4093.4
+Haven't heard of anyone in the wilds lately.
+
+@4095
+{020264} of {020266} won't even deal with us.
+
+@4095.1
+{020264} of {020266} won't have us at our current Fame.
+
+@4095.2
+{020264} of {020266} is still far above us.
+
+@4095.3
+{020264} of {020266} doesn't know we exist, hon.
+
+@4095.4
+{020264} of {020266} won't join with our Fame as it is.
+
+@4095.5
+{020264} of {020266} won't join, I'd say.
+
+@4095.6
+{020264} of {020266} won't even look at us.
+
+@4095.7
+Recruiting {020264} of {020266} looks impossible.
+
+@4095.8
+With our Fame now, {020264} of {020266} is impossible.
+
+@4097
+Recruiting {020264} of {020266} is hopeless.
+
+@4097.1
+Our Fame isn't yet enough for {020264} of {020266}.
+
+@4097.2
+Seems we lack the Fame for {020264} of {020266}.
+
+@4097.3
+We haven't nearly the Fame for {020264} of {020266}.
+
+@4097.4
+{020264} of {020266} would be hard to get.
+
+@4097.5
+{020264} of {020266} won't join for now.
+
+@4097.6
+{020264} of {020266} is very unlikely to join.
+
+@4097.7
+At our Fame, {020264} of {020266} is out of reach.
+
+@4097.8
+{020264} of {020266} doesn't look like joining.
+
+@4099
+Getting {020264} of {020266} is near impossible.
+
+@4099.1
+I doubt we can get {020264} of {020266}.
+
+@4099.2
+We're a bit short on Fame for {020264} of {020266}.
+
+@4099.3
+{020264} of {020266} won't join yet, hon.
+
+@4099.4
+{020264} of {020266} surely won't join yet.
+
+@4099.5
+For {020264} of {020266}, we'd want more Fame...
+
+@4099.6
+{020264} of {020266} is still out of reach.
+
+@4099.7
+{020264} of {020266} won't join easily.
+
+@4099.8
+We'd need real luck to get {020264} of {020266}.
+
+@4101
+{020264} of {020266} might join, if things go well.
+
+@4101.1
+It's a toss-up whether {020264} of {020266} joins.
+
+@4101.2
+{020264} of {020266} just might join.
+
+@4101.3
+{020264} of {020266} might join, hon.
+
+@4101.4
+I hear {020264} of {020266} might join.
+
+@4101.5
+{020264} of {020266} might possibly join...
+
+@4101.6
+{020264} of {020266} may join.
+
+@4101.7
+It's a toss-up for {020264} of {020266}.
+
+@4101.8
+With luck, {020264} of {020266} may join.
+
+@4103
+{020264} of {020266} is sure to join.
+
+@4103.1
+{020264} of {020266} would gladly join, eh.
+
+@4103.2
+{020264} of {020266} will certainly join.
+
+@4103.3
+{020264} of {020266} will join, no doubt about it.
+
+@4103.4
+From what I see, {020264} of {020266} will join for sure!
+
+@4103.5
+{020264} of {020266} will surely join us.
+
+@4103.6
+{020264} of {020266} is certain to join, I believe.
+
+@4103.7
+{020264} of {020266} will join, sure as I say so!
+
+@4103.8
+{020264} of {020266} seems unhappy with life now. They'll join us.
+
+@4105
+Life is one long lesson.
+
+@4105.1
+I've picked up some everyday wisdom.
+
+@4105.2
+Guess I like learning after all.
+
+@4105.3
+Feels like I got smarter.
+
+@4105.4
+I seem to have gotten much wiser.
+
+@4105.5
+There's still much to learn.
+
+@4105.6
+Learning never hurt anyone.
+
+@4105.7
+I can feel my knowledge deepening.
+
+@4107
+My feminine charms only grow more polished.
+
+@4107.1
+See? That's what I'm made of.
+
+@4109
+Heh. I grow more dashing by the day.
+
+@4110
+Over 3,000 households, ruled by the Zeng clan of Jin. A natural moat, high hills and willow groves guard four forts. The Zeng brothers hold the north one.
+
+@4111
+Daming Prefecture, one of Song's four capitals, first city of Hebei and a key government base. Prefect Liang Shijie, Cai Jing's son-in-law, has deep ties to Liangshan.
+
+@4112
+Guan Sheng's home. A large city with a big army, led by Holy Water General Shan Tinggui and Divine Fire General Wei Dingguo. Battleground with Liangshan's army under Guan Sheng.
+
+@4113
+A hill near Qingfeng Fort, key to Qingzhou. Base of Yan Shun, Wang Ying and Zheng Tianshou. A wooden palisade rings it; the bandits live in a thatched hall.
+
+@4114
+A fortress hemmed in by mountains. The road to Baozhu Temple on top has three gates. Lu Zhishen and Yang Zhi killed its master Deng Long and took it; Wu Song joined later.
+
+@4115
+Modern Shandong. Mt. Taohua, Mt. Qingfeng and Mt. Erlong, three notorious peaks, lie in its domain, so nearby Qingfeng Town has a fort. Prefect Murong Yanda. Big; temples and homes outside.
+
+@4116
+A water fort built on mountains and a lake. Impregnable, with a circuit of 800 li. The key fort of the Water Margin, where the 108 heroes gather.
+
+@4117
+A mountain near Huayin County, Shaanxi. First ruled by Divine Strategist Zhu Wu with Chen Da and Yang Chun. Later they took in their friend Shi Jin, Nine Dragons, as chief.
+
+@4118
+Kaifeng Prefecture, Song's capital. Over a million people, the center of culture. Rich with goods squeezed from the people while nearby prefectures suffer. The villain Gao Qiu rules in all but name.
+
+@4119
+One of the eight prefectures Wang Qing took. Near Kaifeng, it drew the Emperor's notice; Tong Guan and others were sent to crush Wang Qing, but were routed and had to call on Song Jiang.
+
+@4120
+A mountain in Pei County, Xuzhou, where Emperor Gaozu of Han slew a snake and rose. Demon King of Chaos Fan Rui holds it with 3,000 men, eyeing Liangshan, and fights the army sent against him.
+
+@4121
+One of three villages of Dulong Ridge, east of Zhu Manor. Its lord is Li Ying. Allied with Zhu Manor, they fell out over how to treat Liangshan.
+
+@4122
+In the center of Dulong Ridge, about 20,000 homes. Lord Zhu Chaofeng. The strongest village; its lanes wind, and you exit only by turning at the white poplar crossing.
+
+@4123
+A busy, populous town near the Xunyang River, with salt smuggling. It and Jieyang Ridge on the road to it are held by River-Churning Dragon Li Jun and his gang.
+
+@4124
+Populous and rich in goods. Governed by Cai Dezhang, Cai Jing's ninth son, who abuses his power. Dai Zong once served here as a jailer.
+

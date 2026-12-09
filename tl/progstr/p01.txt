@@ -1,0 +1,42 @@
+PROG:800af238	Sort
+PROG:800af240	Move
+PROG:800123e8	Band List
+PROG:800af248	Camp
+PROG:800af250	Homes
+PROG:800af27c	Clearing
+PROG:800af284	Building
+PROG:80012430	%d percent done
+PROG:800af28c	Soil
+PROG:800af298	Trees
+PROG:800af2a0	Size
+PROG:800af2a8	Output
+PROG:800af2b0	Pop.
+PROG:800af2b8	Life
+PROG:800af2c0	Food
+PROG:800af2fc	--
+PROG:800af31c	Sort
+PROG:800af324	Move
+PROG:8001243c	Facility List
+PROG:80012448	No facilities in this fort
+PROG:80012cc0	Send off gladly
+PROG:80012cd0	Hold back
+PROG:80012cdc	Marry
+PROG:80012ce8	Don't marry
+PROG:8001348c	Band List
+PROG:80013498	Fort List
+PROG:800134a4	Facility List
+PROG:800134b0	Outlaw List
+PROG:800134bc	Item List
+PROG:800134cc	No one is in this fort
+PROG:800af4bc	Status
+PROG:80013594	Go Back
+PROG:800ae7b8	Flat
+PROG:800ae7b0	Ruins
+PROG:800ae7a8	Waste
+PROG:800ae7a0	Bog
+PROG:800ae79c	Wood
+PROG:800ae798	Forest
+PROG:800ae790	Rocks
+PROG:800ae78c	Road
+PROG:800ae784	River
+PROG:800ae77c	Lake

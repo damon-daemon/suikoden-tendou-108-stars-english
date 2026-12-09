@@ -1,0 +1,1296 @@
+@5001
+What good is a trap, I ask you?
+
+@5001.1
+Will these things even work?
+
+@5001.2
+Waste of time building them, if you ask me.
+
+@5001.3
+Man, these are a real pain.
+
+@5001.4
+Traps? No good, sir.
+
+@5001.5
+I wonder whether traps are truly of any use.
+
+@5001.6
+No way this does any good.
+
+@5001.7
+If there's gold for traps, give it to us instead!
+
+@5003
+I'd like a good long rest.
+
+@5003.1
+I'd rather be home in bed.
+
+@5003.2
+I'm worn out, you know.
+
+@5003.3
+When do we get a day off, huh?
+
+@5003.4
+I can't bring myself to do a thing.
+
+@5003.5
+I'm so tired my head is in a fog.
+
+@5003.6
+Tired, and I'm making mistakes.
+
+@5003.7
+I'm too tired to focus on the work.
+
+@5004
+I'm worn to the bone.
+
+@5004.1
+I'm not feeling well today.
+
+@5004.2
+Working me like a mule? You've got nerve.
+
+@5004.3
+I toil and toil, and still the work's not done.
+
+@5004.4
+*cough* Ugh, I'm not well...
+
+@5004.5
+I'm feeling unwell...
+
+@5004.6
+Argh, that's it! I quit, I quit!
+
+@5004.7
+I'm a little tired.
+
+@5006
+Leave the trap setting to me.
+
+@5006.1
+Setting traps is fun.
+
+@5006.2
+Isn't a trap kind of sneaky?
+
+@5006.3
+We'll beat the enemy with traps!
+
+@5006.4
+How do you set a trap, anyway?
+
+@5006.5
+Traps give us the edge in battle.
+
+@5006.6
+Traps count for a lot in a fight.
+
+@5006.7
+Traps are meant for battle.
+
+@5007
+I've always been good at traps.
+
+@5007.1
+Anyone who walks into a trap is a fool.
+
+@5007.2
+I don't much like traps.
+
+@5007.3
+Traps will pay off when we fight.
+
+@5007.4
+I'll probably fall for my own trap.
+
+@5007.5
+Let's lay traps all around.
+
+@5007.6
+Where you put a trap takes real thought.
+
+@5007.7
+Used well, a trap is a mighty weapon.
+
+@5008
+There's a knack to building traps.
+
+@5008.1
+Poor animals, if they get caught.
+
+@5008.2
+Who thinks up these things, anyway?
+
+@5008.3
+Be a shame if an animal got caught.
+
+@5008.4
+I get so absorbed in making traps.
+
+@5008.5
+A trap is a kind of art.
+
+@5008.6
+If the enemy walks into this... heh heh.
+
+@5008.7
+The enemy has good reason to fear traps.
+
+@5009
+The trick is to set it where the enemy won't see.
+
+@5009.1
+I get so excited picturing the enemy caught!
+
+@5009.2
+What a nasty contraption.
+
+@5009.3
+Guess I'll set 'em like I was told.
+
+@5009.4
+I can't decide where to put them.
+
+@5009.5
+Let's lay them so they aren't spotted.
+
+@5009.6
+Who'd fall for a trap like this?
+
+@5009.7
+Can't wait to see how it works.
+
+@5010
+You can make a trap from whatever is at hand.
+
+@5010.1
+Now, what do I do with this again?
+
+@5010.2
+I'm clumsier than I look.
+
+@5010.3
+I can't stand fiddly work.
+
+@5010.4
+Wish we could hunt with these too.
+
+@5010.5
+Making traps takes patience.
+
+@5010.6
+Now that it's set, I want to see it used.
+
+@5010.7
+I hope this trap proves useful.
+
+@5012
+Hah, I'm not so rusty yet.
+
+@5012.1
+Maybe I'm a full-fledged thief now.
+
+@5012.2
+Not bad work for these hands, huh?
+
+@5012.3
+Getting good at stealing, huh.
+
+@5012.4
+I can feel my thieving improving.
+
+@5012.5
+My thieving seems to be getting better.
+
+@5012.6
+My skills just keep getting sharper!
+
+@5012.7
+Now I might be a thief people have heard of.
+
+@5014
+I've come today to talk something over with you.
+
+@5014.1
+I had some business, so I dropped by.
+
+@5014.2
+I've come because I have something to say.
+
+@5014.3
+I've got something to say to you lot.
+
+@5014.4
+Got word for you from my big brother!
+
+@5014.5
+It's been far too long, sir.
+
+@5014.6
+I come bearing a message from my elder brother.
+
+@5014.7
+Mind if I barge in?
+
+@5014.8
+I have business with you, so here I am.
+
+@5015
+I come in person to ask a favor.
+
+@5015.1
+And how are you keeping?
+
+@5015.2
+I've come to ask a favor.
+
+@5015.3
+Hey there, looking well, I see.
+
+@5015.4
+Big Brother sent me over.
+
+@5015.5
+Uh, h-hello.
+
+@5015.6
+To behold your face is the greatest of honors.
+
+@5015.7
+Hey, keeping well?
+
+@5015.8
+Thank you for receiving me.
+
+@5017
+You came here yourself? You must not value your life. Well, what is it?
+
+@5017.1
+And what brings you here, old fellow?
+
+@5017.2
+Oh my, what is your business?
+
+@5017.3
+What do you want? Out with it.
+
+@5017.4
+Looking for a fight? Anytime.
+
+@5017.5
+W-what is your business?
+
+@5017.6
+Envoys have gone downhill lately. Well, state your business.
+
+@5017.7
+Can't even greet properly. Never mind, state your business.
+
+@5017.8
+Let's hear your business first.
+
+@5018
+You honor me, coming all this way.
+
+@5018.1
+Why, you came yourself, at your age! Come, have some tea first.
+
+@5018.2
+So glad you came. Now, what is it?
+
+@5018.3
+No need to stand on ceremony, pal.
+
+@5018.4
+Hey, so what brings you here?
+
+@5018.5
+I'm obliged for your courteous greeting.
+
+@5018.6
+What can I do for you?
+
+@5018.7
+Spare me the stiff formalities.
+
+@5018.8
+Hm. And what is your business today?
+
+@5020
+Let bygones be bygones. Let's be friends from now on.
+
+@5020.1
+Within the four seas, all men are brothers. Let us be friends, eh?
+
+@5020.2
+We didn't get along before, but shall we be friends now?
+
+@5020.3
+Take this little present, and let's be pals, huh?
+
+@5020.4
+Big Brother says he wants to be pals with you.
+
+@5020.5
+Please accept this, and be our friend.
+
+@5020.6
+Let us clear up past misunderstandings and build a friendship.
+
+@5020.7
+Here, a gift. Take it.
+
+@5020.8
+As a token of friendship, please accept this.
+
+@5021
+To deepen our friendship, I bring a small gift today.
+
+@5021.1
+It's a trifle, but a token of friendship.
+
+@5021.2
+Please take this, and let's grow even closer.
+
+@5021.3
+Feels a bit formal after all this time, but here, it's yours.
+
+@5021.4
+Take this, and let's get along.
+
+@5021.5
+It's a poor thing, but think of it as a sign of our goodwill.
+
+@5021.6
+Pray accept this humble gift as a token of friendship.
+
+@5021.7
+Here, take this and be friends with us, will you?
+
+@5021.8
+As a token of unchanging friendship, I present this to you.
+
+@5023
+Won't you stop treating us as enemies?
+
+@5023.1
+Why don't we get along, eh?
+
+@5023.2
+Let's put an end to the hatred.
+
+@5023.3
+I'm offering to be friends with you, see?
+
+@5023.4
+Fighting's no good. Let's get along.
+
+@5023.5
+P-please, won't you stop treating us as enemies?
+
+@5023.6
+Let's end the hostility and be on friendly terms.
+
+@5023.7
+I'm willing to be friendlier, if you like.
+
+@5023.8
+I'd like to improve relations between us.
+
+@5024
+I've come hoping for lasting friendship.
+
+@5024.1
+I count on your friendship, as ever.
+
+@5024.2
+Please, let's stay friends.
+
+@5024.3
+I want us to keep getting along.
+
+@5024.4
+Let's keep being friends.
+
+@5024.5
+I came to confirm our friendship.
+
+@5024.6
+Let's build a friendship that lasts.
+
+@5024.7
+Let's stay on good terms, eh?
+
+@5024.8
+I have come to confirm our friendship.
+
+@5026
+Well, I suppose so.
+
+@5026.1
+How commendable. Very well, then.
+
+@5026.2
+Can't be helped. I'll accept.
+
+@5026.3
+Sure, I don't mind.
+
+@5026.4
+The feeling is mutual, sir.
+
+@5026.5
+Your offer is accepted.
+
+@5026.6
+Fine. Be grateful.
+
+@5026.7
+...Well, all right.
+
+@5027
+Ah, certainly, certainly.
+
+@5027.1
+I don't like being friendly with rebels, but all right.
+
+@5027.2
+You're pretty straight for a rebel. I'll take your offer.
+
+@5027.3
+I like how bold you are for a rebel. Deal.
+
+@5027.4
+You're rebels, but... all right.
+
+@5027.5
+Even rebels have their uses... I accept.
+
+@5027.6
+Such airs for a rebel... Oh, fine.
+
+@5027.7
+I hate hearing out rebels, but very well.
+
+@5028
+Fate has brought us together. I'll accept.
+
+@5028.1
+Let's forget the past and be friends.
+
+@5028.2
+Well said. I'll take you up on it.
+
+@5028.3
+Sure. Let's have a drink together.
+
+@5028.4
+Of course, of course. I accept gladly.
+
+@5028.5
+No use staying enemies. I accept.
+
+@5028.6
+Hmph, interesting. Offer accepted.
+
+@5028.7
+So our might has you scared. Very well.
+
+@5029
+A welcome offer. Good, good.
+
+@5029.1
+How lovely. Let's be good friends!
+
+@5029.2
+Fine. But don't take us lightly.
+
+@5029.3
+Gladly, then!
+
+@5029.4
+The pleasure is mine.
+
+@5029.5
+Of course. Let's be friends for good.
+
+@5029.6
+Hmph, fine. But don't get carried away.
+
+@5029.7
+I hope we stay friends a long time.
+
+@5030
+Hm, very well.
+
+@5030.1
+Fine, I'll be your friend.
+
+@5030.2
+Sure. Can't snub someone who comes bowing.
+
+@5030.3
+All right. Let's get along, brother.
+
+@5030.4
+I'll take your offer... I mean, it would be an honor to accept!
+
+@5030.5
+I look forward to working with you.
+
+@5030.6
+If you're that set on it, I'll take it.
+
+@5030.7
+Since you ask so earnestly, I accept.
+
+@5032
+No, I say.
+
+@5032.1
+Frankly, I don't trust you people.
+
+@5032.2
+I don't like your holier-than-thou attitude. No.
+
+@5032.3
+I don't like you. So, no.
+
+@5032.4
+Nothing to talk about.
+
+@5032.5
+Our views don't seem to match. I'm sorry, but...
+
+@5032.6
+The nerve. Get lost.
+
+@5032.7
+We can't trust you.
+
+@5033
+Don't be absurd.
+
+@5033.1
+I won't listen to you.
+
+@5033.2
+I can't stand rebels.
+
+@5033.3
+I don't listen to bad guys.
+
+@5033.4
+No rebels, thanks.
+
+@5033.5
+We can't make friends with rebels.
+
+@5033.6
+I haven't fallen so low as to side with rebels.
+
+@5033.7
+Who are you to talk, rebel scum?
+
+@5034
+Let me think it over. I'll answer in due time...
+
+@5034.1
+It's a kind offer, but I'm sorry.
+
+@5034.2
+No. Show a little sincerity first.
+
+@5034.3
+No. I don't like you lot.
+
+@5034.4
+I can't quite bring myself to, I'm afraid.
+
+@5034.5
+Sorry, but no. Please leave now.
+
+@5034.6
+No. Leave while you still have your head.
+
+@5034.7
+We're not the sort to be friends.
+
+@5035
+I don't trust you people.
+
+@5035.1
+I'm sorry, but we don't get along, so no.
+
+@5035.2
+No. I just don't like you.
+
+@5035.3
+No. I hate guys who play the hero.
+
+@5035.4
+Sorry, no. Don't take offense.
+
+@5035.5
+I regret that we must decline this time.
+
+@5035.6
+I don't like you goody-goodies. So no.
+
+@5035.7
+No, you government lackey!
+
+@5036
+I never bend my principles. Rebels, out.
+
+@5036.1
+It's kind of you to ask, but I hate rebels.
+
+@5036.2
+I make a point of not trusting rebels.
+
+@5036.3
+Rebels are bad men. So no.
+
+@5036.4
+As a rule, I don't deal with rebels.
+
+@5036.5
+I can't trust you rebels.
+
+@5036.6
+You rebels want friendship? Not in a hundred years!
+
+@5036.7
+I can't have dealings with rebels.
+
+@5037
+Do come again, some other day.
+
+@5037.1
+I'm not much in the mood.
+
+@5037.2
+I don't see the point, really.
+
+@5037.3
+Just not feeling it.
+
+@5037.4
+Sorry. No. Sorry.
+
+@5037.5
+My apologies, but we will pass this time.
+
+@5037.6
+Not in the mood.
+
+@5037.7
+Sorry, I'm not much inclined this time.
+
+@5038
+Kind of you, but another time, eh?
+
+@5038.1
+I'm not so inclined. Sorry.
+
+@5038.2
+Not this time. Come back later.
+
+@5038.3
+Nah, I don't feel like it.
+
+@5038.4
+I'm sorry, but no.
+
+@5038.5
+We'll pass this time. No offense.
+
+@5038.6
+No interest at all.
+
+@5038.7
+Not this time, thanks.
+
+@5040
+Enough of your jokes!
+
+@5040.1
+We're sworn enemies. I can't agree.
+
+@5040.2
+No. Friendship? Don't be ridiculous.
+
+@5040.3
+Forget that, fight me!
+
+@5040.4
+...Go home.
+
+@5040.5
+No. We want war, not peace.
+
+@5040.6
+Crossing swords suits us better.
+
+@5040.7
+The cheek! I don't want to see your face. Go home.
+
+@5041
+I've no use for rebels. Begone.
+
+@5041.1
+I count you rebels as our enemies.
+
+@5041.2
+I've decided you're my enemy.
+
+@5041.3
+You're enemies. I'll crush you!
+
+@5041.4
+No. I won't listen to rebels.
+
+@5041.5
+We are enemies. I cannot accept.
+
+@5041.6
+You forget what you are: rebels. Go home.
+
+@5041.7
+We'll put down rebels like you, mark my words!
+
+@5042
+How dare you! Don't tell me you've forgotten what you did.
+
+@5042.1
+We're enemies, and now you want friends? Too convenient.
+
+@5042.2
+Get lost. Go home and get ready for war.
+
+@5042.3
+You're enemies. Keep yapping and I'll knock you flat.
+
+@5042.4
+I don't like how you talk. No.
+
+@5042.5
+No. If you insist, come by force.
+
+@5042.6
+Spare me your nonsense.
+
+@5042.7
+Nothing to talk about. No.
+
+@5043
+We're rebels, you see. We'd never get on with you.
+
+@5043.1
+If you were rebels too, I wouldn't say no...
+
+@5043.2
+I'll pass. We're rebels, after all.
+
+@5043.3
+No. Rebels only get along with rebels.
+
+@5043.4
+No. I can't trust you righteous types.
+
+@5043.5
+We'll pass this time. We can't trust you.
+
+@5043.6
+Not in the mood today. Come again.
+
+@5043.7
+We decline today. Come again another time.
+
+@5044
+Seems we were not fated to be friends.
+
+@5044.1
+Sorry. I don't like rebels.
+
+@5044.2
+Pretty cheeky talk for a rebel.
+
+@5044.3
+You're a rebel. No.
+
+@5044.4
+No. P-please don't be angry.
+
+@5044.5
+Friends with rebels? I couldn't face the world's heroes.
+
+@5044.6
+I don't feel like being friends with you.
+
+@5044.7
+No. I can't be close to rebels.
+
+@5045
+Sorry, but we decline this time.
+
+@5045.1
+Please go home for now.
+
+@5045.2
+We don't need anyone's help.
+
+@5045.3
+Popular guys make me mad. So no.
+
+@5045.4
+Ah, I'll give it serious thought. (I won't.)
+
+@5045.5
+Please, just leave for today.
+
+@5045.6
+Not a chance.
+
+@5045.7
+Don't think we'll always obey quietly.
+
+@5046
+Allying with you looks to do us no good.
+
+@5046.1
+Come back when your Fame is higher. I'm busy.
+
+@5046.2
+Raise your Fame and come back.
+
+@5046.3
+I don't talk to nobodies.
+
+@5046.4
+You're not in our league, I'm afraid.
+
+@5046.5
+Do you think yourselves our equals? Heh heh.
+
+@5046.6
+Deal with us as equals? Come back in a hundred years.
+
+@5046.7
+We see no need for friendship.
+
+@5048
+Let's be friends from here on, then.
+
+@5048.1
+Let's be friends from now on.
+
+@5048.2
+Well, be good to us from now on.
+
+@5048.3
+You and me are friends now.
+
+@5048.4
+I look forward to it.
+
+@5048.5
+Let bygones be bygones, and be friends.
+
+@5048.6
+Don't you betray us.
+
+@5048.7
+I'm counting on you.
+
+@5049
+Much obliged.
+
+@5049.1
+Let's get along from now on.
+
+@5049.2
+Nice to have an understanding friend.
+
+@5049.3
+Well, thanks!
+
+@5049.4
+Now we're safe.
+
+@5049.5
+I'm glad you understand.
+
+@5049.6
+You catch on quick.
+
+@5049.7
+Now we'll both surely prosper.
+
+@5050
+Not so foolish as to turn down an offer, I see.
+
+@5050.1
+Here's to our friendship, then.
+
+@5050.2
+You've an eye for people, I see.
+
+@5050.3
+Now I can go home with my head up!
+
+@5050.4
+Everyone will be glad.
+
+@5050.5
+Likewise.
+
+@5050.6
+Smarter than you look.
+
+@5050.7
+Everything is going our way.
+
+@5052
+Curse you, remember this!
+
+@5052.1
+I can't stand people who won't listen to reason.
+
+@5052.2
+How dare you shame me!
+
+@5052.3
+What a dense fellow.
+
+@5052.4
+O-oh, I see. What a pity.
+
+@5052.5
+A man deaf to reason.
+
+@5052.6
+You'll regret this.
+
+@5052.7
+Asking this fellow was a mistake, it seems.
+
+@5053
+You dare make light of us!
+
+@5053.1
+So you won't even talk to us, since we're rebels.
+
+@5053.2
+Calling us rebels? I don't like that one bit.
+
+@5053.3
+Treating us like rebels. The nerve!
+
+@5053.4
+Ugh, the humiliation! Just you wait.
+
+@5053.5
+I see. You've made your feelings quite clear.
+
+@5053.6
+Curse you, you'll pay for this.
+
+@5053.7
+You underestimate us.
+
+@5054
+A stubborn one is trouble.
+
+@5054.1
+You don't understand how I feel.
+
+@5054.2
+Fine. You'll regret it.
+
+@5054.3
+I'm not staying here a minute longer.
+
+@5054.4
+It seems it wasn't meant to be.
+
+@5054.5
+An enemy is always an enemy.
+
+@5054.6
+Damn you. So long.
+
+@5054.7
+Seems my eye for people failed me.
+
+@5055
+You should listen to your elders.
+
+@5055.1
+Seems bad people are dim-witted, too.
+
+@5055.2
+Hmph, suit yourself.
+
+@5055.3
+Glad we didn't end up pals with rebels, anyway!
+
+@5055.4
+Cheeky, for a rebel.
+
+@5055.5
+Reason doesn't seem to reach rebels.
+
+@5055.6
+I go easy on you, and you get cocky!
+
+@5055.7
+No talking to rebels, then.
+
+@5056
+Seems the talks have broken down.
+
+@5056.1
+The talks have broken down, it seems.
+
+@5056.2
+You turn down our offer, eh?
+
+@5056.3
+You refuse? Fine.
+
+@5056.4
+You've got nerve refusing.
+
+@5056.5
+Dear me, what a hopeless man.
+
+@5056.6
+Then I'll smash you.
+
+@5056.7
+Hmph. Mark my words.
+
+@5057
+The key is not to rush.
+
+@5057.1
+I'll wait patiently for your answer.
+
+@5057.2
+Guess I'll call it a day.
+
+@5057.3
+Well, I'm off home for now.
+
+@5057.4
+I'll come again to pay my respects.
+
+@5057.5
+I hope for a better answer next time.
+
+@5057.6
+I'll be back. Sorry for barging in.
+
+@5057.7
+I'll come again.
+
+@5058
+Well, can't be helped.
+
+@5058.1
+I'll let it go, just this once.
+
+@5058.2
+Give me a nicer answer next time, will ya?
+
+@5058.3
+Oh yeah? Fine.
+
+@5058.4
+That puts me in a real spot, you know.
+
+@5058.5
+Next time, please say yes.
+
+@5058.6
+Hmph, I'll let it pass.
+
+@5058.7
+I'll let it go for today.
+
+@5060
+So the rebels must be struck down after all.
+
+@5060.1
+Poor thing, your days are numbered.
+
+@5060.2
+If you hate peace, shall I give you war?
+
+@5060.3
+The world's better off with rebels like you wiped out.
+
+@5060.4
+Rebel scum! Strut while you can.
+
+@5060.5
+Rebels! You'll learn soon enough.
+
+@5060.6
+Rebels! Go regret it in the next world!
+
+@5060.7
+If words won't do, we'll just crush you.
+
+@5061
+You slight us... I won't forgive it.
+
+@5061.1
+You say such cruel things because I'm a rebel.
+
+@5061.2
+I'll make you pay.
+
+@5061.3
+I'll show you a rebel's might.
+
+@5061.4
+Our friendship has gone cold.
+
+@5061.5
+It seems you want a fight.
+
+@5061.6
+Then let's settle it with a fight.
+
+@5061.7
+Next time I'll greet you with weapons.
+
+@5062
+Well, that's the end of our ties with you.
+
+@5062.1
+Things between us have gone cold.
+
+@5062.2
+I was a fool to trust you.
+
+@5062.3
+You've made me look like a fool!
+
+@5062.4
+Damn it, remember this!
+
+@5062.5
+We'll repay this insult with troops.
+
+@5062.6
+Friendship with you? Not a shred left.
+
+@5062.7
+Next time I come, I'll lead an army.
+
+@5063
+You seem to think the whole world's against you.
+
+@5063.1
+No need to feel so ashamed of being rebels.
+
+@5063.2
+Who knows what rebels think.
+
+@5063.3
+A rebel's a rebel after all.
+
+@5063.4
+I see. That's a great pity.
+
+@5063.5
+And things were going so well. A pity.
+
+@5063.6
+No use telling a rebel anything.
+
+@5063.7
+Is it a rebel's fate to be struck down someday?
+
+@5064
+Hmph, a mere pup. Not worth talking to.
+
+@5064.1
+Calling me a rebel... how dare you. You'll pay for this!
+
+@5064.2
+Look at you, acting so good.
+
+@5064.3
+I won't forget this insult.
+
+@5064.4
+Running us down like that? Unforgivable.
+
+@5064.5
+That arrogance... I can't allow it.
+
+@5064.6
+Curse you, I'll show you soon enough.
+
+@5064.7
+You won't listen to us?
+
+@5065
+It can't be helped.
+
+@5065.1
+How cruel. You needn't put it like that.
+
+@5065.2
+I can't stand arrogant people.
+
+@5065.3
+Hmph, talking big. Who do you think you are?
+
+@5065.4
+Y-yes, understood.
+
+@5065.5
+You seem to lack courtesy toward an envoy.
+
+@5065.6
+Fine. I'll go, for today.
+
+@5065.7
+Understood. I'll withdraw for today.
+
+@5066
+The bond of friendship seems frayed.
+
+@5066.1
+I invited you so kindly. What a shame.
+
+@5066.2
+Mind who you're talking to.
+
+@5066.3
+Then I'll come back later.
+
+@5066.4
+Oh, is that so. I see how it is.
+
+@5066.5
+It seems I chose the wrong party.
+
+@5066.6
+Dealing with the likes of you was a mistake.
+
+@5066.7
+That's an insincere answer. Can't trust you.
+

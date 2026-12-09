@@ -1,0 +1,236 @@
+# places (pref = map name, prefd = the same place in the fort data), traits (10 chars), items (16 chars),
+# scenario heroes (name 24; base 25, but the selection panel has ~62 px: short forms)
+cmn:pref:000:name	Zengtou
+cmn:prefd:000:name	Zengtou
+cmn:pref:001:name	Daming
+cmn:prefd:001:name	Daming
+cmn:pref:002:name	Lingzhou
+cmn:prefd:002:name	Lingzhou
+cmn:pref:003:name	Mt. Qingfeng
+cmn:prefd:003:name	Mt. Qingfeng
+cmn:pref:004:name	Mt. Erlong
+cmn:prefd:004:name	Mt. Erlong
+cmn:pref:005:name	Qingzhou
+cmn:prefd:005:name	Qingzhou
+cmn:pref:006:name	Liangshan Marsh
+cmn:prefd:006:name	Liangshan Marsh
+cmn:pref:007:name	Mt. Shaohua
+cmn:prefd:007:name	Mt. Shaohua
+cmn:pref:008:name	Kaifeng
+cmn:prefd:008:name	Kaifeng
+cmn:pref:009:name	Wanzhou
+cmn:prefd:009:name	Wanzhou
+cmn:pref:010:name	Mt. Mangdang
+cmn:prefd:010:name	Mt. Mangdang
+cmn:pref:011:name	Li Manor
+cmn:prefd:011:name	Li Manor
+cmn:pref:012:name	Zhu Manor
+cmn:prefd:012:name	Zhu Manor
+cmn:pref:013:name	Jieyang Town
+cmn:prefd:013:name	Jieyang Town
+cmn:pref:014:name	Jiangzhou
+cmn:prefd:014:name	Jiangzhou
+cmn:trait:000:name	Pockmarks
+cmn:trait:001:name	Extortion
+cmn:trait:002:name	Stubborn
+cmn:trait:003:name	Feasting
+cmn:trait:004:name	Teetotal
+cmn:trait:005:name	Singing
+cmn:trait:006:name	Fire Atk.
+cmn:trait:007:name	Ear Flower
+cmn:trait:008:name	Rock Hoard
+cmn:trait:009:name	Music
+cmn:trait:010:name	Branded
+cmn:trait:011:name	Third Eye
+cmn:trait:012:name	Timid
+cmn:trait:013:name	Sad Drunk
+cmn:trait:014:name	Silverwork
+cmn:trait:015:name	Arithmetic
+cmn:trait:016:name	Tiger Bane
+cmn:trait:017:name	Head Lump
+cmn:trait:018:name	Escort
+cmn:trait:019:name	Judging
+cmn:trait:020:name	Tailoring
+cmn:trait:021:name	Poetry
+cmn:trait:022:name	Drinker
+cmn:trait:023:name	Beheading
+cmn:trait:024:name	Kickball
+cmn:trait:025:name	Ugly
+cmn:trait:026:name	Brushwork
+cmn:trait:027:name	Womanizer
+cmn:trait:028:name	Divine Run
+cmn:trait:029:name	Water Atk.
+cmn:trait:030:name	Blue Mark
+cmn:trait:031:name	Red Eyes
+cmn:trait:032:name	Red Mark
+cmn:trait:033:name	Divination
+cmn:trait:034:name	Shipwright
+cmn:trait:035:name	Hot Temper
+cmn:trait:036:name	Carving
+cmn:trait:037:name	Thief
+cmn:trait:038:name	Tattoos
+cmn:trait:039:name	Epigraphy
+cmn:trait:040:name	Fine Beard
+cmn:trait:041:name	Scribe
+cmn:trait:042:name	Green Eyes
+cmn:trait:043:name	Disguise
+cmn:trait:044:name	Gunnery
+cmn:trait:045:name	Surly
+cmn:trait:046:name	Miser
+cmn:trait:047:name	Impostor
+cmn:trait:048:name	Violent
+cmn:trait:049:name	Villain
+cmn:trait:050:name	Tactics
+cmn:trait:051:name	Strongman
+cmn:trait:052:name	Archery
+cmn:trait:053:name	Trapmaking
+cmn:trait:054:name	Tall
+cmn:trait:055:name	Fleet Foot
+cmn:trait:056:name	Bun Making
+cmn:trait:057:name	Drug Wine
+cmn:item:000:name	Chaos Sky Sword
+cmn:item:001:name	Seven Star Sword
+cmn:item:002:name	Death Gate Sword
+cmn:item:003:name	Tai'e Sword
+cmn:item:004:name	Pine-Grain Sword
+cmn:item:005:name	Sun-Moon Sabers
+cmn:item:006:name	Frost Edge
+cmn:item:007:name	Straight Saber
+cmn:item:008:name	Steel Trident
+cmn:item:009:name	Flying Fork
+cmn:item:010:name	Lotus Fork
+cmn:item:011:name	Bamboo Spear
+cmn:item:012:name	Steel Spear
+cmn:item:013:name	Crescent Hook
+cmn:item:014:name	Sickle Spear
+cmn:item:015:name	Javelin
+cmn:item:016:name	Iron Spade
+cmn:item:017:name	Dark Green Spear
+cmn:item:018:name	Serpent Spear
+cmn:item:019:name	Iron Flute
+cmn:item:020:name	Iron Staff
+cmn:item:021:name	Wolf-Fang Mace
+cmn:item:022:name	Caltrop Mace
+cmn:item:023:name	Mace
+cmn:item:024:name	Ironbound Staff
+cmn:item:025:name	Hooked Staff
+cmn:item:026:name	Ball Mace
+cmn:item:027:name	Pestle Staff
+cmn:item:028:name	Gold Ring Cannon
+cmn:item:029:name	Cluster Cannon
+cmn:item:030:name	Wind-Fire Cannon
+cmn:item:031:name	Dragon Moonblade
+cmn:item:032:name	Great Wind Saber
+cmn:item:033:name	Trident Blade
+cmn:item:034:name	Firedrake Saber
+cmn:item:035:name	Santing Saber
+cmn:item:036:name	Golden Axe
+cmn:item:037:name	Twin Axes
+cmn:item:038:name	Moon Axe
+cmn:item:039:name	Rival of Shibing
+cmn:item:040:name	Mountain Cleaver
+cmn:item:041:name	Melon Hammer
+cmn:item:042:name	Meteor Hammer
+cmn:item:043:name	Tiger-Eye Rod
+cmn:item:044:name	Bronze Rod
+cmn:item:045:name	Ridged Rod
+cmn:item:046:name	Monk's Staff
+cmn:item:047:name	Crescent Halberd
+cmn:item:048:name	Jujube Lance
+cmn:item:049:name	Wind Saber
+cmn:item:050:name	Wind Cleaver
+cmn:item:051:name	Wu Hook
+cmn:item:052:name	Flying Knives
+cmn:item:053:name	Rolling Saber
+cmn:item:054:name	Ghost Slayer
+cmn:item:055:name	Water-Fire Staff
+cmn:item:056:name	Chain Staff
+cmn:item:057:name	Great Bow
+cmn:item:058:name	Light Bow
+cmn:item:059:name	Oil Drop Bow
+cmn:item:060:name	Flying Stones
+cmn:item:061:name	Throwing Darts
+cmn:item:062:name	Iron Caltrops
+cmn:item:063:name	Chained Cavalry
+cmn:item:064:name	Round Shield
+cmn:item:065:name	Rival of Tangni
+cmn:item:066:name	Beast Shield
+cmn:item:067:name	Plum Flower Mail
+cmn:item:068:name	Seven Star Mail
+cmn:item:069:name	Jade Lion
+cmn:item:070:name	Red Hare
+cmn:item:071:name	Snowfoot Black
+cmn:item:072:name	Mountain Flier
+cmn:item:073:name	Rival of Jade
+cmn:item:074:name	Fireball Red
+cmn:item:075:name	Line Breaker
+cmn:item:076:name	Dappled Dragon
+cmn:item:077:name	Three Kingdoms
+cmn:item:078:name	Map of Sanjin
+cmn:item:079:name	The Art of War
+cmn:item:080:name	Heavenly Books
+cmn:item:081:name	Medical Treatise
+cmn:item:082:name	Smithing Plans
+cmn:item:083:name	Infantry Manual
+cmn:item:084:name	Cavalry Manual
+cmn:item:085:name	Naval Manual
+cmn:item:086:name	Huizong Painting
+cmn:item:087:name	Silver Ingot
+cmn:item:088:name	Shenyun Rock
+cmn:item:089:name	Cai Jing Scroll
+cmn:item:090:name	Celadon Ware
+cmn:item:091:name	Gold Ingot
+cmn:item:092:name	Roman Glassware
+cmn:item:093:name	Western Carpet
+cmn:item:094:name	Iron Charter
+cmn:item:095:name	Gold Elixir
+cmn:item:096:name	Silver Elixir
+cmn:item:097:name	Black Elixir
+cmn:item:098:name	Divine Elixir
+cmn:item:099:name	Sobering Pill
+sc1:hero:0:name	Lu Zhishen
+
+sc1:hero:1:name	Yang Zhi
+
+sc1:hero:2:name	Wu Song
+
+sc1:hero:3:name	Lin Chong
+
+sc1:hero:4:name	Shi Jin
+
+sc1:hero:4:base	Shaohua
+sc2:hero:0:name	Lu Zhishen
+
+sc2:hero:0:base	Erlong
+sc2:hero:1:name	Chao Gai
+
+sc2:hero:1:base	Liangshan
+sc2:hero:2:name	Li Jun
+
+sc2:hero:2:base	Jieyang
+sc2:hero:3:name	Li Ying
+
+sc2:hero:3:base	Li Manor
+sc2:hero:4:name	Fan Rui
+
+sc2:hero:4:base	Mangdang
+sc2:hero:5:name	Song Jiang
+
+sc2:hero:5:base	Qingfeng
+sc2:hero:6:name	Li Kui
+
+sc3:hero:0:name	Song Jiang
+
+sc3:hero:0:base	Liangshan
+sc3:hero:1:name	Tian Hu
+
+sc3:hero:1:base	Lingzhou
+sc3:hero:2:name	Wang Qing
+
+sc3:hero:2:base	Wanzhou
+sc3:hero:3:name	Fang La
+
+sc3:hero:3:base	Jiangzhou
+sc3:hero:4:name	Yelu Hui
+
+sc3:hero:4:base	Zengtou

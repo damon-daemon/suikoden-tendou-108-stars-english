@@ -1,0 +1,1299 @@
+@7001
+Allied with {020264}, eh? So you mean to come after me.
+
+@7001.1
+A pact with {020264}? What on earth are you thinking?
+
+@7001.2
+Teaming up with {020264}, are you? Planning to be my enemy, then?
+
+@7001.3
+Ganging up with {020264}? Cheeky! I'll flatten the lot of you.
+
+@7001.4
+So you allied with {020264}. You've made an enemy of me.
+
+@7001.5
+A pact with {020264}... We must watch your every move from now on.
+
+@7001.6
+Siding with {020264} makes you my enemy. Fine.
+
+@7001.7
+So you've sided with {020264}. We'll have to stay on guard.
+
+@7003
+My humble congratulations on your pact with {020264}.
+
+@7003.1
+So glad you made a pact with {020264}.
+
+@7003.2
+That pact with {020264} suits me fine, too.
+
+@7003.3
+I get along fine with {020264} myself.
+
+@7003.4
+You allied with {020264}? That's wonderful news.
+
+@7003.5
+Your pact with {020264} benefits us as well.
+
+@7003.6
+I'm on good terms with {020264} too. Let's all stay friends, pal.
+
+@7003.7
+Your pact with {020264} is welcome on our side as well.
+
+@7005
+We're allies, after all. Won't you swap prisoners with us?
+
+@7005.1
+I came to ask for a prisoner exchange.
+
+@7005.2
+We're allies, aren't we? Come on, trade prisoners with me.
+
+@7005.3
+Hey, how about a prisoner swap?
+
+@7005.4
+For the sake of our friendship, would you exchange prisoners with us?
+
+@7005.5
+As a token of our lasting friendship, please exchange prisoners with us.
+
+@7005.6
+Swap prisoners with me. We're allies, aren't we?
+
+@7005.7
+For old allies' sake, I'd like a prisoner exchange.
+
+@7006
+Would you trade prisoners with us, hm?
+
+@7006.1
+Won't you be kind enough to exchange prisoners?
+
+@7006.2
+Come on, swap prisoners with me.
+
+@7006.3
+I'd like to trade prisoners, if you're willing.
+
+@7006.4
+Would you consider a prisoner exchange?
+
+@7006.5
+I have come to request a prisoner exchange.
+
+@7006.6
+Trade prisoners with us, won't you?
+
+@7006.7
+I'd like to ask for a prisoner exchange, please.
+
+@7008
+Hmm. And who do you want in exchange?
+
+@7008.1
+And who would you like to exchange?
+
+@7008.2
+An exchange, is it? Who with?
+
+@7008.3
+A swap, huh? Who for?
+
+@7008.4
+Who do you wish to exchange for?
+
+@7008.5
+I see. Whom do you wish to exchange?
+
+@7008.6
+Oh? And who do you mean to swap?
+
+@7008.7
+And just who do you want to swap?
+
+@7009
+And who is it you want in exchange, eh?
+
+@7009.1
+Oh my, and who do you want to swap?
+
+@7009.2
+Hmm, and who are you after?
+
+@7009.3
+Well well, and who's it going to be?
+
+@7009.4
+I see. Who would you like to exchange?
+
+@7009.5
+Ah, and who do you wish to exchange?
+
+@7009.6
+Hmph. And who do you plan to swap?
+
+@7009.7
+Oh? And who do you want to exchange?
+
+@7010
+No outlaw is selected. Cancel the prisoner exchange?
+
+@7010.1
+An exchange, eh?
+
+@7010.2
+An exchange, then.
+
+@7010.3
+A swap, is it?
+
+@7010.4
+A trade, huh?
+
+@7010.5
+An exchange, is it?
+
+@7010.6
+An exchange, I see.
+
+@7010.7
+So it's a swap you want?
+
+@7010.8
+So it's an exchange you want.
+
+@7012
+That suits us well enough, too.
+
+@7012.1
+Understood. That is what allies are for.
+
+@7012.2
+Now that's a welcome offer.
+
+@7012.3
+Sure thing.
+
+@7012.4
+We're allies. I've no reason to refuse.
+
+@7012.5
+It's for the good of us both.
+
+@7012.6
+Fine. Feeding prisoners is a chore anyway.
+
+@7012.7
+Very well. It's best for both of us.
+
+@7013
+Agreed, then!
+
+@7013.1
+Saying yes is best for us both.
+
+@7013.2
+All right, you've got a deal.
+
+@7013.3
+Eh, why not.
+
+@7013.4
+Understood.
+
+@7013.5
+Well, I suppose that is acceptable.
+
+@7013.6
+Fine, I suppose.
+
+@7013.7
+Very well, I accept.
+
+@7014
+No objection from our side.
+
+@7014.1
+I accept your proposal.
+
+@7014.2
+Suits us fine, too.
+
+@7014.3
+Not a bad deal.
+
+@7014.4
+Thank you for such a humane offer.
+
+@7014.5
+Nothing could suit us better.
+
+@7014.6
+Works for me, too.
+
+@7014.7
+This pleases us as well.
+
+@7015
+A fine proposal, I'd say.
+
+@7015.1
+I gladly accept.
+
+@7015.2
+All right, I'll make the swap.
+
+@7015.3
+A welcome offer.
+
+@7015.4
+Refuse such a kind offer, and Heaven would punish us.
+
+@7015.5
+Understood.
+
+@7015.6
+Yeah, in that case, fine.
+
+@7015.7
+That is a very good proposal.
+
+@7016
+Hm, well, I suppose that'll do.
+
+@7016.1
+I've no objection at all.
+
+@7016.2
+Sure, I don't mind.
+
+@7016.3
+Then fine by me.
+
+@7016.4
+Very well.
+
+@7016.5
+We have no objections.
+
+@7016.6
+Right. I'll agree to the swap.
+
+@7016.7
+I see. Well, all right.
+
+@7018
+I'll not agree to any exchange.
+
+@7018.1
+Kind of you, but I can't agree.
+
+@7018.3
+Can't hand over the prisoners.
+
+@7018.4
+I have no intention of exchanging prisoners.
+
+@7018.5
+We cannot hand over our guests.
+
+@7018.6
+I won't just hand them over like that.
+
+@7018.7
+No such plans here.
+
+@7019
+That won't do, I'm afraid.
+
+@7019.1
+I'm sorry, but I can't do that.
+
+@7019.2
+I can't go along with that, dear.
+
+@7019.3
+No way I'm letting go of a prize hostage.
+
+@7019.4
+We cannot hand over the prisoners.
+
+@7019.5
+I'm sorry, but I must decline.
+
+@7019.6
+My rule is, prisoners don't walk away.
+
+@7019.7
+It can't be done.
+
+@7020
+I lend no ear to rebels.
+
+@7020.1
+I can't accept that proposal.
+
+@7020.2
+Listen to a rebel, and we'd be the laughingstock of the land.
+
+@7020.3
+We won't bow to a rebel's threats!
+
+@7020.4
+I don't listen to rebels.
+
+@7020.5
+I cannot possibly accept that proposal.
+
+@7020.6
+I can't set a rebel free.
+
+@7020.7
+I won't give in to a rebel's demands.
+
+@7021
+No.
+
+@7021.1
+I can't hand the prisoners over.
+
+@7021.2
+Want them free? Come take them by force.
+
+@7021.3
+Get lost, and stay lost!
+
+@7021.4
+We aren't even allies. The nerve!
+
+@7021.5
+Aren't we supposed to be enemies?
+
+@7021.6
+Not in the slightest!
+
+@7021.7
+I decline. Please leave.
+
+@7022
+I'm not well today. Come back another time, eh?
+
+@7022.1
+Let's drop such hard talk. How about some wine?
+
+@7022.2
+I'll think it over later.
+
+@7022.3
+Let's not talk of this today.
+
+@7022.4
+We'll give it serious thought. Please go for now.
+
+@7022.5
+I'll consult the others and give you an answer.
+
+@7022.6
+Let's drink and make merry today!
+
+@7022.7
+Now, now. Let's skip such stiff talk today.
+
+@7023
+I'm just not in the mood.
+
+@7023.1
+I can't answer right away. Please come again.
+
+@7023.2
+As for the prisoners, I'll look after them. Don't worry.
+
+@7023.3
+Hmm, I'll have an answer by next time.
+
+@7023.4
+It's a fine offer, but I must decline.
+
+@7023.5
+Regrettably, we have no such intention.
+
+@7023.6
+We're not even allies. Forget it.
+
+@7023.7
+It's a kind offer, but...
+
+@7024
+I've no mind to give up my prisoners.
+
+@7024.1
+I'll give it some thought sometime.
+
+@7024.2
+Our guest doesn't seem to want to go home yet.
+
+@7024.3
+Enough hard talk. Let's have a drink.
+
+@7024.4
+Asking me that puts me in a difficult spot.
+
+@7024.5
+That goes against our policy.
+
+@7024.6
+Like I'd send the prisoners home!
+
+@7024.7
+I can't send home a prized prisoner.
+
+@7026
+Good thing we're allies.
+
+@7026.1
+Thank you for your generosity.
+
+@7026.2
+Thanks, I owe you one.
+
+@7026.3
+Glad you agreed.
+
+@7026.4
+I thought you would agree.
+
+@7026.5
+Thank you for your sound judgment.
+
+@7026.6
+Thanks a lot.
+
+@7026.7
+Our bond only grows stronger, then.
+
+@7027.1
+Thank you. I think better of you now.
+
+@7027.2
+You're not so bad after all.
+
+@7027.3
+Good call. Thanks.
+
+@7027.4
+Thank you for your kindness.
+
+@7027.5
+Spoken like a true hero, fair in word and deed.
+
+@7027.6
+You're more reasonable than I thought.
+
+@7027.7
+Thanks, for now anyway.
+
+@7028
+We are bound by firm trust.
+
+@7028.1
+Let's stay on good terms.
+
+@7028.2
+Good thing we made that pact.
+
+@7028.3
+I'm lucky to have such a friend.
+
+@7028.4
+Please keep up our friendship as ever.
+
+@7028.5
+Thank you for agreeing so promptly.
+
+@7028.6
+I like folks who get it.
+
+@7028.7
+Our friendship will never die.
+
+@7029
+Hm. Much obliged.
+
+@7029.1
+Thank you for granting my request.
+
+@7029.2
+You're quite the reasonable one, aren't you?
+
+@7029.3
+Is that so? Thanks.
+
+@7029.4
+Glad you're so understanding.
+
+@7029.6
+Good decision.
+
+@7030
+What a splendid hero.
+
+@7030.1
+You're as fine a person as they say.
+
+@7030.2
+You don't fuss, do you? I like that.
+
+@7030.3
+You live up to the stories, hero.
+
+@7030.4
+Truly a hero famed across the land.
+
+@7030.5
+Thank you for agreeing.
+
+@7030.6
+Thanks for the good answer.
+
+@7030.7
+I'm grateful you would agree.
+
+@7032
+A pity. But I won't give up yet.
+
+@7032.1
+Give me a better answer next time.
+
+@7032.2
+Then I'll be off for today.
+
+@7032.3
+Is that so? I'll be back.
+
+@7032.4
+Turning down an offer this good...
+
+@7032.5
+I shall call again another day.
+
+@7032.6
+You just don't get it, do you.
+
+@7032.7
+I see. Then I'll come again.
+
+@7033
+Calling me a rebel! The insolence!
+
+@7033.1
+Then force is all that's left.
+
+@7033.2
+Then I'll take them back by force.
+
+@7033.3
+Then we'll just take them back by force.
+
+@7033.4
+How dare you! What do you take us for?
+
+@7033.5
+You think anything goes against rebels, don't you.
+
+@7033.6
+Calling me a rebel? I won't stand for it.
+
+@7033.7
+Then I'll free them by force.
+
+@7034
+Reason is wasted on rebels, it seems.
+
+@7034.1
+What a savage.
+
+@7034.2
+You hold lives cheap.
+
+@7034.3
+What did I expect? Rebels have no decency.
+
+@7034.4
+I'll not forget this.
+
+@7034.5
+I was a fool to trust a rebel.
+
+@7034.6
+These rebels are getting too cocky!
+
+@7034.7
+Preaching humanity to rebels is useless.
+
+@7035
+Then we'll free them by force of arms.
+
+@7035.1
+If you don't want a peaceful settlement, I have my own plans.
+
+@7035.2
+Is that so? Then we've got no choice but to attack.
+
+@7035.3
+Then it's war.
+
+@7035.4
+You will regret that answer.
+
+@7035.5
+Then let us prepare for war.
+
+@7035.6
+Be nice to some people, and they get cocky!
+
+@7035.7
+Then we'll seize them back by force.
+
+@7036
+Such a vague answer, hm.
+
+@7036.1
+Feels like I was talked around and brushed off.
+
+@7036.2
+So you just don't want to exchange.
+
+@7036.3
+Looks like I got fobbed off with a vague answer.
+
+@7036.4
+Seems I was neatly put off.
+
+@7036.5
+It seems they have no such intention.
+
+@7036.6
+Slick dodge. I got the runaround.
+
+@7036.7
+They brushed me off neatly.
+
+@7037
+Then I'll think of another plan.
+
+@7037.1
+And here I tried to settle it peacefully.
+
+@7037.2
+Talking won't get through to you, huh?
+
+@7037.3
+Then war is all that's left.
+
+@7037.4
+Then I'll cook up another plan.
+
+@7037.5
+Then let us try another approach.
+
+@7037.6
+Hmm. If that's how you want it, I have my own plans.
+
+@7037.7
+I see. Then we must think of another way.
+
+@7038
+Then I'll change my approach.
+
+@7038.1
+I see. Your answer is quite clear.
+
+@7038.2
+Fine. You don't care about the prisoners, do you.
+
+@7038.3
+I can't tell what you're thinking.
+
+@7038.4
+What on earth is your complaint?
+
+@7038.5
+This isn't going well.
+
+@7038.6
+Fine. Have it your way.
+
+@7038.7
+Then we have our own plans.
+
+@7040
+Caught. What a disgrace.
+
+@7040.1
+The enemy caught me! Help!
+
+@7040.2
+Me, of all people, caught. Imagine that.
+
+@7040.3
+Oh no, I got caught!
+
+@7040.4
+They spotted me at the scene of the theft.
+
+@7040.5
+I was found out and captured.
+
+@7040.6
+Caught? Me? I really botched that one.
+
+@7040.7
+Me, caught? I'm slipping.
+
+@7042
+To fail at stealing, of all things.
+
+@7042.1
+Couldn't steal a thing. What a letdown.
+
+@7042.2
+So even I couldn't lift it.
+
+@7042.3
+The theft failed!
+
+@7042.4
+I was unable to steal any goods.
+
+@7042.5
+Regrettably, I could not steal anything.
+
+@7042.6
+I couldn't get anything out!
+
+@7042.7
+Even the great me failed to steal it... I'm losing confidence.
+
+@7044
+There's nothing here to take.
+
+@7044.1
+There are no goods here at all.
+
+@7044.2
+Nothing here worth stealing.
+
+@7044.3
+There's nothing here!
+
+@7044.4
+There is nothing to steal.
+
+@7044.5
+There were no goods at all.
+
+@7044.6
+Not a thing here to steal!
+
+@7044.7
+There was nothing to steal!
+
+@7046
+The theft went well.
+
+@7046.1
+Pulled it off! My own talent scares me.
+
+@7046.2
+Looks like I got it. Maybe I'm a genius.
+
+@7046.3
+I pulled off the theft!
+
+@7046.4
+Ha ha ha, the theft was a success!
+
+@7046.5
+I succeeded in stealing the goods.
+
+@7046.6
+The theft worked. Naturally.
+
+@7046.7
+In my hands, stealing's child's play.
+
+@7048
+Disaster! Someone slipped into the base and stole from us!
+
+@7048.1
+Terrible! Goods were stolen from the base!
+
+@7048.2
+The goods at the base are gone! Who took them?
+
+@7048.3
+Somebody swiped our goods from the base!
+
+@7048.4
+Goods were stolen from the base. This is serious.
+
+@7048.5
+Someone has neatly stolen our goods. We've been outplayed.
+
+@7048.6
+Someone stole goods from our base. Unforgivable.
+
+@7048.7
+Goods were stolen from the base. Who sent the thief?
+
+@7050
+Hmph, to be caught. A blunder.
+
+@7050.1
+They saw through my plot. I got caught.
+
+@7050.2
+Got myself caught. Shameful.
+
+@7050.3
+Whoa, I got caught!
+
+@7050.4
+I slipped up and got caught.
+
+@7050.5
+I was caught. The enemy was one step ahead.
+
+@7050.6
+I botched it and got caught.
+
+@7050.7
+Blast! How could I get caught?
+
+@7052
+{020264} drank the drugged wine and fell ill.
+
+@7052.1
+{020264} is ill from the drugged wine I offered. Poor fool.
+
+@7052.2
+{020264} is ill. My drugged wine works well, doesn't it?
+
+@7052.3
+{020264} is ill. That drugged wine works great!
+
+@7052.4
+The drugged wine worked. {020264} is ill.
+
+@7052.5
+{020264} took my drugged wine and is now ill.
+
+@7052.6
+I fed {020264} drugged wine and made them ill.
+
+@7052.7
+{020264} drank my drugged wine and fell ill!
+
+@7054
+Served drugged wine... How careless of me.
+
+@7054.1
+Oh no, this is drugged wine!
+
+@7054.2
+This wine's smell... Could it be... ugh.
+
+@7054.3
+This wine sure gets you drunk fast.
+
+@7054.4
+My head... it's spinning...
+
+@7054.5
+Damn, drugged wine!
+
+@7054.6
+This wine's taste... it's...
+
+@7054.7
+Ugh, I've been drugged...
+
+@7056
+How could this be? To be caught!
+
+@7056.1
+I got caught. I took it too lightly.
+
+@7056.2
+Me, caught? What a blunder.
+
+@7056.3
+A guard spotted me and I got caught.
+
+@7056.4
+Instead of freeing a prisoner, I became one.
+
+@7056.5
+Instead of helping my comrade, I was caught myself.
+
+@7056.6
+Came to save a comrade and got caught myself. What a joke.
+
+@7056.7
+I went to rescue a prisoner, and got caught myself.
+
+@7058
+The rescue seems to have failed.
+
+@7058.1
+I failed to rescue them. How frustrating.
+
+@7058.2
+Couldn't save my comrades. Damn it.
+
+@7058.3
+I couldn't save my comrades. So frustrating.
+
+@7058.4
+The guard was tight. I tried my best, but it was no use.
+
+@7058.5
+I couldn't free anyone. It's deeply regrettable.
+
+@7058.6
+The rescue failed.
+
+@7058.7
+Not one man freed... My pride's in tatters.
+
+@7060
+Thank goodness. I've finally been rescued.
+
+@7060.1
+Thank you for saving me.
+
+@7060.2
+Phew. You could have come sooner.
+
+@7060.3
+Whew, I'm finally free!
+
+@7060.4
+Ah, I'm so glad I was rescued...
+
+@7060.5
+Thank you for rescuing me.
+
+@7060.6
+Finally came to get me? I got tired of waiting.
+
+@7060.7
+So I'm free at last.
+
+@7061
+A treasure sword that flies to strike foes 100 paces away. The weapon of the sorcerer Bao Daoyi.
+
+@7062
+A treasure sword adorned with the seven stars of the Big Dipper.
+
+@7063
+The name of the sword Huang Xin carried.
+
+@7064
+A treasure sword named after an ancient famed blade. In the novel Gao Lian used it to cast sorcery.
+
+@7065
+The sword Gongsun Sheng used to cast sorcery.
+
+@7066
+The name for a pair of swords. In the novel, Hu Sanniang wielded them.
+
+@7067
+The name of the sword Li Jun carried.
+
+@7068
+A one-handed straight blade. Ancient: prototypes were used as early as the Stone Age.
+
+@7069
+An iron fork with a two-pronged head. A spear variant, originally a farm tool.
+
+@7070
+A throwing fork, about 20 cm, with a 2, 3 or 5-pronged tip. Nine came in one leather bag.
+
+@7071
+A spear variant with a three-pronged head. The weapon of Xie Zhen and Xie Bao.
+
+@7072
+A spear variant made of bamboo. In the novel, Zhang Heng used it.
+
+@7073
+A pole with a sharp iron head, used to thrust. The Western javelin.
+
+@7074
+A pole with a hook at the tip and crescent blades on the side. Hard to master.
+
+@7075
+A spear with a hook to pull foes down. In the novel Xu Ning made it against chained cavalry.
+
+@7076
+A throwing spear. Spears became true missile weapons only in the Song era.
+
+@7077
+An iron farming hoe. In the novel, Tao Zongwang used it.
+
+@7078
+A deep vermilion-lacquered spear.
+
+@7079
+A spear variant whose blade winds like a snake. The weapon of Lin Chong.
+
+@7080
+An iron flute. Also a self-defense weapon. In the novel, Ma Lin used it.
+
+@7081
+An iron club. The weapon of Luan Tingyu, Zhu Manor's arms master. Also his nickname.
+
+@7082
+A spindle-shaped metal head packed with sharp spikes, on a haft. Qin Ming's weapon.
+
+@7083
+An advanced mace with studs for more striking power. The Western morning star.
+
+@7084
+A Ball Mace with its haft lengthened to about 2 m, to strike from farther away.
+
+@7085
+A Song-era club: a wooden pole wrapped in metal for strength.
+
+@7086
+A club with a blade at the tip. Looks like a Sickle Spear, but shorter.
+
+@7087
+An advanced club with a ball of wood or iron on the end. The Western mace.
+
+@7088
+A Song-era club with spindle-shaped heads at both ends, set with spikes.
+
+@7089
+A cannon Ling Zhen used against Liangshan. Cannons then had bronze barrels and fired stone or iron shot.
+
+@7090
+A cannon Ling Zhen used against Liangshan.
+
+@7091
+A cannon Ling Zhen used against Liangshan.
+
+@7092
+A single-edged blade on a 2 m haft, hacking with its length and weight. Guan Sheng's weapon in the novel.
+
+@7093
+A 50-jin saber. In the novel, Wu Li used it.
+
+@7094
+A double-edged blade on a 2 m haft, named for its three-pointed tip.
+
+@7095
+The name of a saber. The weapon of Dongxian Wenrong.
+
+@7096
+A saber with a half-moon blade. The weapon of Qiu Yue.
+
+@7097
+A gleaming golden axe. The weapon Suo Chao used in the novel.
+
+@7098
+A one-handed chopping axe. The twin axes were Li Kui's weapon in the novel.
+
+@7099
+Another name for the broadaxe.
+
+@7100
+Another name for the Golden Axe. Zhou Ang's weapon.
+
+@7101
+A kind of axe. Kaishan (mountain-splitting) is an epithet for axes.
+
+@7102
+A hammer with a melon-shaped head. In the novel, Tang Long used it.
+
+@7103
+A throwing weapon: metal balls on a long rope. Snares weapons and pins foes down.
+
+@7104
+A knobby iron whip. Sun Li used it.
+
+@7105
+A metal club with a bamboo-jointed head. Huyan Zhuo used the bronze rods.
+
+@7106
+A metal rod under 1 m, grooved so its edges strike.
+
+@7107
+A monk's weapon: a spade blade at one end, a crescent blade (moon fang) hung with iron rings at the other.
+
+@7108
+A spear with crescent blades on both sides of the head. First seen in the Song era.
+
+@7109
+A spear variant with a jujube-wood shaft. In the novel, Han Tao used it.
+
+@7110
+A 30-jin saber. In the novel, Qian Zhenpeng used it.
+
+@7111
+A treasure sword said to cut triple armor like wind. Shi Bao's weapon.
+
+@7112
+A broad curved slashing blade, about 1 m long, made in Wu in the Warring States. Some are serrated.
+
+@7113
+Throwing knives about 30 cm long, with cloth on the hilt. Twelve per sheath.
+
+@7114
+A kind of saber. The weapon of Ma Lin.
+
+@7115
+The name of a headsman's blade. In the novel, Cai Fu used it.
+
+@7116
+A kind of segmented staff. In the novel, Cai Qing is its master.
+
+@7117
+Several rods joined by chains. Like nunchaku. In the West, a flail.
+
+@7118
+A common ranged weapon. Effective range about 100 m, and powerful.
+
+@7119
+A bow used mainly by cavalry. Weaker than a great bow, but can fire in volleys.
+
+@7120
+A lacquered crossbow. The weapon of Tianshan Yong.
+
+@7121
+Plain stones, picked up and thrown. Zhang Qing (Featherless Arrow) and Qiongying used them.
+
+@7122
+Shuriken-like darts about 10 cm long, carried tucked into a Round Shield or the like.
+
+@7123
+Iron caltrops, tetrahedral with a hole in the middle. Strung on cord to carry.
+
+@7124
+Horses dressed in armor (horse mail). Huyan Zhuo used them.
+
+@7125
+A round wooden shield painted with legendary beasts and demons. Used by foot soldiers.
+
+@7126
+Gold chain mail, its name meaning "stronger than a lion". Xu Ning's family heirloom.
+
+@7127
+A bronze shield carved with beasts and magic script. Gao Lian used it for sorcery.
+
+@7128
+The name of a suit of armor. In the novel, Zhu Biao wore it.
+
+@7129
+The name of a suit of armor. In the novel, Hao Siwen wore it.
+
+@7130
+A Jin prince's mount, snow-white all over. A famed horse said to run 1,000 li a day.
+
+@7131
+A chestnut horse. Ridden by Guan Sheng, descendant of Guan Yu of the Three Kingdoms.
+
+@7132
+A steed given to Huyan Zhuo to crush Liangshan. Ink-black, with hooves white as silk.
+
+@7133
+A famed horse that races over hills and rivers as if on flat ground, hence its name.
+
+@7134
+A white horse. Li Cheng lent it to Suo Chao for his bout with Yang Zhi before Liang Shijie.
+
+@7135
+A red horse. Liang Shijie lent it to Yang Zhi for his bout with Suo Chao before him.
+
+@7136
+The name of a horse. Zeng Kui's mount.
+
+@7137
+A black-and-white dappled horse. Suo Chao's mount.
+
+@7138
+A novel of the late Han, the Three Kingdoms and the rise of Jin. Raises a Player outlaw's job rank.
+
+@7139
+A map of the terrain of the land called Jin (Hebei and Henan). Raises a Hillman outlaw's job rank.
+
+@7140
+The treatise on war Sun Wu wrote in the Warring States. Raises a Scholar outlaw's job rank.
+
+@7141
+Given to Song Jiang in a dream by the Mystic Lady of the Ninth Heaven. Raises a Taoist outlaw's job rank.
+
+@7142
+A book of cures for illness. Raises a Doctor outlaw's job rank.
+
+@7143
+A book on making weapons. Raises an Artisan outlaw's job rank.
+
+@7144
+A book on commanding infantry. Raises an outlaw's Foot aptitude.
+
+@7145
+A book on commanding cavalry. Raises an outlaw's Horse aptitude.
+
+@7146
+A book on commanding fleets. Raises an outlaw's Naval aptitude.
+
+@7147
+A painting by Emperor Huizong, himself an artist. A masterpiece of Northern Song painting.
+
+@7148
+A lump of silver.
+
+@7149
+A strange rock Zhu Mian shipped in the Flower and Rock convoys on Huizong's orders. A palace garden ornament.
+
+@7150
+Brushwork by Cai Jing, one of Song's Four Masters. Highly prized: one of the Four Villains, he was a famed calligrapher.
+
+@7151
+Porcelain fired pale blue. One of the great art works of Song.
+
+@7152
+A lump of gold.
+
+@7153
+A glass jar from Rome via the Silk Road. Yet far more porcelain, as from Jingdezhen, went the other way.
+
+@7154
+A carpet woven by the peoples of West Asia.
+
+@7155
+Given to the heirs of the Later Zhou emperors at Song's founding. Its bearer is pardoned of all crimes.
+
+@7156
+A pill about 1 cm across. Cures the Ill status.
+
+@7157
+A pill of unknown nature.
+
+@7158
+A pill of unknown nature.
+
+@7159
+A pill of unknown nature.
+
+@7160
+A pill about 1 cm across. Cures the Drunk status.
+

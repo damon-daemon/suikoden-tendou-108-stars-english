@@ -1,0 +1,80 @@
+PROG:800aef28	Henchmen
+PROG:800aef20	Servant
+PROG:800aef18	Aide
+PROG:800121dc	Escort
+PROG:800121d0	Lin's Wife
+PROG:800aef14	Girl
+PROG:800aef10	Villager
+PROG:800aef08	Governor
+PROG:800121c4	Usurer
+PROG:800aef00	Date Seller
+PROG:800aeef8	Wine Seller
+PROG:800aeef0	Deng Long
+PROG:800aeee8	Wang Lun
+PROG:800aeee0	He Tao
+PROG:800aeed8	Yan Poxi
+PROG:800aeed0	Envoy
+PROG:800af10c	 Outlaws
+PROG:800af104	Max
+PROG:800af0fc	Men
+PROG:800af0f4	 Arms
+PROG:800af0ec	 Horse
+PROG:800af0e4	 Ships
+PROG:800af0e0	F
+PROG:800af0dc	H
+PROG:800af0d8	N
+PROG:800af0d0	Charm
+PROG:800af0c8	 Gear
+PROG:800af0c0	 Action
+PROG:8001220c	 Job 1
+PROG:80012200	 Job 2
+PROG:800af1c4	 Heroes
+PROG:800af1bc	 Fort
+PROG:800af1b4	Fame
+PROG:800af1ac	Forts
+PROG:800123dc	Outlaws
+PROG:800af1a4	 Ties
+PROG:800af19c	 Pact
+PROG:800af1dc	Hostile
+PROG:800af1d4	Neutral
+PROG:800af1cc	Friend
+PROG:800af268	E
+PROG:800af264	D
+PROG:800af260	C
+PROG:800af25c	B
+PROG:800af258	A
+PROG:800af2f0	 Bldgs
+PROG:800af2e8	Size
+PROG:800af2e0	Product
+PROG:800af2d8	Pop.
+PROG:800af2d0	 Food
+PROG:800129f8	%s's Loyalty\nrose by %d,\nto %d
+PROG:800129d0	%s's Loyalty\nfell by %d,\nto %d
+PROG:800129b0	%s's Loyalty\ndid not change
+PROG:800134f4	Menu
+PROG:800134e8	Quit Game
+PROG:800af4f0	Lists
+PROG:80013588	All Outlaws
+PROG:8001357c	Fort Info
+PROG:80013570	Full Map
+PROG:800af4e8	Help
+PROG:80013564	Options
+PROG:800af4e0	Save
+PROG:800af4d8	Load
+PROG:800af4d0	Quit
+PROG:80013614	Please wait a moment
+PROG:800ae89c	March
+PROG:8001067c	The target's band has changed.\nDo you still want to\ncontinue the march?
+PROG:80010730	Marching on an allied band\nlowered %s's Fame
+PROG:800ae9b8	March
+PROG:800107b8	Residents of %s\nrefuse to pay taxes.\nThey seem unhappy\nwith their lives.
+PROG:80010878	%s set off %s by\nmistake while removing\nit and was badly hurt!!
+PROG:80010830	%s was crushed under\n%s while removing\nit and was badly hurt!!
+PROG:80011624	Might:%3d Skill:%3d Wits:%3d\nRecruit this person?
+PROG:8001165c	%s gained %s\nexperience and\nleveled up
+PROG:800116b4	%s and %s\nswore brotherhood
+PROG:80011690	%s refused to become\na sworn brother
+PROG:800116d8	%s defected\nto %s
+PROG:800118ac	%s was recruited by %s\nand joined the band
+PROG:80011890	%s turned down\n%s's invitation
+PROG:800118d4	%s was mauled by a\nbeast and wounded

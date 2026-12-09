@@ -1,0 +1,1542 @@
+@9000
+Well, I suppose I'll take a rest.
+
+@9000.1
+Now it's my turn to shine.
+
+@9000.2
+Rest is just the thing for an old man.
+
+@9000.3
+Maybe I'll go out and have some fun.
+
+@9000.4
+You're giving us a break? Say, you're a sport.
+
+@9000.5
+Then I'll gladly take a rest.
+
+@9000.6
+What, I can rest? Really?
+
+@9000.7
+Come to think of it, I haven't rested in ages.
+
+@9000.8
+I mean to put the time to good use.
+
+@9003
+Nothing cures weariness like a drinking party.
+
+@9004
+Now I can get back to work tomorrow in good spirits.
+
+@9005
+I could feast every single day.
+
+@9006
+A drink sure lifts the spirits.
+
+@9007
+No formalities today!
+
+@9009
+Tough place for a man who can't drink.
+
+@9009.1
+Wine is the water of life, I tell you.
+
+@9009.2
+A feast just lifts my spirits.
+
+@9009.3
+Have a drink and you feel like working hard again tomorrow.
+
+@9009.4
+Drink, make noise, and you're back at full strength!
+
+@9009.5
+Singing, dancing, whooping it up!
+
+@9009.6
+Wine is to be drunk in silence.
+
+@9009.7
+Come on, let's make this feast more fun!
+
+@9009.8
+The feast has cured most of my fatigue.
+
+@9010
+Even a poor drinker can enjoy himself his own way.
+
+@9010.1
+I've been waiting for this moment, I have.
+
+@9010.2
+I just love a feast.
+
+@9010.3
+Make a racket and the tiredness flies away.
+
+@9010.4
+Wahahaha! Wahahaha!
+
+@9010.5
+Now I feel like working again.
+
+@9010.6
+A feast does take the weariness away.
+
+@9010.7
+Wine should be gulped down with gusto!
+
+@9010.8
+Ah, I've been waiting for this!
+
+@9011
+Ugh, the smell of wine.
+
+@9011.1
+Drinking is the secret of a long life.
+
+@9011.2
+Drinking's meant to be fun, you know!
+
+@9011.3
+Forget the stuffy talk, let's make some noise.
+
+@9011.4
+If only we had a feast every day.
+
+@9011.5
+Cheerful noise at a feast chases the weariness away.
+
+@9011.6
+Wine smooths things over between people.
+
+@9011.7
+I feel a hundred times stronger!
+
+@9011.8
+I can feel the fatigue melting away.
+
+@9012
+Is wine really all that tasty?
+
+@9012.1
+"Wine is the best of medicines." How true!
+
+@9012.2
+Wine is the miracle cure for weariness.
+
+@9012.3
+Ahh! I live for this moment.
+
+@9012.4
+I can put away any amount of wine.
+
+@9012.5
+I've been counting the days to this feast.
+
+@9012.6
+I was tired, so this is a fine change of pace.
+
+@9012.7
+Now I'm fired up again!
+
+@9012.8
+Every now and then a man needs a rest.
+
+@9013
+Everyone seems to be having fun.
+
+@9013.1
+Wine makes a man feel young again.
+
+@9013.2
+Funny how a drink perks me right up.
+
+@9013.3
+They say wine shows a man's true nature.
+
+@9013.4
+Let me tell you all about my glory days!
+
+@9013.5
+A feast is a fine breather.
+
+@9013.6
+Come now, have a cup.
+
+@9013.7
+I wouldn't mind a feast every day.
+
+@9013.8
+Somebody do a trick! Come on!
+
+@9015
+Ah, now I can die happy.
+
+@9015.1
+It's lonely when you can't drink.
+
+@9015.2
+That makes me want to try a little harder.
+
+@9015.3
+You stood us drinks, so I'm a bit more loyal now.
+
+@9015.4
+If I can drink, I'm happy. That's all.
+
+@9015.5
+I think a little better of you, Brother.
+
+@9015.6
+This will bring everyone closer together.
+
+@9015.7
+I want a lot more feasts!
+
+@9015.8
+Now I feel like working.
+
+@9016
+Mighty fine local wine they have here.
+
+@9016.1
+It gets lonely for a man who can't drink.
+
+@9016.2
+Maybe I'll stick around here a bit longer.
+
+@9016.3
+Anybody here want to out-drink me?
+
+@9016.4
+Brother has his good side after all.
+
+@9016.5
+Hooray! Hooray!
+
+@9016.6
+This will raise everyone's loyalty.
+
+@9016.7
+Plenty of wine and plenty of snacks!
+
+@9016.8
+I'll follow you, Brother, wherever you go.
+
+@9017
+Glad I came to this fort, I am.
+
+@9017.1
+I can't drink, so I'll just eat meat.
+
+@9017.2
+I kind of think I might follow you, you know.
+
+@9017.3
+I feel so wonderful!
+
+@9017.4
+I could drink a whole river of this!
+
+@9017.5
+I feel like swearing loyalty to you, Brother.
+
+@9017.6
+The party is really warming up.
+
+@9017.7
+I'll pay back every drink with work.
+
+@9017.8
+Let's drink and speak from the heart.
+
+@9018
+That gives me a little more drive.
+
+@9018.1
+You should have thrown a feast sooner.
+
+@9018.2
+We're really allowed to feast?
+
+@9018.3
+At last, a chance to unwind.
+
+@9018.4
+I've been waiting for a feast all along.
+
+@9018.5
+I think better of you now.
+
+@9018.6
+So Brother is a good guy after all.
+
+@9020
+Everyone, drink up, drink up!
+
+@9020.1
+I can't drink, so I'll eat twice as much.
+
+@9020.2
+Ohh... the truth is, I cry when I drink.
+
+@9020.3
+Wine is mankind's greatest treasure.
+
+@9020.4
+What? You won't drink my wine?
+
+@9020.5
+Any nasty drunk gets thrown out!
+
+@9020.6
+The local wine here is quite good.
+
+@9020.7
+Glug, glug, glug. Ahh!
+
+@9020.8
+A fragrant wine, this.
+
+@9020.9
+That smell of wine... I can't resist.
+
+@9020.10
+Let me tell you about the tiger I slew.
+
+@9021
+A feast makes everyone happy. And me too. All good!
+
+@9021.1
+Oh, I'm completely sloshed.
+
+@9021.2
+Somehow I feel like weeping.
+
+@9021.3
+When I was young, you see... mumble, mumble.
+
+@9021.4
+Stop scribbling on things when you're drunk.
+
+@9021.5
+I can still drink more!
+
+@9021.6
+I'll drink till I drop today!
+
+@9021.7
+Wine! Bring me wine! Hahaha!
+
+@9021.8
+Everyone is drunk and saying whatever they like.
+
+@9021.9
+The meeker the man, the worse he is when drunk.
+
+@9021.10
+Let's all raise a cup together!
+
+@9022
+Drink up and make some noise, all of you!
+
+@9022.1
+All you hear at a feast is drunken nonsense.
+
+@9022.2
+Boo hoo hoo...
+
+@9022.3
+The party's just getting started!
+
+@9022.4
+Oh, my face is burning.
+
+@9022.5
+I love watching everyone make a racket.
+
+@9022.6
+Ahh, this cup is the best!
+
+@9022.7
+Hey, hey! You won't drink my wine?
+
+@9022.8
+Hic... Oh, pardon me.
+
+@9022.9
+Can't get enough of these feasts.
+
+@9022.10
+Drink wine and strength surges through you.
+
+@9023
+Enjoy yourselves, everyone!
+
+@9023.1
+A feast looks terrifying from the outside, eh?
+
+@9023.2
+Drunks sprawled all over the floor, look at 'em.
+
+@9023.3
+Isn't there any entertainment?
+
+@9023.4
+Let me sing you a song.
+
+@9023.5
+Glug glug glug glug glug, glug glug glug... burp.
+
+@9023.6
+Wine makes me want to work.
+
+@9023.7
+Wine gives me the strength to face tomorrow.
+
+@9023.8
+A fine fort this is. I like it.
+
+@9023.9
+Someone put on a show for us!
+
+@9024
+This will lift everyone's morale too.
+
+@9024.1
+You can't do a thing with drunks.
+
+@9024.2
+Back to the grind again tomorrow.
+
+@9024.3
+I've had a bit too much.
+
+@9024.4
+This wine is pretty good.
+
+@9024.5
+Whew, what a racket we made!
+
+@9024.6
+I'm happiest at a feast.
+
+@9024.7
+Wine enriches the heart.
+
+@9024.8
+I'll drink my fill today!
+
+@9024.9
+Long live our fort!
+
+@9025
+Wine makes me sad, you see.
+
+@9025.1
+Oh, this is so much fun!
+
+@9025.2
+Ahaha, what a delight!
+
+@9025.3
+Ahh, paradise, paradise.
+
+@9025.4
+Feasts are such fun, aren't they?
+
+@9025.5
+Drink and sing, what an uproar!
+
+@9025.6
+Cheers!
+
+@9026
+Boo hoo hoo...
+
+@9026.1
+Come on, let's all drink a toast!
+
+@9026.2
+What, too good to drink my wine?
+
+@9026.3
+I wish we had a feast every day.
+
+@9026.4
+Hahaha, this is fun!
+
+@9026.5
+Come, come, down it in one!
+
+@9026.6
+Wahaha! Free wine goes down easy!
+
+@9026.7
+Wine should be drunk in good cheer.
+
+@9027
+The truth is, I'm a crying drunk.
+
+@9027.1
+The ceiling's spinning round and round...
+
+@9027.2
+Let's go all out, all out!
+
+@9027.3
+I'm happy as long as I have wine.
+
+@9027.4
+Maybe I drank a little too much.
+
+@9027.5
+Too much drink is bad for the body.
+
+@9027.6
+Fragrance Through the Bottle: three cups and you can't stand.
+
+@9027.7
+I'm happiest when I'm drinking.
+
+@9028
+Zzz... zzz...
+
+@9028.1
+Come on, drink more.
+
+@9028.2
+Glug glug glug... Ahhh!
+
+@9028.3
+Passing out drunk is shameful.
+
+@9028.4
+Cup after cup, and another cup.
+
+@9028.5
+We're short on snacks!
+
+@9028.6
+Drank too much, now I'm sleepy.
+
+@9029
+I'm not drunk at all!
+
+@9029.1
+Isn't there a man who can out-drink me?
+
+@9029.2
+Ugh... hic.
+
+@9029.3
+Sniff sniff... Huh, am I a crying drunk?
+
+@9029.4
+These buns are good.
+
+@9029.5
+Munch munch, glug glug.
+
+@9029.6
+Nothing goes with wine like beef.
+
+@9030
+I'm no good at places like this.
+
+@9030.1
+You expect me to pour my own? How thoughtless.
+
+@9030.2
+I'm getting sleepy.
+
+@9030.3
+I can't drink any more.
+
+@9030.4
+Mmm, the smell of this wine is irresistible.
+
+@9030.5
+Work? Who can work now?
+
+@9030.6
+Work hard, drink harder!
+
+@9031
+No formalities today!
+
+@9031.1
+Men these days are so soft.
+
+@9031.2
+Ha ha ha, what fun!
+
+@9031.3
+Sometimes you feel down in a lively crowd, don't you?
+
+@9031.4
+Come, a cup, to our new friendship.
+
+@9031.5
+Wine and brawls: the glory of a fort!
+
+@9031.6
+Somebody do a trick! Come on!
+
+@9032
+Let's scribble on the wall!
+
+@9032.1
+Hey you, you reek of wine.
+
+@9032.2
+I'll drink straight from the jar!
+
+@9032.3
+Gao Qiu, you bastard!
+
+@9032.4
+I'm still perfectly sober... hic.
+
+@9032.5
+Wine! Bring me wine!
+
+@9032.6
+Wine after work is the best.
+
+@9033
+Drunks are so unpleasant.
+
+@9033.1
+I can't stand a man who lets wine master him.
+
+@9033.2
+Snore... snore...
+
+@9033.3
+No sleeping powder in this, I hope?
+
+@9033.4
+Such a mellow taste. Three years old, I'd say.
+
+@9033.5
+Isn't there anything to nibble on?
+
+@9033.6
+Forget the bad stuff and make some noise!
+
+@9034
+I'll go get some night air.
+
+@9034.1
+So much fun we forgot the night was passing.
+
+@9034.2
+I live for this cup.
+
+@9034.3
+I was so drunk I remember nothing.
+
+@9034.4
+Maybe this is the best time we'll ever have.
+
+@9034.5
+Mmm, what body. A masterpiece!
+
+@9034.6
+The local wine here is quite good.
+
+@9035
+So smooth going down.
+
+@9035.1
+An angry drunk is a nuisance.
+
+@9035.2
+Wine makes me a hundred times stronger!
+
+@9035.3
+What good am I... what good am I...
+
+@9035.4
+Wine greases the wheels between people.
+
+@9035.5
+Ahh, that hits the spot, right down to my guts!
+
+@9035.6
+What kind of meat is this, anyway?
+
+@9036
+I feel really good.
+
+@9036.1
+The roast chicken is delicious!
+
+@9036.2
+Anybody want a drinking contest?
+
+@9036.3
+Glug glug... Ahh! Paradise, paradise.
+
+@9036.4
+Let's have the golden carp with our wine.
+
+@9036.5
+A few drinks, and out come the tall tales.
+
+@9036.6
+Wine is man's finest friend.
+
+@9037
+Maybe I drank a bit too much.
+
+@9037.1
+I could go for something stronger.
+
+@9037.2
+A drunk who picks on people is no good.
+
+@9037.3
+I feel like breathing fire!
+
+@9037.4
+Everyone looks so lively.
+
+@9037.5
+Getting floored by this weak stuff would shame my name!
+
+@9037.6
+They say the Jin are a power not to be taken lightly.
+
+@9038
+The plum wine is delicious.
+
+@9038.1
+Good stuff, this plum wine!
+
+@9038.2
+Even cloudy rice wine is good stuff.
+
+@9038.3
+This wine doesn't suit my palate.
+
+@9038.4
+What a bouquet. A superb vintage.
+
+@9038.5
+Wine's just wine, as long as I can drink it.
+
+@9038.6
+Local wine is always the best.
+
+@9039
+My face is bright red. How embarrassing.
+
+@9039.1
+I look sexy even drunk, don't I?
+
+@9039.2
+I'm drunk, I am!
+
+@9039.3
+Drank too much, my face has gone pale.
+
+@9039.4
+I seem to have become a little drunk.
+
+@9039.5
+This much doesn't even count as drinking, hic.
+
+@9039.6
+I drank too much.
+
+@9040
+Some day I'll wipe out those bandits.
+
+@9040.1
+I want to drink alone today.
+
+@9040.2
+Let's whoop it up in style!
+
+@9040.3
+I'll toss villains around like rag dolls, one after another!
+
+@9040.4
+Gatherings like this aren't my thing.
+
+@9040.5
+Let's kick back and recharge!
+
+@9040.6
+I hear the people suffer under the Flower and Rock convoys.
+
+@9040.7
+Some day I'll bring down those treacherous ministers.
+
+@9041
+Here, let me pour you some wine.
+
+@9041.1
+I'll pour. You should be grateful.
+
+@9041.2
+I hear some tavern serves drugged wine.
+
+@9041.3
+This wine tastes a little bitter.
+
+@9041.4
+This wine stings the tongue.
+
+@9041.5
+Some folks have died from poisoned drinks.
+
+@9042
+I'll follow you always.
+
+@9042.1
+I'm putting my life in your hands.
+
+@9042.2
+My life belongs to you, Brother.
+
+@9042.3
+I'll help you as much as I can.
+
+@9042.4
+I offer you my life.
+
+@9042.5
+You've got my life. Don't waste it.
+
+@9042.6
+I'll do as you say, Brother.
+
+@9043
+My life, for all of you!
+
+@9043.1
+It's fun being with everyone.
+
+@9043.2
+I'll do my best for my comrades too.
+
+@9043.3
+If someone like me can be of any use...
+
+@9043.4
+I'll work hard for Brother's sake too.
+
+@9043.5
+Brothers, here's to many more days together!
+
+@9043.6
+To the health of my brothers!
+
+@9044
+To everyone's happiness, cheers!
+
+@9044.1
+I'm happy if I can help everyone.
+
+@9044.2
+I hope to be of use someday.
+
+@9044.3
+I'll do my best.
+
+@9044.4
+What a splendid feast.
+
+@9044.5
+From now on I'll work even harder!
+
+@9044.6
+Brother, I'll go with you to the ends of the earth.
+
+@9045
+What a lively feast.
+
+@9045.1
+It's a decent feast.
+
+@9045.2
+I do love a feast.
+
+@9045.3
+I just love feasts.
+
+@9045.4
+A magnificent feast, this.
+
+@9045.5
+Not a bad feast.
+
+@9045.6
+A big feast, this.
+
+@9046
+I'm so glad you invited me to the feast.
+
+@9046.1
+Thanks for inviting me to the feast.
+
+@9046.2
+I'm moved that you asked me to the feast.
+
+@9046.3
+Thank you for inviting me to the feast.
+
+@9046.4
+I thank you for inviting me to your banquet.
+
+@9046.5
+Thanks for having me at the feast, pal.
+
+@9046.6
+I'm glad I could join the feast.
+
+@9047
+Those bandits defying the throne will all have their heads on poles!
+
+@9047.1
+Gao Qiu is the lowest of the low.
+
+@9047.2
+I'll never forgive Gao Qiu.
+
+@9047.3
+One day I'll bring Gao Qiu down.
+
+@9047.4
+Can someone like me really beat Gao Qiu?
+
+@9047.5
+Gao Qiu is a man beyond forgiving.
+
+@9047.6
+A scoundrel like Gao Qiu can't be let off!
+
+@9047.7
+I will bring Gao Qiu down, no matter what.
+
+@9048
+Rebels who defy His Majesty will be slaughtered to a man!
+
+@9048.1
+Let's take down the Four Villains.
+
+@9048.2
+That Zhu Mian fellow's a bad lot too, they say.
+
+@9048.3
+I'll punch the villains' lights out.
+
+@9048.4
+Let's all bring down the villains together.
+
+@9048.5
+I cannot forgive those who torment the people.
+
+@9048.6
+I can't let evildoers get away with it.
+
+@9048.7
+I won't stand for those who throw the world into chaos.
+
+@9049
+Allow me to perform a dance for you.
+
+@9049.1
+Watch me dance, then!
+
+@9049.2
+All I'm good for is drinking.
+
+@9049.3
+No formalities! Ahaha!
+
+@9049.4
+I prefer to drink wine quietly.
+
+@9049.5
+Somebody do a trick! Come on!
+
+@9049.6
+Let me show you my sword dance.
+
+@9050
+Downing it in one go is dangerous.
+
+@9050.1
+Taoist or not, I do drink now and then.
+
+@9050.2
+Ever heard of grape wine?
+
+@9050.3
+Please don't throw the dishes.
+
+@9050.4
+A drink of wine and my strength comes surging back.
+
+@9050.5
+In the mountains we drink wine to keep warm.
+
+@9050.6
+Bells and drums, what a din!
+
+@9050.7
+Maybe I'll learn how to brew wine.
+
+@9050.8
+This fish soup is salty.
+
+@9050.9
+Maybe I'll steal some wine from the capital.
+
+@9050.10
+This wine is the pride of these parts.
+
+@9050.11
+Wine is the best of medicines.
+
+@9050.12
+A true Beau drinks with flair.
+
+@9050.13
+Women drink wine too, you know.
+
+@9050.14
+I'm the greatest hero under heaven!
+
+@9051
+Is it not a joy to have friends come from afar?
+
+@9051.1
+Ever heard the tale of the 108 demons?
+
+@9051.2
+Beware of date sellers.
+
+@9051.3
+Drink the wine, don't let it drink you.
+
+@9051.4
+Wine's the water that makes a man strong.
+
+@9051.5
+They say even monkeys brew wine.
+
+@9051.6
+At a feast, I steal the show.
+
+@9051.7
+Whoever invented wine was a genius.
+
+@9051.8
+I don't get seasick, but I do get drunk.
+
+@9051.9
+When you're drunk, watch your purse.
+
+@9051.10
+Local wine is a point of hometown pride.
+
+@9051.11
+Have some herbal broth too, not just wine.
+
+@9051.12
+I'm good at drinking girls under the table.
+
+@9051.13
+I never trust what a drunk says.
+
+@9051.14
+Won't somebody listen to my boasting?
+
+@9052
+Drink up, everyone! I've got gold to spare!
+
+@9052.1
+Perfect for watching human nature at work.
+
+@9052.2
+Wine is used in spells, too.
+
+@9052.3
+Ever tried mare's milk wine?
+
+@9052.4
+Ever heard of viper wine?
+
+@9052.5
+The more you drink, the stronger you get!
+
+@9052.6
+We offer wine to the mountain god as well.
+
+@9052.7
+Let me show you my act.
+
+@9052.8
+Maybe I'll make a nicely shaped wine jar.
+
+@9052.9
+Wine is just like water to me.
+
+@9052.10
+Let's swipe one of those wine jars.
+
+@9052.11
+I love the smell of cloudy rice wine.
+
+@9052.12
+Wine cures sickness too, you know.
+
+@9052.13
+Heh, I look good even drunk.
+
+@9052.14
+I'm drunk, so why not act the fool!
+
+@9052.15
+That kickball punk's getting a taste of my fist!
+
+@9055
+Maybe a walk will clear my head.
+
+@9055.1
+Nothing like a morning walk.
+
+@9055.2
+A walk is a nice change of pace.
+
+@9055.3
+A walk now and then isn't bad.
+
+@9055.4
+Walking makes me sleepy.
+
+@9055.5
+Walking is good for the health.
+
+@9055.6
+A walk does lift the spirits.
+
+@9055.7
+A stroll is fine once in a while.
+
+@9055.8
+A walk will rest these tired bones.
+
+@9056
+A walk now and then is nice.
+
+@9056.1
+A walk is a kind of rest too, eh?
+
+@9056.2
+Walking makes the weariness fade by itself.
+
+@9056.3
+I'll step away from work and take a walk.
+
+@9056.4
+Guess I'll go for a little wander.
+
+@9056.5
+Maybe I'll stroll around the place.
+
+@9056.6
+A walk is best when work has worn you out.
+
+@9056.7
+Time to put work aside and stroll.
+
+@9056.8
+A walk takes the tiredness away.
+
+@9057
+All work and no rest wears a man out.
+
+@9057.1
+I'd rather be drinking, though.
+
+@9057.2
+A walk makes me feel so light.
+
+@9057.3
+I'll wander wherever my feet take me.
+
+@9057.4
+I'd rather drink than walk.
+
+@9057.5
+I'll hum a tune on my walk.
+
+@9057.6
+I'll take a walk around the fort.
+
+@9057.7
+Walking doesn't cost any gold.
+
+@9057.8
+Maybe I'll compose a poem on my walk.
+
+@9060
+A grand spree once in a while does no harm.
+
+@9060.1
+Lavish spending is what I do best.
+
+@9060.2
+It was worth living this long!
+
+@9060.3
+A night out is such fun.
+
+@9060.4
+Life isn't worth living if it isn't fun.
+
+@9060.5
+I never knew anything could be this fun!
+
+@9060.6
+Truly, this is a delight.
+
+@9060.7
+Of all my days on earth, today is the most fun.
+
+@9060.8
+What a thrill! Wahaha!
+
+@9060.9
+Time to wash the cares from my soul.
+
+@9061
+Guess I'll have some fun for a change.
+
+@9061.1
+Play is what I live for.
+
+@9061.2
+Now I can die with no regrets!
+
+@9061.3
+Have I picked up a bad habit?
+
+@9061.4
+Not bad, this is fun.
+
+@9061.5
+Feels like I've struck it rich.
+
+@9061.6
+My, this is fun.
+
+@9061.7
+Life's too short not to have fun.
+
+@9061.8
+I feel fulfilled.
+
+@9061.9
+I'd like to play every day.
+
+@9062
+Everybody wants a break sometimes.
+
+@9062.1
+I'd be happy if it were like this every day.
+
+@9062.2
+Ah, it's good to be alive!
+
+@9062.3
+I feel bad playing while the rest work.
+
+@9062.4
+Just for today, I'll let my hair down.
+
+@9062.5
+I played so much my head is spinning!
+
+@9062.6
+Whew, what a time we had!
+
+@9062.7
+Hahaha, paradise, paradise!
+
+@9062.8
+I'll blow off all my pent-up steam at once!
+
+@9062.9
+I'll make up for all this fun with hard work later.
+
+@9063
+Proof of how rich our fort is.
+
+@9063.1
+This is what a real man can afford.
+
+@9063.2
+Now I've no regrets left!
+
+@9063.3
+Ahh, this is fun!
+
+@9063.4
+When I play, I play hard. That's my rule.
+
+@9063.5
+I'll play till I drop!
+
+@9063.6
+Let's play while we can.
+
+@9063.7
+Let's go wild!
+
+@9063.8
+Money is no object!
+
+@9063.9
+No holding back when you play, let's make a racket!
+
+@9064
+No formalities today!
+
+@9064.1
+Play is what a man lives for.
+
+@9064.2
+Let's make a lively time of it, eh?
+
+@9064.3
+I always wanted to splurge once.
+
+@9064.4
+Let's all have fun today.
+
+@9064.5
+It's on me today, friends!
+
+@9064.6
+I'll cover the whole bill here.
+
+@9064.7
+A once-in-a-lifetime splurge, I'd say.
+
+@9064.8
+I've got plenty of gold. We'll carouse all night!
+
+@9064.9
+When it's for fun, I don't count the gold.
+
+@9066
+Maybe I'll stake my life on this fort, eh?
+
+@9066.1
+I like the feel of this place. Please take me in.
+
+@9066.2
+This fort looks like fun. I'll join you.
+
+@9066.3
+Take me in as one of your crew!
+
+@9066.4
+Won't you put me to use at this fort?
+
+@9066.5
+At this fort, I could really show what I can do.
+
+@9066.6
+They must need my strength here.
+
+@9066.7
+Allow me to join you.
+
+@9069
+Spending a bit of gold won't hurt.
+
+@9069.1
+How much gold will you give me, eh?
+
+@9069.2
+How much will you give me?
+
+@9069.3
+How much gold will you give me, friend?
+
+@9069.4
+How much gold are you giving me?
+
+@9069.5
+And how much gold might I receive?
+
+@9069.6
+How much would you be so kind as to give me?
+
+@9069.7
+How much are you giving me, huh?
+
+@9069.8
+How much gold do I get, then?
+
+@9070
+A man has to rest his bones now and then.
+
+@9070.1
+A rest for me? Now that's kind of you.
+
+@9070.2
+You're giving me a break? I'm so glad!
+
+@9070.3
+It's all right to rest sometimes, isn't it?
+
+@9070.4
+We can really rest?
+
+@9070.5
+I've been waiting for this moment.
+
+@9070.6
+May I really take a rest?
+
+@9070.7
+A rest? That's welcome news.
+
+@9070.8
+I was hoping for a rest.
+
+@9072
+Caught a bandit!
+
+@9072.1
+I've caught a suspicious character.
+
+@9072.2
+I'll tie this one up and send him to jail!
+
+@9072.3
+I trussed up a shady fellow.
+
+@9072.4
+I have apprehended a suspicious person.
+
+@9072.5
+Whoever we caught goes to jail.
+
+@9072.6
+I'll throw this one into the cells.
+
+@9072.7
+I've nabbed a shady one!
+
+@9074
+A bandit cut me down. I'm badly wounded, I am.
+
+@9074.1
+I was stabbed with a sword. Ow, it hurts!
+
+@9074.2
+Got hurt, and he got away too. Damn it!
+
+@9074.3
+I was stabbed in the scuffle!
+
+@9074.4
+Stabbed in the chest out of nowhere. I'm badly wounded.
+
+@9074.5
+Curse him, cutting at me without warning!
+
+@9074.6
+I let my guard down and got hit.
+
+@9074.7
+To be badly wounded by a bandit and let him escape!
+
+@9076
+Blast, the enemy caught me.
+
+@9076.1
+An enemy sentry caught me.
+
+@9076.2
+Imagine me getting caught by the enemy!
+
+@9076.3
+The enemy spotted me and I got caught.
+
+@9076.4
+The enemy patrol caught me. What a mess!
+
+@9076.5
+The enemy patrols were tight, and I was captured.
+
+@9076.6
+Me, tripped up by the enemy's watch! Damn it, let go!
+
+@9076.7
+The enemy watch was tight, so I got caught.
+
+@9078
+I wounded the enemy on patrol, I did.
+
+@9078.1
+I injured the enemy on patrol.
+
+@9078.2
+I gave the enemy on patrol a good beating.
+
+@9078.3
+An enemy came by on his rounds, and I left him in bad shape!
+
+@9078.4
+I wounded an enemy who was patrolling the fort.
+
+@9078.5
+I dealt the patrolling enemy a nasty wound.
+
+@9078.6
+I wounded the enemy on patrol!
+
+@9078.7
+I wounded an enemy making his rounds!
+
+@9080
+The wild beasts are gone, and it's peaceful now.
+
+@9080.1
+It's a relief the wild beasts are gone.
+
+@9080.2
+The wild beasts must have fled in fear of me.
+
+@9080.3
+I wish more wild beasts would show up.
+
+@9080.4
+Good thing the wild beasts are gone.
+
+@9080.5
+The wild beasts seem to have vanished.
+
+@9080.6
+The beasts are gone, so on to the next prey.
+
+@9080.7
+I'll go see if there are any more beasts around.
+

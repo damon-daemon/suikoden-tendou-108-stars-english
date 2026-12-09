@@ -1,0 +1,510 @@
+@16000
+Fang La's man under Right Chancellor Zu Shiyuan, defender of Muzhou. When Bao Daoyi fell to Ling Zhen's cannon, Song Jiang's army took the city. Run through by Zhu Tong's spear.
+
+@16001
+Proud of her strength, until Wang Qing beat her and she fell for him. Married him, and became his consort when he took the title King of Chu. Killed by Qiongying's stone.
+
+@16002
+Infantry marshal. Marched with Guan Sheng's army sent against Liangshan. To lift the siege of Daming, Guan Sheng moved on Liangshan. Duan Chang handled provisions.
+
+@16003
+Tian Hu's man, commander of Gaizhou. A former bandit with a three-point, two-edged sword. Helped Tian Hu seize Song prefecture cities. Struck down by Lu Zhishen's staff.
+
+@16004
+Tian Hu's man. Met Song Jiang's army at Huguan. With Shi Ding he saved Zhu Jing from Zhang Qing (Featherless Arrow), then fell in the melee.
+
+@16005
+One of the Eight Cavalry Generals of Fang Mao, Fang La's brother. Dueled Qin Ming to a draw. Held Suzhou, and was beaten to death by Sun Li's whip.
+
+@16006
+Zhang Shun's elder brother, Li Jun's junior. Nearly killed Song Jiang on a boat on the Xunyang River. Joined Liangshan out of devotion to him, and was a naval chief of the four water forts.
+
+@16007
+A military governor who joined Gao Qiu's campaign against Liangshan. A former bandit. Feared for his unbeatable spear thrusts from horseback, and his elusive moves.
+
+@16008
+Village head of Dongxi Village. Righteous and trusted by the outlaws. After Wang Lun was killed he became the second chief of Liangshan. Felled by Shi Wengong's poisoned arrow in the fight with the Zeng clan.
+
+@16009
+Prefect of Fangzhou. Raised troops to arrest Wang Qing, but they protested unpaid wages. He paid one month and skimmed that too, so his troops rioted.
+
+@16010
+Prefect of Jizhou. An upright, honest man. Worked to win the Emperor's pardon for Liangshan so it could return to the court. One of the few friends of Song Jiang.
+
+@16011
+A fish broker of Jiangzhou, Zhang Heng's younger brother. Could stay underwater seven days and nights. Led Liangshan's navy, and captured Huang Wenbing and Gao Qiu. Worshipped in Hangzhou after death.
+
+@16012
+Aide to Tian Hu's vanguard Niu Wenzhong. After Lingchuan fell, he called off the attack on Weizhou and fell back to Gaizhou. Shot dead by Hua Rong for meddling in the duel of Fang Qiong and Sun Li.
+
+@16013
+Ran a tavern at Crossroads Slope in Mengzhou with his wife Sun Erniang, killing guests for their goods. Joined Mt. Erlong's bandits at Lu Zhishen's urging. At Liangshan he and his wife ran the Xishan Tavern.
+
+@16014
+Guard commander of Dongchang Prefecture. A master of stone throwing, he felled 15 Liangshan heroes. Beaten by Gongsun Sheng's magic, he surrendered. Helped avenge Qiongying and married her. Eight Tiger Cavalry General and vanguard.
+
+@16015
+Warden of the Shanzhou prison. When Wang Qing hurt his concubine's brother, he used his post to try to kill Wang Qing. He failed and was killed.
+
+@16016
+A general assigned to Song Jiang's campaign against Fang La. Rebuked Ruan Xiaoqi for wearing Fang La's imperial robes, and later slandered him to Tong Guan, stripping him of rank.
+
+@16017
+Constable of Yuncheng County, Zhao Neng's younger brother. Tried to seize Song Jiang as he joined Liangshan, chasing him to the temple at Huandao Village. Driven off by Li Kui's band.
+
+@16018
+Constable of Yuncheng County. Arrested Song Jiang over Yan Poxi, and tried again when Song fled Jiangzhou. Cut down by Li Kui, who came rushing to protect Song Jiang.
+
+@16019
+Minor clerk of Yuncheng County and a colleague of Song Jiang. Handsome, and skilled in song and music. Had an affair with Song's mistress Yan Poxi, and when Song killed her by mistake he denounced Song.
+
+@16020
+A guard of Jizhou. Led thugs about and squeezed money from townsfolk. Jealous of Yang Xiong's popularity, he used his post to harass him.
+
+@16021
+Military inspector of Mengzhou. Sworn brother of Militia Commander Zhang for sharing his surname. Plotted with him and Jiang Zhong to kill Wu Song, and was killed in the counterstroke.
+
+@16022
+Right Chancellor of Liao. After the Taiyi Chaos Formation failed and Wuyan Guang died, he went to Kaifeng. Bribed the Four Villains, Cai Jing and the rest, and other officials to recall Song Jiang's army.
+
+@16023
+Tian Hu's man under vanguard Niu Wenzhong, one of the Four Mighty Generals, defending Gaizhou. When Song Jiang's fire attack threw the city into chaos, the Xie brothers climbed the wall and killed him.
+
+@16024
+Bandit of Mt. Shaohua, with a steel spear. The best fighter on Mt. Shaohua. Captured by Shi Jin, spared by Zhu Wu's plan. At Liangshan he was a Little Tiger Cavalry General and scout.
+
+@16025
+Prefect of Dongping when Wu Song killed Pan Jinlian. Saw through the affair and sympathized, and by his judgment kept the sentence light: exile to Mengzhou.
+
+@16026
+Tian Hu's man. Fought Song Jiang's army outside the city, but panicked at repeated defeats and broke under Sun An and Ma Ling's charge. Rallied stragglers to resist, and lost.
+
+@16027
+Fang La's man under Jia Yuqing, military commissioner of Xuanzhou. Met Mu Hong of Lu Junyi's army, threw away his horse and fled, vanishing for good.
+
+@16028
+A pale handsome man. Wandering the land, he fought Wang Ying near Mt. Qingfeng to a draw. Yan Shun brought him to the Qingfeng bandits. At Liangshan he served as a foot officer.
+
+@16029
+Zhang Qing's lieutenant. Pockmarked from face to neck, he throws flying forks. Yan Qing shot his horse's hooves and Lu Fang and Guo Sheng captured him. A foot officer at Liangshan.
+
+@16030
+Prefect of Dongping when Song Jiang attacked it. Had a beautiful daughter whom the military inspector Dong Ping wished to marry, but he refused. Dong Ping turned traitor and killed him.
+
+@16031
+Fang La's marshal, a pupil of Bao Daoyi and a sorcerer. Sent to relieve Muzhou. Cut down Wang Ying and felled Hu Sanniang with a stone. Fan Rui broke his spells, then Guan Sheng cut him down.
+
+@16032
+Fang La's naval commander guarding Wulong Ridge. Called one of the Four Dragons of Zhejiang with Cheng Gui, Qiao Zheng and Xie Fu. Attacked Song Jiang's fleet with rafts loaded with gunpowder.
+
+@16033
+Bony faced, square jawed, fan-shaped beard. Was a pirate at Yuliu Manor with Fei Bao, Ni Yun and Bu Qing. Met Li Jun on a scouting trip, became sworn brothers, and helped capture Suzhou.
+
+@16034
+A former hunter of Hebei. Took advantage of the chaos to seize five prefectures and 16 counties in Hebei. Defeated by Song Jiang's army after a betrayal, he was taken to Kaifeng. Also the killer of Qiongying's father.
+
+@16035
+Liao's Yelu Dezhong's man, commander of Jizhou. A master of the crossbow. Shot Zhang Qing (Featherless Arrow) with his arrow named One Drop of Oil. Lost to Xu Ning in a duel outside Jizhou and was cut down.
+
+@16036
+Tian Hu's heir. With Tian Biao and Tian Bao he held Weisheng while Tian Hu was away. When Qiongying took the city, he killed himself.
+
+@16037
+Tian Hu's younger brother. Held Weisheng in Tian Hu's absence. Captured alive by Song Jiang's men disguised as Tian Hu's troops, and killed.
+
+@16038
+Tian Hu's younger brother. Lost Fenyang to Lu Junyi and tried to retake it with Ma Ling's help. Beaten by Gongsun Sheng's magic, fled to Weisheng. Captured with Tian Biao and executed.
+
+@16039
+Was a salt smuggler on the Xunyang River, Tong Meng's elder brother. A naval chief of Liangshan. When Li Jun left Song Jiang, he sailed with Li Jun to Siam.
+
+@16040
+Bandit of Mt. Niutou. With Wang Jiang he terrorized the area in the names of Song Jiang and Chai Jin. Abducted Old Liu's daughter and was punished by Yan Qing and Li Kui.
+
+@16041
+One of the Four Villains. Eunuch and Privy Councilor of the east. After the first amnesty failed he led a campaign against Liangshan himself and was routed. When Song Jiang submitted, he joined Cai Jing to block his rise.
+
+@16042
+Monk who called himself Fang La's State Preceptor. One of the four marshals of Prince Fang Tianding. Fought Lu Zhishen evenly with a 50-jin staff. Shot dead by Hua Rong's arrow.
+
+@16043
+Gao Qiu's man, brother of Dang Shixiong. Sailed against Liangshan in ships requisitioned by Niu Bangxi. Caught in a fire attack, he fled in a small boat and was killed in the water.
+
+@16044
+Brother of Dang Shiying. Picked by Gao Qiu for his bravery to join the Liangshan campaign. Captured by Zhang Heng but sent back safe, moved by Song Jiang's righteousness. That angered Gao Qiu and ended his career.
+
+@16045
+Fire Star general of Liao's Eleven Luminaries. Wields an eight-foot fire dragon blade. Clad in crimson, he led the seven southern generals and held the rear of Wuyan Guang's Taiyi Chaos Formation.
+
+@16046
+A former farmer, skilled with an iron hoe. The fourth chief of the Mt. Huangmen bandits. Later joined Liangshan and oversaw the building of its walls.
+
+@16047
+Partner of Xue Ba. On Gao Qiu's orders he tried to kill Lin Chong on the road, failed, and was exiled to Daming. Later hired by Li Gu to kill Lu Junyi on the road, and was killed by Yan Qing.
+
+@16048
+Served Tian Hu's vanguard Niu Wenzhong, defending Lingchuan. Ignored his lieutenant Geng Gong's advice and sallied out, losing Lingchuan. Turned back and was shot dead by Hua Rong.
+
+@16049
+A master of the iron chain. Seized Yinma River with Meng Kang to be a bandit, later making Pei Xuan their chief. A Little Tiger Cavalry General and scout at Liangshan.
+
+@16050
+Former army officer of Pudong, in Tian Hu's service guarding Mt. Baodu. Longed to join Liangshan. Through his old friend Guan Sheng he helped Song Jiang's army.
+
+@16051
+Military inspector of Dongping. Learned the three creeds and music. Wields twin spears. Joined Liangshan after Song Jiang's courtesy. One of the Five Tiger Cavalry Generals.
+
+@16052
+Tong Wei's younger brother, a salt smuggler. A naval chief of Liangshan. After the Fang La campaign he left Song Jiang with Li Jun and sailed to Siam.
+
+@16053
+Liao woman general, Moon Star of the Eleven Luminaries. Held the right wing of the Chaos Formation. When it fell she fought Hu Sanniang with the Seven Star sword and was captured alive by Wang Ying.
+
+@16054
+Former smith, cousin of Xu Ning. Gold-coin pockmarks all over. Wields an iron melon hammer. Li Kui prized his smithing and brought him to Liangshan, where he oversees making arms and armor.
+
+@16055
+Abbot of Baozhu Temple on Mt. Erlong in Qingzhou. Left the priesthood to lead bandits. Refused Lu Zhishen's request to join. By Cao Zheng's plan Lu Zhishen and Yang Zhi took the fort and killed him.
+
+@16056
+Formerly Li Ying's man, with a fearsome demon face. Yang Xiong saved him when he killed a man in Jizhou. After repaying Yang Xiong he joined Liangshan with Li Ying, and ran the Nanshan Tavern.
+
+@16057
+Began banditry on Liangshan with Wang Lun as its second chief. Stayed on after Wang Lun's death as a foot officer.
+
+@16058
+Fang La's confidant, a former smith. Uses six flying knives and the Seven Star sword. Helped Fang Jie kill Qin Ming, and himself killed Sun Erniang and Yu Baosi.
+
+@16059
+Former court clerk. Fell into his superior's trap and was exiled to Shamen Island. Rescued by Deng Fei and others on the road and joined the outlaws. At Liangshan he is the military judge of merit and punishment.
+
+@16060
+Military governor in Gao Qiu's campaign against Liangshan. Wields a three-point, two-edged sword. Wounded rescuing Han Cunbao, but saved by Zhang Kai. Captured by Xue Yong in the sea ship battle.
+
+@16061
+Former silk dealer's heir who became a monk at Bao'en Temple, known as Master Hai. Had an affair with Yang Xiong's wife Pan Qiaoyun, and when found out was killed by Shi Xiu.
+
+@16062
+Fang La's fierce general. Joined Shi Bao against the Song army, sallying from Muzhou with Jing De. Fought Lu Fang fiercely on Wulong Ridge, and both fell to their deaths from a cliff.
+
+@16063
+A singing girl down from Kaifeng. Cursed Lei Heng for not tipping, had her patron the prefect arrest him, and insulted his mother too. Beaten to death by the enraged Lei Heng.
+
+@16064
+A gambler taken in by Chao Gai. Played a key part in seizing the birthday convoy. At Liangshan he was a foot chief handling secret messages.
+
+@16065
+Led one army of the Eight Routes assembled by Tong Guan. Fought Lin Chong in the battle with Liangshan, but turned to flee and was stabbed dead.
+
+@16066
+Former constable's clerk. Plays the iron flute, wields a great sword. Bandit on Mt. Huangmen. Invited by Song Jiang, he joined Liangshan with Ou Peng. A Little Tiger Cavalry General and scout.
+
+@16067
+Tian Hu's commander in chief. A master of stone throwing, who can also run 1,000 li a day by the Magic Speed art. Beaten by Gongsun Sheng's magic, he surrendered. Broke Wang Qing's Six Flower Formation with stones alone.
+
+@16068
+Wu Song's brother Wu Da's wife. Scorned her unimpressive husband, had an affair with Ximen Qing and poisoned Wu Da. Cut down by the furious Wu Song.
+
+@16069
+Tian Hu's man. Made his daughter Tian Hu's concubine and became his confidant. When things went badly he took bribes from Song Jiang's Ye Qing and steered Tian Hu into a trap.
+
+@16070
+Yang Xiong's wife. A flirtatious beauty who eyed even her husband's best friend. While he was away she was unfaithful with the monk Pei Ruhai. Shi Xiu found out and Yang Xiong killed her.
+
+@16071
+Chief of Mt. Mangdang. Wields a meteor hammer and sword, and has sorcery. Fought Liangshan, was beaten by Gongsun Sheng's magic, surrendered and became his pupil. A foot officer.
+
+@16072
+Cousin of Wang Qing, a prison clerk of Fangzhou. Helped Wang Qing escape after he killed the warden Zhang Shikai. Served as marshal of Wang Qing's army, and died at Nanfeng.
+
+@16073
+Wang Qing's man. A reckless brute. Fought Song Jiang's army fiercely, cutting down Wen Zhongrong, Cui Ye and Tang Bin with a great axe, but died to Chai Jin's trap.
+
+@16074
+Qiao Daoqing's lieutenant. When Qiao's magic sent his spear at Gongsun Sheng on its own, Gongsun answered with Qin Ming's wolf-tooth club. The two weapons dueled in midair and his spear lost.
+
+@16075
+Joined Tong Guan's campaign against Liangshan. Fought Lei Heng and Qin Ming to no result. When Liangshan won, he guarded Tong Guan's retreat and escaped safely.
+
+@16076
+Pirate of Yuliu Manor. Became Li Jun's sworn brother. Persuaded by Song Jiang and others, he helped take Suzhou. Did not want office and refused to join Liangshan.
+
+@16077
+A stalwart who beat a man-eating tiger to death. Loves wine, and the drunker he is the stronger he gets. Killed his brother's murderers, fled, and disguised himself as a pilgrim. A foot chief at Liangshan.
+
+@16078
+Steamed-bun seller of Yanggu County, Wu Song's brother. A small, meek, honest man. Poisoned by his wife Pan Jinlian and her lover Ximen Qing.
+
+@16079
+A wise general deeply versed in strategy. Staff officer in the Liangshan campaign, but Gao Qiu ignored his advice and was routed. Wrote to Su Yuanjing to arrange amnesty for Liangshan.
+
+@16080
+Wang Qing's naval commander. Fought Song Jiang's army with Wang Qing. Utterly defeated by Li Jun's navy and killed.
+
+@16081
+Military inspector of Daming, wields a great blade. Under Liangshan's advance, he overruled Liang Shijie's wish to cancel the Lantern Festival, urging that it be even grander.
+
+@16082
+Bandit on Mt. Baodu with Cui Ye. Served Tian Hu, but followed Tang Bin to secretly join Song Jiang. Fought in the campaigns against Tian Hu and Wang Qing, and was killed by Mi Sheng on Mt. Longzhong.
+
+@16083
+Tian Hu's general. Wields a great mountain-splitting axe. A stalwart who fought Shi Jin, Hua Rong and Dong Ping at once. Beaten by Lu Junyi, he joined Song Jiang. Lost to Kou Mie's sorcery in the Wang Qing campaign.
+
+@16084
+Tian Hu's man. Besieged Suo Chao and Tang Long at Yushe County. Caught between the relief army of Guan Sheng and the garrison, and killed.
+
+@16085
+Privy Councilor under Wang Qing, a kinsman of Duan Sanniang and a confidant since the uprising. Guarded the central army's flank against Song Jiang's army. Fought Lu Junyi and was speared dead.
+
+@16086
+Militia commander of Yingzhou. Wields a three-point, two-edged sword. Joined Huyan Zhuo's Liangshan campaign. Captured by Hu Sanniang, he joined Liangshan as Huyan Zhuo's lieutenant. A Little Tiger Cavalry General.
+
+@16087
+Bandit of Mt. Kushu. A violent man fond of arson and murder. Invited by Li Kui and Jiao Ting to join Liangshan. A foot officer who fought alongside Li Kui.
+
+@16088
+Tian Hu's man, one of the Four Mighty Generals, commander of Gaizhou. Attacked Sun Li fiercely after his lieutenant Zhang Xiang shot Sun's horse, but Hua Rong shot him in the face. Sun Li finished him.
+
+@16089
+Fang La's nephew, grandson of Fang Hou. Wields a halberd. With Du Wei's flying knives covering him he cut down Qin Ming. Killed by Yan Qing, who had hidden in Fang La's army.
+
+@16090
+Fang La's uncle, Fang Jie's grandfather. Defended Shezhou with Wang Yin and Gao Yu. Met Lu Junyi, who broke into the city, and was cut down in one stroke.
+
+@16091
+Wang Qing's man. Wields two iron maces. Went to meet Song Jiang's army attacking Xijing. Killed Shan Shiqi, who had slain his colleague Wei He, but was speared dead by Bian Xiang.
+
+@16092
+Fang La's prince. Led the four marshals Deng Yuanjue, Shi Bao, Li Tianrun and Si Xingfang to hold Hangzhou. Shot Zhang Shun dead at Yongjin Gate. Avenged by Zhang Heng, possessed by Zhang Shun's ghost.
+
+@16093
+Fang La's man. With the Chaos Sky Sword, which strikes foes 100 paces away, he cut Wu Song's left arm. Troubled the Song army with sorcery, until Ling Zhen's thunder cannon killed him.
+
+@16094
+Fang La's man, the best archer in the land. A master of rapid fire, he shot dead seven generals including Shi Jin. Captured alive by Tang Long at Shezhou and killed as an offering to the spirits of Shi Jin and the rest.
+
+@16095
+Joined Tong Guan's campaign against Liangshan. Wields a great halberd. After Song Jiang's victory he gathered the scattered troops to cover Tong Guan's retreat, and was captured by Lu Junyi in flight.
+
+@16096
+Fang La's brother, commander of Suzhou. Kept the Eight Cavalry Generals. Song Jiang's men hid in the bottom of transport ships, entered the city and took it, and Wu Song took his head.
+
+@16097
+Liao's Yelu Dezhong's man, commander of Jizhou. Met Song Jiang's army outside Jizhou. Dueled Lin Chong more than 30 rounds and was cut down by his serpent spear.
+
+@16098
+A former woodcutter of Shezhou. Rebelled in the chaos of the age and spread his power across Jiangnan. Hard pressed Song Jiang's army, but was captured by Lu Zhishen as he fled.
+
+@16099
+Mu Chun's brother. A wealthy boss of Jieyang Town. Met Song Jiang being escorted to Jiangzhou and they hit it off. At Liangshan he was an Eight Tiger Cavalry General and vanguard.
+
+@16100
+Mu Hong's younger brother, a local boss of Jieyang Town like him. When Song Jiang tipped Xue Yong, who sold in their territory without leave, he picked a quarrel. A foot officer at Liangshan.
+
+@16101
+Fang La's astrologer. Warned that countless stars entering the land of Wu foretold disaster. When the southern general star dimmed he urged surrender, and Bao Daoyi cut him down.
+
+@16102
+Prefect of Qingzhou, brother of Emperor Huizong's consort Murong. Led Huang Xin, Qin Ming and Huyan Zhuo against Song Jiang. When Qingzhou fell, his whole family was put to death.
+
+@16103
+A shipbuilding expert. Quarreled with the overseer building a big ship for the Flower and Rock convoys, killed him and fled. Became a bandit on Yinma River with Deng Fei. Oversees warship building at Liangshan.
+
+@16104
+Plotted to trap and kill Xie Zhen and Xie Bao to steal the tiger they had killed. The heroes led by Sun Li rescued the Xie brothers, and his whole family was killed.
+
+@16105
+Emperor of Liao. Invaded Song from four directions at once. Lost three districts to Song Jiang's army. When his proud Chaos Formation was broken he bribed high officials to withdraw Song Jiang's army.
+
+@16106
+Nephew of the Liao Emperor, elder brother of Yelu Guobao. Fought Dong Ping at Tanzhou fifty-odd rounds without result. Distracted by the retreat gong, he was speared dead by Dong Ping.
+
+@16107
+Nephew of the Liao Emperor, younger brother of Yelu Guozhen. Wore the same armor and green spear as his brother. Sallied to save his brother felled by Dong Ping, but Zhang Qing's stone brought him down.
+
+@16108
+Younger brother of the Liao Emperor, commander of Jizhou. Used many formations against Song Jiang's army, but lost two sons and withdrew. Sallied as the Sun General in the Chaos Formation, and Wu Song took his head.
+
+@16109
+Left Chancellor of Liao. In the Taiyi Chaos Formation he guarded the Emperor's side with Right Chancellor Chu Jian, holding the post of the Left Assistant Star.
+
+@16110
+Military governor of Jiangxia and Lingling. Joined Gao Qiu's campaign against Liangshan. Saved Wang Wende's army from Dong Ping's attack and gathered it at Jizhou. Led small sea ships, and was captured by Yang Xiong and others.
+
+@16111
+Former imperial guard officer. Fell from favor after failing to deliver the Flower and Rock convoys. Failed again with the birthday convoy, and became a bandit on Mt. Erlong with Lu Zhishen. An Eight Tiger Cavalry General.
+
+@16112
+Bandit of Mt. Shaohua. Wields a great halberd. Lured by Lu Zhishen, he joined Liangshan with Shi Jin. Served as a Little Tiger Cavalry General and scout.
+
+@16113
+A shipwright. Bore a grudge when Liangshan's men took his money, and eagerly helped Gao Qiu's campaign. Designed and built the warships and sea ships, but was killed by Li Yun and others in battle.
+
+@16114
+A eunuch and marshal. Resented Liangshan's successes in pacifying regions after the amnesty, and opposed Song Jiang. Joined Gao Qiu and poisoned Song Jiang.
+
+@16115
+Jailer of Jizhou and executioner. Tattooed all over, he wears flowers in his hair. Killed his unfaithful wife and fled. Joined Liangshan at Shi Xiu's urging. A foot chief.
+
+@16116
+Was a thief with Deng Fei. Wields a pen-shaft spear. Met Gongsun Sheng in a tavern, who wrote him an introduction to Liangshan. A Little Tiger Cavalry General and scout.
+
+@16117
+A minister. Persuaded by Han Cunbao, he trusted Song Jiang's honor and worked to obtain an imperial edict of pardon.
+
+@16118
+Formerly a smith, constable of Yuncheng County. Could leap a river two or three zhang wide. Killed the singer Bai Xiuying and joined Liangshan. Active as a foot chief.
+
+@16119
+Tian Hu's man. When Qiao Daoqing's magic lost to Gongsun Sheng, he sallied to protect Qiao. Fought Tang Long and died from a blow of the iron melon hammer to the head.
+
+@16120
+Taoist of Mt. Erxian. Teacher of Gongsun Sheng's magic. Worshipped as a living god by the locals for his power. Taught Gongsun Sheng the secret art of the Five Thunders.
+
+@16121
+Master of arms of the Zhu clan. A hero called Iron Staff Luan Tingyu. Killed in the fight with Liangshan. Song Jiang lamented that killing him was a pity.
+
+@16122
+Constable of Yishui County, spear and staff teacher of Zhu Fu. Let the escorted Li Kui get away after Zhu Fu drugged them. Joined Liangshan at Zhu Fu's urging, and is in charge of building and repairing houses.
+
+@16123
+Master of Li Manor on Dulong Ridge. Wields a spear of pure iron and five flying knives. Tricked by Wu Yong into joining Liangshan, where he manages money and provisions.
+
+@16124
+Wang Qing's man, nephew of Li Zhu. Named marshal of the army against Song Jiang. Pressed Song Jiang with armored iron cavalry, horse and man, but Lu Zhishen struck him down.
+
+@16125
+A petty jailer in Jiangzhou. A brawler swinging two axes. Overly righteous, he kills without need. Active as a foot chief at Liangshan.
+
+@16126
+Robbed travelers in Li Kui's name. Met the real Li Kui and was spared with a string of lies. When the lies came out he was killed and his house burned.
+
+@16127
+A hunter of Mt. Shaohua who frequented Shi Jin's house. Hoping for a reward he reported Shi Jin's ties with Zhu Wu and others, and Shi Jin, learning of it, cut him down.
+
+@16128
+Fang La's man, lieutenant of Yan Yong, the guard of the Jiangyin and Taicang coast. Met Li Jun, joined by Shi Xiu and Ruan Xiaoqi, with his navy, and was killed by a flurry of arrows.
+
+@16129
+Tian Hu's man. Defended Huguan with Shan Shiqi.
+
+@16130
+Gao Qiu's man. Ordered by Gao Qiu to kill his childhood friend Lin Chong. Followed him to his exile in Cangzhou and tried to burn him to death, but was killed in turn.
+
+@16131
+Servant of Lu Junyi. When Lu was captured by Liangshan he embezzled the fortune and framed his master to have him killed. When Daming fell Lu Junyi took revenge and killed him.
+
+@16132
+Bandit of Mt. Mangdang. Wields a round shield and hides 24 javelins on his back. A foot officer at Liangshan, who guarded Li Kui's flank with Xiang Chong.
+
+@16133
+A beauty favored by Emperor Huizong. Fond of the refined Yan Qing, she made him her sworn brother. Presented him to the Emperor and bridged the way to the imperial edict of amnesty.
+
+@16134
+Military governor of Longxi Hanyang. Joined Gao Qiu's campaign against Liangshan. Did little before being captured by the three Ruan brothers.
+
+@16135
+A boatman on the Yangtze. Wields a keen sword, the Frost Edge. Twice saved Song Jiang's life and joined Liangshan out of devotion. A skilled swimmer, he led the navy as a naval chief of the four water forts.
+
+@16136
+Wang Qing's strategist, a former fortune teller. Uses a sword. Urged Wang Qing to rebel at Fangshan. Dropped his sword to Gongsun Sheng's magic and was captured by Lu Junyi.
+
+@16137
+A courtesan, an old friend of Shi Jin. During the Dongping campaign she reported that Shi Jin was staying at her house and had him captured. Rescued by Song Jiang, Shi Jin killed her entire family.
+
+@16138
+Military inspector of Daming. Wields twin swords. Presided over the contest of Yang Zhi and Suo Chao. When Song Jiang attacked Daming he sallied with Suo Chao, underestimated the foe and went too deep, and was routed.
+
+@16139
+Li Kui's older brother. When Li Kui killed a man and fled, he was chained in his place as a hostage. When Li Kui came for their mother, they argued, and he informed the authorities.
+
+@16140
+A plaster seller who once taught Shi Jin spear and staff. Beat Zhou Tong on Mt. Taohua and became bandit chief. Attacked by Huyan Zhuo's army and fled to Liangshan. Served as a foot officer.
+
+@16141
+Tian Hu's man. Led the rearguard of Tian Hu's retreat, but Lu Zhishen chased him and he broke, losing Tian Hu. Resisted from the mountains until Song Jiang's army surrounded and beat him.
+
+@16142
+Wang Qing's man. The vanguard against Song Jiang's army. When Wang Qing's main army was caught between two forces and collapsed, Jiao Ting cut his horse down and he was finished off.
+
+@16143
+Civil governor of Qingfeng Fort. Squeezed money from the people and earned the enmity of the military officer Hua Rong. Captured Song Jiang as a chief of Mt. Qingfeng, but Hua Rong betrayed him and he was killed.
+
+@16144
+Wields a pudao. Proposed to Chao Gai to seize the birthday convoy sent by Liang Shijie to Cai Jing. Joined Liangshan with Chao Gai and others. A foot chief.
+
+@16145
+Wang Qing's man, commander of Wanzhou. Tried a fire attack on Song Jiang's army, but Qiao Daoqing turned the wind and he lost. When Wanzhou fell, his head was put on display.
+
+@16146
+Named after his mother's dream. An expert in flood attacks and a naval corps commander. Joined Gao Qiu's campaign against Liangshan. Captured by Li Jun and killed on the way to prison.
+
+@16147
+Wang Qing's man, commander of Jingnan. Tried and failed to make the prisoner Xiao Rang and others surrender. When Xiao Jiasui rose in the city, his own guards betrayed and killed him.
+
+@16148
+Foremost expert in cannon technology. Came as reinforcement in Huyan Zhuo's Liangshan campaign. Captured by Ruan Xiaoer and joined Liangshan, where cannon became indispensable for taking enemy forts.
+
+@16149
+Governor of Daming and Cai Jing's son-in-law. Promoted the criminal Yang Zhi and gave him the birthday convoy to escort. Fled when Liangshan attacked, and his whole family was killed.
+
+@16150
+Fang La's privy councilor, defending Runzhou. Studied military books and tactics, wields an 18-foot serpent spear. Kept resisting Song Jiang's army after losing Runzhou, and was killed by Xu Ning's spear.
+
+@16151
+A bandit of Mt. Duiying. Admired Lu Bu of the Three Kingdoms and learned the halberd. Fought Guo Sheng, who also uses one, to a draw. At Liangshan a cavalry champion guarding the central army.
+
+@16152
+Ran a tavern in Jieyang Town. Drugged the wine and meat of guests, killed them and took their goods. Nearly killed Song Jiang, who was saved by Li Jun. At Liangshan he ran the Beishan Tavern with Wang Dingliu.
+
+@16153
+A soldier guarding the Gaotang Prefecture prison. Ordered by Gao Lian to watch the captured Chai Jin and kill him if anything happened. He reported that Chai Jin died of illness and hid him in a well.
+
+@16154
+Former instructor of the imperial guard. Uses a serpent spear. Framed by Gao Qiu, lost his wife, and after wandering joined Liangshan. Killed Wang Lun and put Chao Gai in his place. One of the Five Tiger Cavalry Generals.
+
+@16155
+Aide of Fang La's prince Fang Tianding. Under Shi Bao's command he sallied from the walls against Song Jiang's army. Cut down by Lin Chong's spear in the fight in Hangzhou.
+
+@16156
+State-Pacifying Marshal under Prince Fang Tianding. Went to relieve Dusong Pass under Song Jiang's attack, and killed Zhou Tong and Zhang Qing (Featherless Arrow). When the pass fell, Lu Junyi cut him down.
+
+@16157
+Fang La's Left Chancellor. Never suspected Chai Jin and Li Jun, who entered service under false pretenses, and put them in charge of key positions. When Qingxi fell as a result, he killed Ruan Xiaowu and took his own life.
+
+@16158
+A rich man of Daming. A master of the staff. Once refused to join Liangshan, but saved by Shi Xiu and others just before execution on a false charge, he joined. Became joint chief with Song Jiang.
+
+@16159
+Loves wine, righteous, blunt and hot-tempered. Killed a man and became a monk. Later joined Liangshan. Raged as a foot chief with a 62-jin staff, but finally attained enlightenment and died.
+
+@16160
+Mother of Yan Poxi. Song Jiang killed her daughter. Egged on by her daughter's lover Zhang Wenyuan, she persistently denounced Song Jiang, but was hardly heeded.
+
+@16161
+Tong Guan's niece, daughter of his brother Tong Shi. Betrothed to Cai Jing's grandson. Fell for Wang Qing at first sight and indulged her wandering heart, but was found out. To save the Tong family's face she married her betrothed.
+
+@16162
+Pan Qiaoyun's maid. Helped bring Pan Qiaoyun and Pei Ruhai together. Found out by Pan Qiaoyun's husband Yang Xiong, made to confess, and killed.
+
+@16163
+In "Jin Ping Mei", the principal wife of Ximen Qing. Became chief wife after his first wife died. Stays calm in all things and manages the other wives.
+
+@16164
+In "Jin Ping Mei", Pan Jinlian's servant. A clever, kind girl. Seeking revenge, she slipped into the Ximen house as a maid at her twin brother's bidding.
+
+@16165
+In "Jin Ping Mei", Ximen Qing's seventh wife. Formerly the wife of Lai Wang, a Ximen clerk. While waiting for her missing husband she fell into Ximen Qing's hands.
+
+@16166
+In "Jin Ping Mei", Ximen Qing's fourth wife. Runs the Ximen kitchen. Was once a maid of Ximen Qing's daughter, until she grew close to him.
+
+@16167
+In "Jin Ping Mei", Ximen Qing's third wife. Formerly the wife of a cloth merchant. On days of luxury she wears a scarlet patterned long-sleeved jacket and satin skirt.
+
+@16168
+In "Jin Ping Mei", Ximen Qing's second wife. Jealous when the newcomer, the fifth wife, is doted on by Ximen Qing. Is on very bad terms with her.
+
+@16169
+In "Jin Ping Mei", Ximen Qing's sixth wife. Formerly the wife of the neighbor Hua Zixu. Killed the son she bore Ximen Qing herself, finding him a bother to care for.
+

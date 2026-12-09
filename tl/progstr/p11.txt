@@ -1,0 +1,82 @@
+CMD:800e0c70	The Emperor orders the\nrelease of prisoners.
+CMD:800e0c90	Let us grant a pardon\nto the prisoners.
+CMD:800e0cd8	%s has had to\nrelease its prisoner\n%s.
+CMD:800e0cb0	Held prisoner at %s,\n%s was released.
+CMD:800e0d10	Fame Up
+CMD:800e0d54	My fort prospers, and the\npeople enjoy peace!
+CMD:800e0d3c	The people adore %s.
+CMD:800e0d1c	%s's Fame rose by 100.
+CMD:800e0d80	Refugees crowd into %s
+CMD:800e0da8	,\nand the people are in turmoil.
+CMD:800e0d94	\nin great numbers.
+CMD:800e0dc4	What a crowd!\nWhat's going on?
+CMD:800e0dec	Plague
+CMD:800e0e18	The plague at %s\nseems to have subsided.
+CMD:800e0df4	The plague is raging\nat %s.
+CMD:800e0e64	The plague seems to have\npassed its peak.
+CMD:800e0e3c	A nasty plague seems\nto be spreading.
+SL:800dec08	Options
+SL:800dec14	OK
+SL:800dec1c	Scenario 1: 1101, month 4
+SL:800dec34	Scenario 2: 1106, month 1
+SL:800dec4c	Scenario 3: 1121, month 1
+SL:800dec64	Playable Heroes
+SL:800dec74	Scenario 1
+SL:800dec80	Scenario 2
+SL:800dec8c	Scenario 3
+SL:800dec98	Choose a scenario
+SL:800decb4	Base
+SL:800decbc	Forts
+SL:800decc4	Outlaws
+SL:800deccc	Fame
+SL:800decd4	Start with 0 players
+SL:800dece8	Wander
+SL:800ded0c	None
+SL:800ded14	None
+SL:800ded1c	 1
+SL:800ded20	 2
+SL:800ded24	 3
+SL:800ded28	Scenario
+SL:800ded34	Scenario%s
+SL:800ded40	Hero
+SL:800ded48	Options
+SL:800ded54	Is everything OK?
+SL:800ded6c	Yes
+SL:800ded74	No
+SL:800ded7c	Keep as is
+SL:800deda0	Start a New Game
+SL:800dedb8	Continue a Game
+SL:800dee34	Save where?
+SL:800dee4c	Load which?
+SL:800dee64	Yes    No
+SL:800dee74	%4d/%2d/%2d  Scenario %d\n%-6s  %-6s  Fame:%4d
+SL:800df5f0	Wrong file
+SL:800df604	{fw}0
+SL:800df608	{fw}1
+SL:800df60c	{fw}2
+SL:800df610	{fw}3
+SL:800df614	{fw}4
+SL:800df618	{fw}5
+SL:800df61c	{fw}6
+SL:800df620	{fw}7
+SL:800df624	{fw}8
+SL:800df628	{fw}9
+SL:800df690	Load failed.\nThis data cannot be used.
+SL:800df950	The save data is too large,\nso it cannot be saved.\nPlease try again at a\ndifferent time.
+SL:800deb68	Text Time
+SL:800deb5c	Speed
+SL:800deb50	Dialogue
+SL:800deb44	Cursor
+SL:800deb38	War
+SL:800deb2c	Audio
+SL:800deb20	BGM
+SL:800deb14	SFX
+SL:800dec00	Short
+SL:800debf8	Mid
+SL:800debf0	Long
+SL:800debe8	Fast
+SL:800debe0	Slow
+SL:800debd8	Talk
+SL:800debcc	Silent
+SL:800dee24	Slot 1
+SL:800dee2c	Slot 2

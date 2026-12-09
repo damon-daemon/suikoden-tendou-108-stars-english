@@ -1,0 +1,23 @@
+sc1:title	1. Lu Zhishen Runs Riot on Mt. Wutai\n   Wu Song Slays a Tiger at Jingyang
+sc1:intro	Early spring, first year of Chongning. Shadows creep over Great Song's glory: evil ministers and eunuchs run rampant, Gao Qiu rules the state, loyal men go to the wilds, the people groan. Now the time is ripe: 108 demon stars gather to deliver justice on Heaven's behalf. The Water Margin begins!
+sc1:hero:0:text	-
+sc1:hero:1:text	-
+sc1:hero:2:text	-
+sc1:hero:3:text	-
+sc1:hero:4:text	-
+sc2:title	2. Chao Gai Becomes Lord of Liangshan\n   Song Jiang Is Exiled to Jiangzhou
+sc2:intro	Led by strange fate, many heroes meet and swear brotherhood under Big Brother Chao Gai's banner and build the water fort of Liangshan. Where a prefect bullies the people, they smash the villains; where government troops march, they strike back for justice. What fate awaits them? Wait and see!
+sc2:hero:0:text	-
+sc2:hero:1:text	-
+sc2:hero:2:text	-
+sc2:hero:3:text	-
+sc2:hero:4:text	-
+sc2:hero:5:text	-
+sc2:hero:6:text	-
+sc3:title	3. Liao Eyes Song with Ambition\n   Great Song Suffers Traitors and Rebels
+sc3:intro	The fame of Liangshan rings across China; even the Son of Heaven hopes they will topple Gao Qiu. To prove their loyalty, the heroes take on a mighty task: to wipe out every traitor that plagues Song, to the four seas. The tale now reaches its climax!
+sc3:hero:0:text	-
+sc3:hero:1:text	-
+sc3:hero:2:text	-
+sc3:hero:3:text	-
+sc3:hero:4:text	-

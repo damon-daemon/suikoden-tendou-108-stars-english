@@ -1,0 +1,110 @@
+WAR:800deba8	Go Easy
+WAR:800debb0	Steady
+WAR:800debb8	Parry
+WAR:800debc0	Wall
+WAR:800debc8	Body   0/%3d
+WAR:800debd4	Body   5/%3d
+WAR:800debe0	Body  10/%3d
+WAR:800debec	Body  20/%3d
+WAR:800dedd8	Decide the fate\nof %s
+WAR:800df110	Basic
+WAR:800df118	Evade
+WAR:800df120	Parry
+WAR:800df128	Body   0/%3d
+WAR:800df134	Body   5/%3d
+WAR:800df140	Body  10/%3d
+WAR:800df768	Stop %s\nfrom moving?
+WAR:800df7dc	Dazed
+WAR:800df7e4	Feast
+WAR:800df7ec	Sleep
+WAR:800df7f4	Fired
+WAR:800df7fc	Ill
+WAR:800df804	Hurt
+WAR:800df80c	Auto
+WAR:800df828	Go Easy
+WAR:800df830	Steady
+WAR:800df838	Mob
+WAR:800df840	Rush
+WAR:800df848	Body   5/%3d
+WAR:800df854	Body  10/%3d
+WAR:800df860	Body  15/%3d
+WAR:800df86c	Body  30/%3d
+WAR:800df878	Basic
+WAR:800df880	Volley
+WAR:800df888	Snipe
+WAR:800df890	Body  20/%3d
+WAR:800df89c	Heal Body
+WAR:800df8a8	Raise Men
+WAR:800df8b4	Heal
+WAR:800df8bc	 40/%4d Charm
+WAR:800df8cc	 60/%4d Charm
+WAR:800df8dc	 80/%4d Charm
+WAR:800df8ec	100/%4d Charm
+WAR:800df8fc	Move
+WAR:800df904	Charm
+WAR:800df90c	Attack
+WAR:800df914	Spell
+WAR:800df91c	Shoot
+WAR:800df924	Wreck
+WAR:800df92c	Fire
+WAR:800df934	Info
+WAR:800df93c	Body   0/%3d
+WAR:800df948	Body  40/%3d
+WAR:800df978	Please wait
+WAR:800dfa1c	Set the war funds
+WAR:800dfa38	Fort    %-6s
+WAR:800dfa48	Outlaws %8u
+WAR:800dfa54	Men     %8lu
+WAR:800dfa64	Gold    %8lu
+WAR:800dfa74	Hero    %-8s
+WAR:800dfa84	Ours
+WAR:800dfa8c	Enemy
+WAR:800dfa94	War at %s\nTurn %2d
+WAR:800dfaac	Your turn
+WAR:800dfae0	Turn %2d/30
+WAR:800dfdf4	Do Nothing
+WAR:800dfe00	Back to %s
+WAR:800dfe0c	Retreat
+WAR:800dfe1c	Body   5/%3d
+WAR:800dfe28	Choose an action\nfor %s
+WAR:800dfe44	Retreat %s?\nAre you sure?
+WAR:800dfe6c	Choose where\n%s moves
+WAR:800dfe8c	Choose who\n%s attacks
+WAR:800dffa4	Choose the target\nfor %s to shoot
+WAR:800e0104	Choose where %s\nsets the fire
+WAR:800e020c	Use sorcery?
+WAR:800e0388	Cause confusion?
+WAR:800e03a0	Choose the building\n%s wrecks
+WAR:800e040c	Place %s
+WAR:800e0424	Choose the outlaws\nto deploy
+WAR:800e0448	Outlaws chosen   /%2u
+WAR:800e0460	Finish placing\nthe outlaws?
+WAR:800e0480	%u more can be placed.\nKeep placing?
+WAR:800e04b4	Detail
+WAR:800e04fc	Status
+WAR:800e0504	Attacker
+WAR:800e050c	Defender
+WAR:800e0514	Band
+WAR:800e051c	Sortie
+WAR:800e0524	Wait
+WAR:800dfde4	Base
+WAR:800e052c	Overall:
+WAR:800e053c	Turn %2d/30
+WAR:800e0554	Goal: %s
+WAR:800e055c	%2d/%2d
+WAR:800e0568	%5lu
+WAR:800e0570	%3d
+WAR:800e0578	%6u
+WAR:800e05a8	   0 (deploy 5 at once)
+WAR:800e05c0	 400 (deploy 10 at once)
+WAR:800e05d8	 800 (deploy 15 at once)
+WAR:800e05f0	1200 (deploy 20 at once)
+WAR:800e0608	%u outlaws can deploy\nat once. Is that OK?
+WAR:800e0640	Place the camp.
+WAR:800deb14	Enemy attack!\nChoose a defense\nfor %s
+WAR:800deb88	A steady defense\nneeds 5 Body
+WAR:800deb60	A counter needs\n10 Body
+WAR:800deb3c	An iron wall\nneeds 20 Body
+WAR:800debf8	%s's %s\nroared through the air!
+WAR:800dec28	%s's %s\nblocked every attack!
+WAR:800dec4c	%s fell into confusion

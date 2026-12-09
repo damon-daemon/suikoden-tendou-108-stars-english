@@ -1,0 +1,73 @@
+PROG:800af148	None
+PROG:80010768	Gao Qiu has been brought to justice!
+PROG:80010780	%s has slain\nGao Qiu in fine style!
+PROG:80011610	is now possible.
+PROG:800116f4	Recruit this\nperson?
+PROG:80011aa4	%s in %d days
+PROG:80011d28	%s died in regret,\nhis work undone
+PROG:80011d4c	%s has lost the\nlast fort he held
+PROG:80011d74	In %d,\n%s\nwas destroyed.
+PROG:80011d8c	Liao, along with Song,
+PROG:80011da4	Song, invaded by Jin,
+PROG:800aef34	Hero
+PROG:800aef3c	Talent
+PROG:800aef44	Held
+PROG:800aef4c	Chief
+PROG:800aef54	Outlaws
+PROG:800aef60	--
+PROG:800aef68	Drunk
+PROG:800aef70	Hurt
+PROG:800aef78	Ill
+PROG:800aef80	Auto
+PROG:800aef88	Fired
+PROG:800aef90	Sleep
+PROG:800aef98	Feast
+PROG:800aefa0	Dazed
+PROG:800aefa8	Alias
+PROG:800aefb0	Might
+PROG:800aefbc	Skill
+PROG:800aefc4	Wits
+PROG:800aefcc	Body
+PROG:800aefd4	Loyal
+PROG:800aefdc	Status
+PROG:800aefe4	Spirit
+PROG:800aefec	Honor
+PROG:800aeff4	Mercy
+PROG:800aeffc	Valor
+PROG:800af004	Army
+PROG:800af00c	Men
+PROG:800af014	Morale
+PROG:800af01c	Charm
+PROG:800af024	Arms
+PROG:800af02c	Horse
+PROG:800af034	Ships
+PROG:800af03c	Traits
+PROG:800af044	Foot
+PROG:800af04c	Horse
+PROG:800af054	Naval
+PROG:800af05c	Job
+PROG:800af068	Weap.
+PROG:800af070	Gear
+PROG:800af078	Armor
+PROG:800af080	Mount
+PROG:800af088	Rank
+PROG:800af090	Fort
+PROG:800af098	Par
+PROG:800af09c	Kid
+PROG:800af0a0	Mate
+PROG:800af0a8	Bro.
+PROG:800af0b0	Sworn
+PROG:800121f4	Biography
+PROG:800af150	Wait
+PROG:800af164	Sort
+PROG:800af16c	Move
+PROG:800af174	Enemy
+PROG:80012218	Allies
+PROG:800af17c	All
+PROG:800af184	OK
+PROG:800af18c	Select
+PROG:80012224	Outlaw List
+PROG:80012230	No one is in this fort
+PROG:800af1f4	Wander
+PROG:800af204	--
+PROG:800af21c	None

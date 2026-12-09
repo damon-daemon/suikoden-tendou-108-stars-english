@@ -1,0 +1,1152 @@
+@17000
+One day Lu Da, a major of the Weizhou garrison command, stepped in to help a father and daughter whom a town butcher was extorting and, without meaning to, beat the butcher to death.
+
+@17001
+To escape his pursuers, Lu Da slipped into a temple, took holy orders and called himself Lu Zhishen.
+
+@17002
+But even as a monk, Lu Zhishen did not mend his ways. He neglected his devotions, and in the end he got drunk and ran riot.
+
+@17003
+After stirring up one incident after another on the road, Lu Zhishen at last reached the Great Xiangguo Temple in one piece.
+
+@17004
+One day, Lu Zhishen was holding a feast to reward his men...
+
+@17005
+Right, then! I'll show you my famous skill with the monk's staff!
+
+@17006
+Yeah! We've been waiting for this!
+
+@17007
+Here I go! Hyah!
+
+@17008
+Hmm, superb.
+
+@17009
+Hm? And who might you be?
+
+@17010
+I am Lin Chong, spear and staff instructor of the Imperial Guard.
+
+@17011
+Then you're the famous Panther Head, Lin Chong!\pFate must have brought us together. How about a cup of wine?
+
+@17012
+Then I gladly accept...
+
+@17013
+As they drank together, the two hit it off completely and swore an oath of brotherhood.
+
+@17014
+Master, terrible news!
+
+@17015
+What is it?!
+
+@17016
+The mistress has been seized by a scoundrel...
+
+@17017
+What?! Right, I'm going now!
+
+@17018
+Zhishen, forgive me, we'll drink again another time... I must go!
+
+@17019
+Hmm, I hope nothing is wrong...
+
+@17020
+Lin Chong saved his wife in time. But her pursuer was the adopted son of the villain Gao Qiu, and he would not let it drop.
+
+@17021
+And not content with that, he ordered the escort guards to do away with Lin Chong.
+
+@17022
+B-Boss, trouble!
+
+@17023
+What is it? Why the rush?
+
+@17024
+Master Lin Chong has been sentenced to exile!
+
+@17025
+What?! Then Lin Chong's life is in danger! I can't just sit here!
+
+@17026
+Huff... Huff...
+
+@17027
+(Lin Chong is worn out by now.)\p(Heh, time to finish him here.)
+
+@17028
+Sorry, but you die here. Don't hold it against us, though. These are the orders of Marshal Gao and his son.
+
+@17029
+Ugh, is this the end...
+
+@17030
+Hold it right there!
+
+@17031
+Waah!
+
+@17032
+Zhishen!
+
+@17033
+Lin Chong, I heard all about it.\pWell, now that I'm here, you can rest easy.
+
+@17034
+M-mercy!
+
+@17035
+Zhishen, thank you for saving me. But these men are not to blame. Please, let them go now.
+
+@17036
+Very well. But they might still try for your life. I'll escort you to your place of exile myself.
+
+@17037
+Hey, you lot! Up with you, and lend Lin Chong a shoulder, now!
+
+@17038
+Y-yes sir!
+
+@17039
+Having volunteered as escort, Lu Zhishen took his leave of Lin Chong and the guards when the place of exile drew near.
+
+@17040
+Yang Zhi came of a warrior family. A large birthmark on his face earned him the nickname Blue-Faced Beast.
+
+@17041
+Later an amnesty came. Yang Zhi went up to the capital to seek a new post, and even arranged an audience with Gao Qiu.
+
+@17042
+Excuse me.
+
+@17043
+Hmph. So you're the man petitioning to be reinstated? Let's see...
+
+@17044
+Regarding the present amnesty, I humbly beg to be reinstated...
+
+@17045
+Silence! You lost the Flower and Rock convoy, and then vanished without a trace, did you not?!
+
+@17046
+Slinking back now, and asking for your post?!\pOutrageous! Get out!
+
+@17047
+...Ugh.
+
+@17048
+With his hopes of a new post dashed, Yang Zhi's travel money slowly ran out. At his wits' end, he put his ancestral sword up for sale, but a street thug picked a quarrel with him, and Yang Zhi stabbed him dead.
+
+@17049
+Yang Zhi gave himself up and was exiled to Daming Prefecture. But the world is not all bad: Liang Shijie, the commander of Daming, took a liking to him and made him an officer.
+
+@17050
+Then, one day...
+
+@17051
+Lord Liang, you sent for me?
+
+@17052
+Yes. I have a task for you.\pCarry 100,000 strings of cash to Kaifeng as a birthday gift for Cai Jing. I trust you with it.
+
+@17053
+Sir... but there are many dangerous mountain forts between here and Kaifeng. With gold and treasure on the road, the bandits will never let it pass...
+
+@17054
+Then I'll give you a great many guards. How does that sound?
+
+@17055
+No, sir. It's safer to send a few picked men with a small load, disguised as traveling merchants, and deliver it quietly.
+
+@17056
+Very well, we'll do it your way. Deliver it safely and I'll promote you higher still.
+
+@17057
+Yes sir! I'll make preparations at once.
+
+@17058
+So Yang Zhi and his party disguised themselves as traveling merchants and set out for Kaifeng.
+
+@17059
+But the hot days dragged on, and they were forcing the pace to arrive in time for the birthday. By the time they reached Huangni Ridge, the worst stretch of the road, the soldiers were exhausted and ready to mutiny.
+
+@17060
+Captain, carrying these heavy loads under this blazing sun is killing us! Please let us rest here.
+
+@17061
+No! This is Huangni Ridge, famous for its bandits. We can't rest in a place like this!
+
+@17062
+Say what you like, we can't take another step. We're resting, and that's that.
+
+@17063
+Hey, you lot! Don't you understand "no"?! Damn it all... Can't be helped. A short rest, and then we move out at once.
+
+@17064
+Hey, let's take a rest here too.
+
+@17065
+Hm? Who are you?
+
+@17066
+We're on our way to Kaifeng to sell dates. In this awful heat, we thought we'd take a rest right here.
+
+@17067
+I see, traveling merchants like us. This is dangerous country, so I wondered... but you don't look like bandits.
+
+@17068
+Hey, what's in those buckets?
+
+@17069
+Wine, sir. I'm taking it to the village to sell.
+
+@17070
+Oh, good timing, I'm dying of thirst. Sell us a cup?
+
+@17071
+Hey! Don't you dare!\pWhat if there's knockout drug in it?! Go thirsty!
+
+@17072
+Oh, wine! Sell us a cup too.
+
+@17073
+Right away, sir.
+
+@17074
+Ahh, I was so thirsty, it's delicious!
+
+@17075
+(Gulp) Captain! Look, they're drinking it with such relish.\pThere can't be any drug in it.
+
+@17076
+Hmm, so it seems. All right, old man, sell us some too.
+
+@17077
+Right away, sir.
+
+@17078
+Hahaha, it really is good... wine... isn't... it... ah...
+
+@17079
+Hey! What's wrong with you?! Damn, it was drugged after all! Ugh... my body... won't... move...
+
+@17080
+Looks like it worked.
+
+@17081
+Yes, so it seems. Now let's take the treasure and be off...
+
+@17082
+And so the birthday convoy and its treasure fell to a scheme of Chao Gai and his six comrades.
+
+@17083
+After a while Yang Zhi came to, but it was too late. The date sellers were nowhere to be seen. He could not go back to Liang Shijie, and so set out on an aimless wandering.
+
+@17084
+Wu Song was magnificently built, peerless in strength, bold and plain, known as a stalwart. He was searching for his brother...
+
+@17085
+One day, as Wu Song drank at a tavern at the foot of a pass, the tavern keeper warned him. A man-eating tiger prowled those parts, he said, and it was dangerous to go on.
+
+@17086
+Leaving the tavern, he staggered up the pass and found a notice posted, as the keeper had said: "Tigers about. Danger." But...
+
+@17087
+Hmm, so there really is a tiger... Now what? I talked big to the tavern keeper, and I can't very well turn back now.
+
+@17088
+If it shows up, it shows up. I'll go on.
+
+@17089
+Whoa, here it comes for real! Damn, then bring it on!
+
+@17090
+Yaaah! This'll finish you!
+
+@17091
+Phew... That was close...
+
+@17092
+Word of the tiger slaying spread, and Wu Song became a hero overnight. For it he was made an officer of Yanggu County.
+
+@17093
+A few days later, in town, he chanced to meet his elder brother Wu Da, whom he had been searching for.
+
+@17094
+I'm so glad we found each other again. Come on, drink up!
+
+@17095
+Me too, Brother. But it's been a year since we parted. Why are you living in a place like this?
+
+@17096
+Well, after we parted I took a wife, but everyone made fun of me and said she was too good for me. It got hard to stay there, so I moved here.
+
+@17097
+Damn it, if I'd been there I'd have beaten those fools senseless. But I never knew you'd married!
+
+@17098
+Yes, let me introduce her. Jinlian!
+
+@17099
+Coming!
+
+@17100
+How do you do, I'm Pan Jinlian.\pWhy, you're Wu Song, the famous tiger slayer?!
+
+@17101
+(Compared to my timid, ugly little husband, what a manly figure!) (Hard to believe they're brothers.)
+
+@17102
+Dear, why don't we have Wu Song live here too?
+
+@17103
+Oh, that's a fine idea.\pWith my brother around I'll feel safer, and no one will make fun of me.
+
+@17104
+Wu Song moved in with them. But Wu Da's wife Pan Jinlian was a born flirt, and when Wu Da was out she tried to seduce Wu Song.
+
+@17105
+Meanwhile Pan Jinlian, unrepentant, took up with a herb seller named Ximen Qing and met him in secret whenever Wu Da was out.
+
+@17106
+Still, it was a blunder that Wu Da found out about us. If he tells his brother Wu Song, we're in trouble.
+
+@17107
+Say, why don't we just get rid of Wu Da and shut his mouth for good?
+
+@17108
+Yes, with Wu Song away, now's the perfect chance. When Wu Da comes home, make him drink this poison. Don't slip up!
+
+@17109
+Jinlian, I'm home.
+
+@17110
+Welcome home, dear. You must be tired. Have a drink.
+
+@17111
+Oh, how thoughtful of you today. Have you finally mended your ways? I'll gladly have one.
+
+@17112
+Ugh... It hurts... Jinlian... Gah!
+
+@17113
+...
+
+@17114
+Well done. Now run, before Wu Song gets back.
+
+@17115
+Brother, I'm back!
+
+@17116
+Brother...?!
+
+@17117
+Hang on, Brother!
+
+@17118
+Unforgivable... Who did this... Damn it, I won't let this pass!
+
+@17119
+Thus Wu Song vowed to avenge his brother, and became a demon of vengeance.
+
+@17120
+Lin Chong, nicknamed the Panther Head, was spear and staff instructor to the 800,000 Imperial Guards. With a staff in hand, it was said, no man in the army could better him, and his name was known throughout the land.
+
+@17121
+One day, passing a temple garden with his wife, he saw a monk showing off his skill with a monk's staff.
+
+@17122
+The monk's name was Lu Zhishen. As they talked, each saw a true hero in the other, and they swore an oath of brotherhood.
+
+@17123
+The two spent a happy while together... when a servant of Lin Chong's came running in.
+
+@17124
+Come on, be nice, won't you? Keep me company for a bit.
+
+@17125
+Let go of my hand! How dare you! I'll scream!
+
+@17126
+Heh, scream all you like. No one dares touch me. I'm Marshal Gao's adopted son, you know.
+
+@17127
+Stop! What are you doing to my wife?!
+
+@17128
+Dear, help me!
+
+@17129
+Hm? Why, it's Young Master Gao!...
+
+@17130
+Lin Chong, you... defying me, your superior! You'll pay for this!
+
+@17131
+Are you all right?
+
+@17132
+Yes.
+
+@17133
+Thank goodness.\pBut it worries me that Marshal Gao's adopted son has set eyes on you. I hope nothing comes of it...
+
+@17134
+From then on, Gao Yanei was completely smitten with Lin Chong's wife and wanted her by any means.
+
+@17135
+Excuse me.
+
+@17136
+Young Master Gao, did you want something?
+
+@17137
+Ah, Lu Qian. I'll come straight to the point. I'm the sort who can't rest until I get what I want, you see...
+
+@17138
+Is it about Lin Chong's wife?
+
+@17139
+Yes. I want you to help me with it.
+
+@17140
+But Lin Chong and I are sworn brothers. Please, find someone else...
+
+@17141
+Lu Qian! A superior's orders must be obeyed.\pSucceed, and I'll promote you.\pNot a bad deal for you either. Understood?
+
+@17142
+...Yes, sir. Understood. I'll take my leave.
+
+@17143
+Heh heh heh, Lin Chong! I'll make you pay soon enough!
+
+@17144
+And so, through Gao Yanei's scheming, Lin Chong was sentenced to exile in Cangzhou.
+
+@17145
+Though attacked on the way, Lin Chong reached the place of exile. There he lived alone in a hut as keeper of a fodder yard.
+
+@17146
+Phew, it's especially cold tonight. On a night like this, nothing beats a drink to warm up.
+
+@17147
+This must be Lin Chong's hut. Right, set it on fire!
+
+@17148
+Not even Lin Chong could survive this fire.\p...Now I can finally finish this assignment.
+
+@17149
+Phew, the wine has warmed me up. Time to head back and sleep.
+
+@17150
+Hm?
+
+@17151
+(My hut is on fire... Th-that's... Lu Qian!) (Those men... they're trying to kill me...)
+
+@17152
+Right, pull out!
+
+@17153
+Halt!
+
+@17154
+Lin Chong! You weren't in the hut?!
+
+@17155
+Lu Qian! What grudge do you bear me?
+
+@17156
+W-wait!\pMarshal Gao and Young Master Gao ordered me, I couldn't refuse, that's all!
+
+@17157
+Silence! All this time we were like brothers... Taste my blade!
+
+@17158
+Pushed past his limit, Lin Chong became a true outlaw. Cornered, he fled through the snow for Liangshan Marsh.
+
+@17159
+Shi Jin was the son of a wealthy farmer of Shijia Village in Huayin County, Huazhou. For the nine dragons tattooed all over his body, he was called Nine Dragons.
+
+@17160
+He had trained hard in the martial arts since boyhood. Then Wang Jin, a former Imperial Guard instructor lodging with them at the time, pointed out the flaws in his technique, and Shi Jin began to learn the eighteen arts of war from him.
+
+@17161
+Good. With this, I grant you full mastery.
+
+@17162
+Thank you.\pStill, I wish Master Wang could teach me far more... It's a pity you're leaving.
+
+@17163
+No, there is nothing more I can teach you.\pBesides, I can't impose on you here forever. If fate wills it, we shall meet again.
+
+@17164
+I look forward to that day. Please take good care of yourself...
+
+@17165
+Some time later, the bandits of Mt. Shaohua, led by Zhu Wu, Chen Da and Yang Chun, began to terrorize the district.
+
+@17166
+Shi Jin captured Chen Da, who had come raiding, but the loyalty of Zhu Wu and the others to their comrade moved him, and they became fast friends. From then on his ties with Mt. Shaohua grew ever closer.
+
+@17167
+Come, drink up, as much as you like today!
+
+@17168
+Much obliged. Then we won't hold back...
+
+@17169
+Young Master, trouble!
+
+@17170
+What is it? In the middle of the feast...
+
+@17171
+Never mind the feast! County officers have surrounded the manor!
+
+@17172
+What? Why?
+
+@17173
+Someone must have told them you're in league with the Mt. Shaohua bandits.
+
+@17174
+Damn! What do we do?!
+
+@17175
+Young Master, unlike us, you've done no wrong.\pSo you won't be dragged in, tie us three up and hand us to the yamen.
+
+@17176
+Nonsense! I'd be the laughingstock of the land. Live or die, we do it together, the four of us!
+
+@17177
+Everyone! Gather up the valuables! Then set fire to the manor!
+
+@17178
+Now, we break out through the gate!
+
+@17179
+So Shi Jin and his friends set the manor on fire, broke through the encirclement and narrowly escaped.
+
+@17180
+After wandering for some time, Shi Jin was welcomed by Zhu Wu and the others and settled on Mt. Shaohua...
+
+@17181
+Lu Zhishen had saved Lin Chong, but could no longer return to Kaifeng, and went on wandering.
+
+@17182
+One day Lu Zhishen knocked at the gate of the fort on Mt. Erlong in Qingzhou, looking for a place to settle.
+
+@17183
+With nowhere left to go, Lu Zhishen was brooding at the foot of Mt. Erlong...
+
+@17184
+Damn that Deng Long! Just because I beat him in a bout, he won't let me in. What a petty bastard!\pBut now I've got nowhere to go... What should I do?
+
+@17185
+(Hm, from here it's not far to Mt. Erlong.)
+
+@17186
+Hold it! Where did you come from?!
+
+@17187
+I might ask you the same, good monk. What are you doing here?
+
+@17188
+Shut up! I'm in a foul mood! Beat me and I'll tell you!
+
+@17189
+Hold on! You're quite a fighter. What's your name?
+
+@17190
+My name is Yang Zhi!
+
+@17191
+Then you're the famous Blue-Faced Beast, Yang Zhi? No wonder you're so skilled. Forgive my late introduction. I am Lu Da, a former garrison major, now a monk called Lu Zhishen.
+
+@17192
+What?! I have long heard of the mighty Lu Zhishen too! But what brings you here?
+
+@17193
+Well, I went to Mt. Erlong to ask to join, but their chief Deng Long is a petty man. He found one excuse after another and turned me away.\pSo I was brooding over what to do next.
+
+@17194
+I see... I was hoping to find shelter at Mt. Erlong myself... but from the sound of it, there's no chance.
+
+@17195
+Right. And I won't rest easy till I pay that Deng Long back somehow...
+
+@17196
+In that case, let's take Mt. Erlong ourselves.\pI know a man named Cao Zheng who runs a tavern nearby. If the three of us make a plan, we can't fail.
+
+@17197
+Ha, I like it! To that tavern, then, right away!
+
+@17198
+That night, Lu Zhishen and Yang Zhi laid their plan to take Mt. Erlong at Cao Zheng's tavern, and put it into action at once.
+
+@17199
+So you're the ones who caught Lu Zhishen?
+
+@17200
+Yes, sir. We run a tavern in the village at the foot of the mountain, and this monk kept coming to our shop and raving that he'd kill Lord Deng Long and take Mt. Erlong for himself,\pshouting all sorts of dangerous things...
+
+@17201
+So we made him drink drugged wine, and when he couldn't move, we tied him up and dragged him before Lord Deng Long.
+
+@17202
+Ha ha ha, well done, you two!
+
+@17203
+You rotten monk, you hurt me badly the other day! Today I'll make mincemeat of you! Prepare to die!
+
+@17204
+You're the one who should prepare to die!
+
+@17205
+What, your ropes... I see! You were in this together!
+
+@17206
+Too late to notice now!
+
+@17207
+Gah!
+
+@17208
+All of you, surrender! Give up and we'll spare your lives!
+
+@17209
+Deng Long's men all surrendered to Lu Zhishen and his friends. The three's plan to take Mt. Erlong had succeeded brilliantly.
+
+@17210
+After that, famous heroes such as the couple Zhang Qing and Sun Erniang, and Wu Song, joined Mt. Erlong one after another.
+
+@17211
+Chao Gai, headman of Dongxi Village, was chivalrous to the bone. He befriended the heroes of the land and looked after everyone with real care, so he was loved by many.
+
+@17212
+One day the Red-Haired Demon Liu Tang told him of the 100,000-string birthday convoy. Outraged, he plotted to seize it.
+
+@17213
+With the six others who joined, he tricked Yang Zhi and his men, knocked them out and made off with the convoy.
+
+@17214
+Everyone did their part, and we took the birthday convoy without a hitch. But what do we do now...
+
+@17215
+There is no telling when they will find out we are the culprits. It would be wise to think of a place to flee to, for when that day comes.
+
+@17216
+Chao Gai, trouble!
+
+@17217
+Oh, Song Jiang! What is it? Why the hurry...
+
+@17218
+The authorities have found out that you are the ringleader of the birthday convoy robbery! Constables will be sent here any moment.\pPlease flee from here as fast as you can.
+
+@17219
+Chao Gai, now that it has come to this, we have no time to lose.\pFor now, let us seek refuge at Liangshan Marsh.
+
+@17220
+Yes, let's do that.
+
+@17221
+Song Jiang, you came all this way to tell us. How can I ever thank you?
+
+@17222
+No thanks needed. Just please stay safe...
+
+@17223
+I'll repay this someday, I swear. Farewell...
+
+@17224
+Thanks to Song Jiang and his friends, Chao Gai's band escaped, reached Liangshan Marsh and met its chief, Wang Lun.
+
+@17225
+Welcome to Liangshan Marsh. I hear you wish to join our fort... Hmm...
+
+@17226
+(Hmm, this is bad. All seven are great stalwarts.) (If I let such men into Liangshan, my position is in danger.)\p(Best to find some excuse and send them away.)
+
+@17227
+You are kind to come, but...\pThis mountain is small and our provisions few. I am sorry, but I must ask you to leave...
+
+@17228
+Wait! There you go again, turning away the heroes of the land with that kind of talk! With a petty man like you as chief, Liangshan is finished! Prepare yourself!
+
+@17229
+Gwah!
+
+@17230
+From today, Chao Gai is the master of Liangshan!\pAnyone who objects will end up like Wang Lun!
+
+@17231
+Lin Chong, a newcomer like me cannot take the chief's seat. I beg you, be chief yourself.
+
+@17232
+No. I acted only because I was moved by your chivalry. I am no man for chief.\pChao Gai, famed across the land for wisdom, courage and chivalry, is the right master for Liangshan. Please accept.
+
+@17233
+Chao Gai, the others have no objection, so why not accept?
+
+@17234
+Very well. Humble as my abilities are, I accept.
+
+@17235
+Right, everyone!\pTonight we hold a grand feast to celebrate the start of the new Liangshan!
+
+@17236
+So Liangshan, with Chao Gai as its new chief, grew into a fort overflowing with chivalry.
+
+@17237
+In those days, in every region, many people were forced into the work called the Flower and Rock convoys: gathering famous trees and strange rocks for the palace gardens and hauling them to the capital. They suffered under the heavy labor.
+
+@17238
+And here around Jiangzhou, they were made to labor especially hard under a cold-hearted commander, Zhu Mian.
+
+@17239
+Ah, because of the Flower and Rock convoys, we can hardly find anything to eat...
+
+@17240
+That Zhu Mian, throwing his weight around in the name of the court. What a brute.
+
+@17241
+Shh. If Zhu Mian hears you say that, there'll be trouble.
+
+@17242
+Hey, you there! What are you talking about? Get moving!
+
+@17243
+(Flinch) Y-yes sir!
+
+@17244
+Li Jun, a ferryman on the Yangtze, was the local boss of the Jiangzhou area, known as River-Churning Dragon for his swimming.
+
+@17245
+Lately, though, Li Jun had been grieving for the people of Jiangzhou, who suffered under the Flower and Rock convoys.
+
+@17246
+Hmm, ever since Zhu Mian came to this town, the people seem to be suffering terribly.
+
+@17247
+Yes. And I hear that besides working the people like beasts on the Flower and Rock convoys, he sells salt he took from them at high prices and rakes in a fortune.
+
+@17248
+What?! I can't stand by for that.\pI'd like to teach him a lesson somehow...
+
+@17249
+Brother Li Jun, why not steal that salt and wipe the smirk off his face?
+
+@17250
+Ha, I like that! Right, we move tonight!
+
+@17251
+That night, Li Jun and his men sneaked into Zhu Mian's residence and succeeded in stealing the salt.
+
+@17252
+Here, we got back the salt Zhu Mian took from you.\pAnd it's not much, but use this money to buy some food.
+
+@17253
+Ohh... Master Li Jun, thank you so much.
+
+@17254
+That's Master Li Jun for you!\pBy now Zhu Mian must be turning pale over his stolen salt, eh?
+
+@17255
+Brother Li Jun! Zhu Mian's here!
+
+@17256
+Hey, Li Jun! You stole my salt! You know what's coming to you, don't you?!
+
+@17257
+Is that so? All I did was take it from a crooked official and return it where it belonged. I've done nothing wrong.
+
+@17258
+What?! You insolent...!
+
+@17259
+You lot! Seize Li Jun and his men!
+
+@17260
+Not so fast!
+
+@17261
+Now it's your turn.
+
+@17262
+Y-you... You'll pay for this!
+
+@17263
+Hm, he won't be able to try anything for a while now.
+
+@17264
+Heh heh, serves Zhu Mian right!
+
+@17265
+Master Li Jun, thank you so much. Now we can live in peace.
+
+@17266
+So Li Jun won the hearts of the people, and became a great power in the region.
+
+@17267
+Li Ying, nicknamed Sky-Striking Eagle, was a master of five flying knives, famous as a gallant gentleman who loved chivalry.
+
+@17268
+Li Ying's Li Manor lay below Dulong Ridge. Three villages stood there: Zhu Manor in the middle, Hu Manor west, Li Manor east.
+
+@17269
+But the long friendship among the three manors was about to change...
+
+@17270
+Master, excuse me. There are some people I would like you to meet today...
+
+@17271
+Oh, who might they be? Show them in.
+
+@17272
+How do you do, I am Yang Xiong. And this is my sworn brother...
+
+@17273
+Shi Xiu, at your service.
+
+@17274
+Well, well, welcome to our Li Manor.
+
+@17275
+The truth is, we came to ask a favor of you, Master Li Ying. We were drinking at a tavern in Zhu Manor when our companion, a man called Shi Qian, stole a chicken from that house and ate it...\pThe people of Zhu Manor were furious and seized him.
+
+@17276
+So we thought that if we asked you, Master Li Ying, the village head of Li Manor,\pthey would listen and give Shi Qian back...
+
+@17277
+If that is all, it is an easy favor.\pLi Manor and Zhu Manor are like brothers.\pThey will surely clear up the misunderstanding and return Shi Qian. Please make yourselves comfortable here until then.
+
+@17278
+Du Xing, take this letter to Zhu Manor.
+
+@17279
+Understood. I'll go at once.
+
+@17280
+But time passed, and Du Xing did not come back.
+
+@17281
+Du Xing is late... Perhaps they are treating him to wine over there.
+
+@17282
+Master, I'm back.
+
+@17283
+Oh, you took your time. Hm? Where is Shi Qian? What happened?
+
+@17284
+Happened?! You won't believe it!\pFar from returning Shi Qian, when I handed over your letter they tore it to pieces without even looking at it!\pWorse, they said they would haul you in as a Liangshan bandit!
+
+@17285
+What?! Damn those Zhu Manor people!\pForgetting all our old ties, with such insolence! I won't let it pass!\pI'll ride in there and settle this myself! Du Xing, ready my horse!
+
+@17286
+From this small incident, the clouds of war suddenly gathered over peaceful Dulong Ridge.
+
+@17287
+Mt. Mangdang rises in Pei County, Xuzhou. Long ago, Liu Bang, the founder of Han, is said to have raised his army there. On this steep peak stood a fort where three chiefs ran wild with 3,000 followers.
+
+@17288
+The leader was Fan Rui. He became a Taoist in his youth, and his use of sorcery earned him the nickname Demon King of Chaos.
+
+@17289
+Mt. Mangdang has gathered quite a few men, hasn't it? It's getting lively.
+
+@17290
+Yeah, with this many men, we needn't fear even the government troops.
+
+@17291
+But isn't Liangshan worse than government troops now? Since Chao Gai took over, they say heroes flock there from all over.
+
+@17292
+Pah, what's Liangshan to us?\pEven if they attack, they'll be helpless before my sorcery. Better yet, we'll make them our men and make our name ring across the land!
+
+@17293
+Ha ha, quite right.
+
+@17294
+If it comes to a fight with them, I'll treat them to my famed flying knives.
+
+@17295
+Chief, the scout who just got back reports...\pLiangshan's army is preparing to attack Mt. Mangdang.
+
+@17296
+Heh heh heh, they've come at last.\pEveryone, let's show the Liangshan crowd our strength!
+
+@17297
+Song Jiang, a clerk (a minor official) of Yuncheng County, spared no wealth to help anyone in trouble, and so was nicknamed Timely Rain, or Protector of Justice. He was friends with heroes across the land.
+
+@17298
+One day an official called He Tao came to see Song Jiang.
+
+@17299
+How do you do. I am He Tao, a bandit-catching officer of Jizhou Prefecture.
+
+@17300
+How do you do, I am Song Jiang. And what brings you here today?
+
+@17301
+Well, you have heard of the robbery of the birthday convoy at Huangni Ridge, I take it?
+
+@17302
+Yes. Thieves disguised as date sellers made off with treasure worth 100,000 strings of cash, did they not?
+
+@17303
+That's the one. We have finally traced the ringleader.
+
+@17304
+Oh? Who is it?
+
+@17305
+Chao Gai, who lives right here in Yuncheng County.
+
+@17306
+!
+
+@17307
+So I must inform the governor here at once.\pClerk Song Jiang, would you arrange an audience for me?
+
+@17308
+...I see.\pThat man is a scoundrel, hated by everyone around here. Let's catch him and give him a thrashing right away.\pBut unfortunately, the governor is taking his rest just now.\pWhen he comes out I'll fetch you, so please wait here.
+
+@17309
+I see, much obliged. Then I leave it to you.
+
+@17310
+Then, if you'll excuse me.
+
+@17311
+(This is serious. Chao Gai is my dearest friend.)\p(Once he's caught, it's too late.)\p(I must warn Chao Gai...)
+
+@17312
+Song Jiang hurried to Chao Gai's home and warned him and his men. Thanks to that, they escaped safely to Liangshan.
+
+@17313
+And so Song Jiang put Chao Gai and his men in his debt.
+
+@17314
+Later Song Jiang lent money to a mother and daughter, took the daughter, Yan Poxi, as mistress and housed both apart.
+
+@17315
+But Song Jiang had no interest in women, and lately he had almost stopped visiting Yan Poxi.
+
+@17316
+One day Song Jiang was dragged to the separate house by Yan Poxi's mother and stayed the night, but carelessly left behind a letter of thanks from Chao Gai of Liangshan, and Yan Poxi saw it.
+
+@17317
+Hmph, so Song Jiang is in league with the Liangshan bandits. And it says here he's to be sent 100 taels of gold in thanks. Heh, how interesting. Maybe I'll use this to blackmail him.
+
+@17318
+Hey, I seem to have left something behind...
+
+@17319
+Would this letter be what you forgot?
+
+@17320
+...! You... did you read that letter?
+
+@17321
+Heh, I wonder what would happen to you if I took this letter to the yamen...
+
+@17322
+N-not that! Please, I beg you!
+
+@17323
+Then you'll do as I say.
+
+@17324
+All right. What do you want?
+
+@17325
+First, divorce me and let me be with Master Zhang Wenyuan.
+
+@17326
+All right, agreed.
+
+@17327
+Second, hand over the 100 taels in this letter, every last one.
+
+@17328
+...That I cannot do. I did not accept that gold. I sent it back.
+
+@17329
+Liar. If you won't hand it over, I'm taking this to the yamen! Bye now.
+
+@17330
+Wait! I've put up with you long enough... No more!
+
+@17331
+Eek!
+
+@17332
+Thus, in a fit of rage, Song Jiang killed Yan Poxi, and to escape the officers' pursuit he became a wanderer.
+
+@17333
+Li Kui was a brawler known as Black Whirlwind, living as he pleased in his native Yishui County.
+
+@17334
+In Yishui County, a vicious usurer was preying on the good people.
+
+@17335
+Hey, hey, the deadline passed long ago!\pPay back the money I lent you, every coin, right now!
+
+@17336
+Please, wait just one more day!
+
+@17337
+Shut up! How many days do you think I've waited?! If you can't pay now, your daughter will work it off for me!
+
+@17338
+No! Father, help me!
+
+@17339
+Please! I'll pay you back, I swear! Just spare my daughter...
+
+@17340
+Shut up! Boys, we're going!
+
+@17341
+U-ugh...
+
+@17342
+Heh, that went well... With just a little threat, everything goes my way.
+
+@17343
+Ow! Hey, you're in the way! Move it!
+
+@17344
+What'd you say, punk? Who do you think you're talking to? Out of my way!
+
+@17345
+I don't give way even to the Son of Heaven!\pIf you won't move, meet my axe.
+
+@17346
+Enough lip out of you, you bastard!
+
+@17347
+Hey, get him!
+
+@17348
+Now it's your turn.
+
+@17349
+W-wait! I was wrong!
+
+@17350
+W-waaah!
+
+@17351
+...\p(Got carried away, and now this is a fine mess. Better run quick.)
+
+@17352
+Are you perhaps Li Kui, the Black Whirlwind?\pYou saved us. How can I ever thank you...
+
+@17353
+Hm? Don't know what you mean, but I'm in a hurry. See ya.
+
+@17354
+Um...
+
+@17355
+Soon the officers rushed in to arrest Li Kui, but he had already fled his home.
+
+@17356
+Meanwhile the father and daughter went to the governor, told how Li Kui had saved them, and begged him to pardon Li Kui.
+
+@17357
+I have indeed long heard of that usurer's bad name... Hmm.
+
+@17358
+(They say the town has been peaceful since that usurer disappeared.) (And I did get a small bribe... I'll handle this quietly.)
+
+@17359
+Very well, I shall pardon Li Kui's crime. Release his brother Li Da from jail as well.
+
+@17360
+Th-thank you!
+
+@17361
+Now we have repaid Master Li Kui, at least a little.
+
+@17362
+So a pardon was granted, but Li Kui had no way of knowing how it came about. He went on drifting from place to place, stirring up trouble wherever he went...
+
+@17363
+All right. I'll give it a try.
+
+@17364
+The abbot finally ran out of patience and packed him off to the Great Xiangguo Temple in Kaifeng to be rid of him.
+
+@17365
+Shunted off to keep the vegetable garden, he made the thugs who raided it grovel on day one and lived a carefree life.
+
+@17366
+This man wanted Lin Chong's wife by any means, and in the end schemed to have Lin Chong exiled.
+
+@17367
+And unable to return to Kaifeng, where Gao Qiu held sway, he took to the road as a wanderer.
+
+@17368
+He rose young as an officer, but lost a Flower and Rock convoy and went into hiding.
+
+@17369
+From then on, Yang Zhi came to be trusted more and more by Liang Shijie...
+
+@17370
+But Wu Song only laughed and would not take it seriously.
+
+@17371
+Upright Wu Song scolded her flirting and, pleading yamen work, stayed away from his brother's house for a while.
+
+@17372
+But in time Wu Da found out about the affair...
+
+@17373
+Lin Chong was so taken by the brilliance of the technique that he sent his wife ahead and stood there watching.
+
+@17374
+Lin Chong's wife was in danger, the servant said. Lin Chong rushed off to save her, but...
+
+@17375
+And so he hatched a plot to bring Lin Chong down.
+
+@17376
+And not content with that, Gao Yanei ordered Lu Qian to assassinate Lin Chong.
+
+@17377
+And within a mere half year he mastered all the secrets.
+
+@17378
+But Deng Long, chief of the fort, was wary of so formidable a man and refused him entry.
+
+@17379
+And it grew into a fort rivaling Liangshan Marsh, but...
+
+@17380
+The three manors had sworn a pact among themselves to guard against an attack from Liangshan.
+
+@17381
+And in time it grew into a great war that drew in Liangshan as well.
+
+@17382
+Meanwhile Yan Poxi, glad that Song Jiang never came, was carrying on with a man named Zhang Wenyuan.
+
+@17383
+With no other choice, the county governor tried to settle the matter by jailing Li Kui's brother Li Da in his place.
+

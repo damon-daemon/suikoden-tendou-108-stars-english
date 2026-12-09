@@ -1,0 +1,52 @@
+SL:800debc0	Up=NE
+SL:800debb4	Up=NW
+SL:800debac	Watch
+SL:800deba4	Ask
+SL:800deb9c	Skip
+SL:800deb90	Stereo
+SL:800deb84	Mono
+SL:800deb7c	ON
+SL:800deb74	OFF
+WAR:800dfd4c	Rule this\nfort?
+SL:800deeb0	Unused
+SL:800deec4	:
+SL:800deec0	:
+SL:800deebc	:
+SL:800def0c	Save
+SL:800def04	Load
+SL:800deefc	Format
+SL:800deef4	Check
+SL:800def14	Read
+SL:800def20	No Memory Card in slot 1 or 2.\nYou cannot save or load\nlike this.
+SL:800def68	No Memory Card in slot %s.\nSlot %s%s %s unavailable.
+SL:800defa4	The Memory Card in slot %s\nis not formatted.
+SL:800defcc	The Memory Card in slot %s\nis not formatted.\nSlot %s%s %s unavailable.
+SL:800df00c	The Memory Cards in slots 1 and 2\nare not formatted. You cannot\nsave or load like this.
+SL:800df058	Failed to format the\nMemory Card in slot %s.
+SL:800df080	The Memory Card in slot %s was\nremoved during formatting.
+SL:800df0ac	Format the Memory Card?
+SL:800df0cc	The Memory Card in slot %s\nis damaged.\nInsert another Memory Card.
+SL:800df10c	The Memory Cards in slots 1\nand 2 lack free blocks.\nInsert another Memory Card,\nor delete unneeded data in the\nMemory Card manager.
+SL:800df184	The Memory Card in slot %s\nlacks free blocks.\nCannot save to slot %s.
+SL:800df1c8	The Memory Card in slot %s\nalready holds data.
+SL:800df1f4	Save the game?
+SL:800df210	Save over this data?
+SL:800df238	Failed to write the data.
+SL:800df258	The Memory Card was removed\nwhile writing.
+SL:800df284	Save again?
+SL:800df29c	You cannot save like this,\nbut you can still play.
+SL:800df2cc	%s is not possible.\nInsert another Memory Card.
+SL:800df304	No data on the Memory\nCards in slots 1 and 2.\nCannot load.
+SL:800df33c	No data on the Memory Card\nin slot %s.\nCannot load from slot %s.
+SL:800df37c	Failed to read the data.
+SL:800df39c	The Memory Card was removed\nwhile reading.
+SL:800df3c8	The data is damaged.
+SL:800df3dc	Load again?
+SL:800df3f4	Load this data?
+SL:800df418	%s complete.
+SL:800df42c	Cannot load like this.\nInsert a Memory Card.
+SL:800df464	The Memory Card in slot\n%s was removed.\n%s canceled.
+SL:800df494	A Memory Card was\ninserted in slot %s.\n%s canceled.
+SL:800df4c4	%s canceled.
+SL:800df4d4	Checking the Memory\nCard in slot %s...
+SL:800df4f4	Slot %s%s %s in progress.\nDo not remove the Memory\nCard or the controller.

@@ -1,0 +1,84 @@
+CMD:800dfda0	Choose a facility to build\n\nBuild cost:  %3d (each)\n(Base gold: %7d)
+CMD:800dffa0	Choose a site\nfor the %s
+CMD:800dff84	Choose where\n%s will work
+CMD:800dff64	Choose land for\n%s to clear
+CMD:800dff40	Choose land for\n%s to hunt on
+CMD:800dff20	Choose where to\nassign %s
+CMD:800e005c	Choose an outlaw\nto build the %s
+CMD:800e0028	Choose an outlaw to\nwork at the %s\n\nStat: %s\nJob: %s
+CMD:800e0008	Choose an outlaw\nto clear land
+CMD:800dffe8	Choose an outlaw\nto hunt
+CMD:800dffc0	Choose an outlaw to\nassign there
+CMD:800e0080	Not enough gold at base.\nBuilding costs 200 gold\nper man.\n(Base gold: %d)
+CMD:800e00d4	No one has taught you\nhow to hunt.\n\nTeacher: an outlaw of\nHillman rank 1 or up
+CMD:800e0128	You cannot hunt on land\nwith forest level E.
+CMD:800e0154	This fort has no outlaw\nable to take that duty.
+CMD:800e0250	The feast will last 10\ndays from today.\nIs that OK?\n\n Guests: %7d\n Cost: %7d\n(Base gold: %7d)\n
+CMD:800e03e4	The weakest of the fierce\nbeasts, so easy to hunt.\nIt is very agile.
+CMD:800e0384	Despite its bulk, it has\nmiddling strength. Slow\nand heavy, it comes to\nvillages and waters for\nfood.
+CMD:800e033c	The strongest of the fierce\nbeasts. It fears no man,\nso it is a real menace.
+CMD:800e0438	Few
+CMD:800e0430	Normal
+CMD:800e0428	Many
+CMD:800e0450	Balanced
+CMD:800e0448	Domestic
+CMD:800e0440	Military
+CMD:800e05c0	Fort
+CMD:800e05b8	Heroes
+CMD:800e05ac	Outlaws
+CMD:800e05a4	Men
+CMD:800e059c	Chief
+CMD:800e0594	Pop.
+CMD:800e058c	Arms
+CMD:800e0584	Horses
+CMD:800e057c	Ships
+CMD:800e0574	Charms
+CMD:800e056c	Gold
+CMD:800e0564	Food
+CMD:800e05d8	E
+CMD:800e05d4	D
+CMD:800e05d0	C
+CMD:800e05cc	B
+CMD:800e05c8	A
+CMD:800e07d0	Develop
+CMD:800e07c8	Patrol
+CMD:800e07c0	Staff
+CMD:800e07b8	Envoys
+CMD:800e07b0	Military
+CMD:800e07a8	Plots
+CMD:800e07a0	Assign
+CMD:800e0798	Rest
+CMD:800e0790	Info
+CMD:800e0788	Entrust
+CMD:800e07f0	Build
+CMD:800e07e8	Work
+CMD:800e07e0	Clear
+CMD:800e07d8	Hunt
+CMD:800e0800	Recruit
+CMD:800e07f8	Reward
+CMD:800e0838	Goodwill
+CMD:800e082c	Ally
+CMD:800e0820	Break Pact
+CMD:800e0814	Provoke
+CMD:800e0808	Demand
+CMD:800e0854	Theft
+CMD:800e084c	Drug Wine
+CMD:800e0844	Rescue
+CMD:800e08c4	Trade
+CMD:800e08bc	Feast
+CMD:800e08b4	Oath
+CMD:800e08ac	March
+CMD:800e08a4	Transfer
+CMD:800e089c	Policy
+CMD:800e08d4	Move
+CMD:800e08cc	Haul
+CMD:800e0b48	Song's wealth is tempting.
+CMD:800e0b30	Begin mobilizing the troops!
+CMD:800e0b10	March the army to\nthe Song border!
+CMD:800e0ad8	War preparations are done.\nNow we can invade\nSong at any time.
+CMD:800e0a9c	The time has come to destroy Song.\nGreat Jin will rule the\nCentral Plain!
+CMD:800e0c30	Emperor Taizong of Jin\nseems greatly interested\nin the wealth of Song.
+CMD:800e0bf8	Emperor Taizong of Jin\nseems to be planning\nan invasion of Song.
+CMD:800e0bc0	Jin's plans to invade\nSong seem to be\nsteadily advancing.
+CMD:800e0b88	The Jin army's invasion\nof Song is only a\nmatter of time.
+CMD:800e0b60	The Jin army has begun\nits invasion of Song.

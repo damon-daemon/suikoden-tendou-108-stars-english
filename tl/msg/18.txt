@@ -1,0 +1,420 @@
+@18000
+I'll answer anything I can.\nJust ask!
+
+@18001
+If there's anything else you\nneed to know, ask me again.
+
+@18002
+What do I do? (Basics)
+
+@18003
+Who's out there? (People)
+
+@18004
+So many facilities (Facilities)
+
+@18005
+Trouble! (Running a fort)
+
+@18006
+Running short (Supplies)
+
+@18007
+It's war! (Battle)
+
+@18008
+What's my role?
+
+@18009
+What should I aim for?
+
+@18010
+How do I beat Gao Qiu?
+
+@18011
+How do I get the edict against Gao Qiu?
+
+@18012
+Can it all be over for me?
+
+@18013
+When will Jin invade?
+
+@18014
+Give me a quick run-through of the game
+
+@18015
+Time passes while I do nothing...
+
+@18016
+How do I stop time?
+
+@18017
+How do I speed time up or slow it down?
+
+@18018
+What kinds of people are there?
+
+@18019
+What can outlaws do?
+
+@18020
+What can only heroes do?
+
+@18021
+Tell me about Body
+
+@18022
+What are Honor, Mercy and Valor?
+
+@18023
+What is a job?
+
+@18024
+What jobs are there?
+
+@18025
+Who exactly are you?
+
+@18026
+Tell me about facilities
+
+@18027
+Tell me about the base
+
+@18028
+Tell me about Fields
+
+@18029
+Tell me about the Fishery
+
+@18030
+Tell me about the Market
+
+@18031
+Tell me about the Tavern
+
+@18032
+Tell me about the Bazaar
+
+@18033
+Tell me about Barracks
+
+@18034
+Tell me about the Drill Yard
+
+@18035
+Tell me about Outposts
+
+@18036
+Tell me about the Smithy
+
+@18037
+Tell me about the Pasture
+
+@18038
+Tell me about the Shipyard
+
+@18039
+Tell me about the Temple
+
+@18040
+Tell me about the Clinic
+
+@18041
+Tell me about Fences
+
+@18042
+Tell me about Traps
+
+@18043
+Which facilities matter most?
+
+@18044
+What order do I build in?
+
+@18045
+Who should build my facilities?
+
+@18046
+Where should I build?
+
+@18047
+I can't build some facilities. Why?
+
+@18048
+How much of the output do I get?
+
+@18049
+Why isn't facility food delivered to me?
+
+@18050
+My Fame won't rise. What's missing?
+
+@18051
+An outlaw fell asleep at work. Help?
+
+@18052
+I want allies, but no talent turns up.
+
+@18053
+What should I look for in recruits?
+
+@18054
+Do Lasses and Beaus recruit better?
+
+@18055
+A talent joined me over drinks. Why?
+
+@18056
+Loyalty won't rise. How do I win them over?
+
+@18057
+Who are the strangers wandering around?
+
+@18058
+Enemies keep drugging my wine. Help?
+
+@18059
+Wild beasts are rampaging. What now?
+
+@18060
+An ally is ill or wounded. Is he okay?
+
+@18061
+An ally was taken prisoner. Can I save him?
+
+@18062
+Another band demands goods. What now?
+
+@18063
+How do I set policy for other forts?
+
+@18064
+Food isn't growing. How do I get more?
+
+@18065
+What if the base runs out of food?
+
+@18066
+I need gold. How do I get more?
+
+@18067
+What if the base runs out of gold?
+
+@18068
+No gold, no food, nothing to trade. Now what?
+
+@18069
+Short on Arms. How do I get more?
+
+@18070
+Short on Horses. How do I get more?
+
+@18071
+Short on Ships. How do I get more?
+
+@18072
+Short on Charms. How do I get more?
+
+@18073
+What order for Arms, Horses, Ships, Charms?
+
+@18074
+You're a "hero", one of the most trusted outlaws in Song. You've broken the law now and then, and you're wanted for it, but you're loyal and brave and can't stand crookedness.\pThe worst evil in this land is the corrupt ministers who run the government. Striking them down is your destiny.\nBetween us, you're one of the 108 demon stars of Heaven, reborn.
+
+@18075
+Your destiny is to bring down the corrupt minister Gao Qiu. To beat him, you must march on the capital, Kaifeng. That takes a lot of work, but I'll cheer you on, so do your best!
+
+@18076
+March on the capital, Kaifeng, and either drive Gao Qiu out or capture him. Then you win. You and your men will be honored forever as the heroes who saved Song.\pBut to march on Kaifeng, where the Emperor lives, you need an imperial edict against Gao Qiu. Be careful!
+
+@18077
+The Emperor can't tell whether you're an outlaw who harms Song or a hero who'll save it. Raise your Fame and word will reach his ears, and he'll surely come to trust you.\pTo win the edict against Gao Qiu you need very high Fame (1000).
+
+@18078
+If you're captured by the enemy or killed, it's all over.\nAlso, Jin, the horse people of the north, keeps making ominous moves. If Jin invades, Song as it is now can't possibly win. You must destroy the corrupt ministers and save Song before Jin comes.
+
+@18079
+If Jin invades, Song is finished. You have to beat Gao Qiu first.\nBetween us: if Song has no hero with high Fame, Jin seems to put off its invasion. But once it starts preparing, it invades on schedule. If Jin starts moving, an invasion is certain. Jin invasions peak from the late 1120s into the 1130s.
+
+@18080
+If you're wandering, pick a fort to raise your banner at and head there. Once you're its master, gather allies and build facility after facility to make the fort grand.\pThen build up your military and take other forts one after another, and your band will grow. Growing forts and winning wars raise your Fame. Then get the edict from the Emperor and face Gao Qiu.
+
+@18081
+Even if you do nothing, time flows slowly. But no need to rush. Once you give your outlaws an order, it takes quite a while to be carried out.\pUse that time to think about what to do next. If you want a break yourself, just stop time.
+
+@18082
+To stop time, give any order. While you're giving an order, time stays stopped.
+
+@18083
+Change "Speed" under Options in the basic commands to change how fast time passes. Speed it up when you're waiting for your allies to finish work.
+
+@18084
+People are heroes, outlaws or talents. A hero, like you, is an outlaw leader out to topple Gao Qiu. Teaming up with other heroes can be a good idea.\pOutlaws serve a hero and do all kinds of work on his orders.\nTalents belong to no band. Recruit one and he becomes an outlaw.
+
+@18085
+Outlaws can do almost everything you want: improve your forts, attack enemy forts, anything. At first, though, they can do only so much.\pGather outlaws of many jobs and they can do more.
+
+@18086
+A hero leads outlaws, so a hero can give them orders. Building facilities and going to war are the hero's decisions. Answering envoys from other bands is his job too.\pThink of a hero as the will of the band. It's a heavy duty! Of course, he can also work like an outlaw.
+
+@18087
+Work uses up Body. When it runs low, a person quits working on his own and falls asleep on the spot. When Body recovers, he works again. Fine usually, but watch it in war!\pAt 10 Body or less he can't move, and if an attack brings Body to 0, he's captured. So recover Body before war, and watch everyone's Body during it, or you'll lose dear allies.
+
+@18088
+Honor, Mercy and Valor show how a person lives, and that decides how well people get along. For example, a hero with high Honor easily recruits talents with high Honor, and their Loyalty should stay high afterward.
+
+@18089
+A job shows what work suits a person. A Player, for example, suits the Bazaar.\nMore important, some tasks (commands) only open up once you have an outlaw with the related job. A band with no Player yet can't build a Bazaar.\nGathering allies of many jobs is how forts grow.
+
+@18090
+Everyone has a job. There are 15: Outlaw, Trader, Artisan, Farmer, Player, Scholar, Taoist, Doctor, Thief, Hillman, Sailor, Brewer, Lass, Beau and Wrestler. Some people have two.\pJobs go up to rank 5. Doing work that suits the job earns experience and raises the rank. A Trader, say, should work at the Market.
+
+@18091
+Ahem. I may not look it, but I'm a heavenly maiden sent by the Mystic Lady of the Ninth Heaven to help you. Surprised?
+
+@18092
+In facilities, the fort's people work, making and selling things. Fields grow food, for instance. There are also facilities for war, like Barracks to gather men.\nWithout facilities you can't stock supplies or fight. Which ones to build, and how many, is hugely important. Don't forget!
+
+@18093
+The base is the symbol of a fort. Every fort has exactly one. If your base is wrecked completely in war, you lose on the spot. That's how important it is. Damage to the base mends itself.\nAll taxes gather at the base; you'll see carts heading there. Outlaws equip Arms, Horses, Ships and Charms there, and enemy prisoners are held there.
+
+@18094
+Fields produce food. You can build them anywhere and they yield more than a Fishery, but the harvest comes only twice a year, spring and fall, and disasters hit them hard.\pBuild Fields on fertile land. Building needs a Farmer, and working there raises Might. A must from start to finish.
+
+@18095
+A Fishery produces food like Fields. It can be built only by water and each harvest is small, but it comes four times a year, so on the right site it can beat Fields.\pBut build too many and the fish run low, so the harvest drops. There's a limit.\nBuild where there's plenty of water around. Needs a Sailor; working there raises Skill.
+
+@18096
+The Market earns gold. Other facilities earn gold too, but the Market earns the most. It also livens up its surroundings, speeds growth and steadies prices.\pBuild it where there are many roads and facilities around. Needs a Trader; working there raises Wits. It speeds your fort's growth, so build at least one.
+
+@18097
+The Tavern earns gold. Less than the Market, but it has a bigger charm: it draws talents. The more Taverns and Bazaars, the more talents visit your fort.\pThey drink and play there: the perfect chance to recruit them!\nBuild it where there are many roads. Needs a Brewer; working there raises Wits.
+
+@18098
+The Bazaar earns gold, less than the Market. Like the Tavern, it draws talents. They play there awhile, giving you more chances to recruit.\pBuild it where there are many roads. Needs a Player; working there raises Skill.\nBazaar and Tavern are much alike. Only the job needed and the stat raised differ.
+
+@18099
+Barracks gather men. You need men for war, but be careful building Barracks. Men gather there, and they eat food too.\pSo build Barracks before you can grow much food and you're in trouble.\nBuild near lively places, roads, rivers or lakes, where men gather easily. Near the base or a Drill Yard is handy for arming them.
+
+@18100
+The Drill Yard raises the morale of men. However many you gather, they're useless untrained. Unlike Barracks, it eats no food, so no worry there.\pEach Drill Yard trains only one outlaw at a time, so build more as your allies grow. Build near the base or Barracks for easy travel. Needs a Wrestler, or an Outlaw of rank 2 or up.
+
+@18101
+Outposts are used only in war. With one built, you can also deploy from it when attacked. Build it on the side enemies attack from. Needs an Outlaw of rank 3 or up.
+
+@18102
+The Smithy makes Arms, which make your men stronger. Arms reach the base four times a year. Forts differ in iron; more iron helps the Smithy grow.\pBuild it near plenty of water and trees. Needs an Artisan; working there raises Skill.\nArms can be bought by trading too, but with more Smithies they seem cheaper.
+
+@18103
+The Pasture makes Horses. With Horses, outlaws move farther in war, and those with Horse aptitude hit harder. Horses reach the base twice a year, spring and fall.\pBuild it near many trees. Needs a Hillman; working there raises Skill.\nIt grows slower than the rest, so for now have Hillmen work there.
+
+@18104
+The Shipyard makes Ships. In war, if you have fewer Ships than men, men drop out every time you enter a river or lake. Ships reach the base four times a year.\pIron varies by fort; more helps it grow. Build it only by water, near trees and water. Needs an Artisan of rank 2 or up; working there raises Skill.
+
+@18105
+The Temple is a Taoist temple that makes Charms. In war, Charms restore Body, raise men, or work sorcery. They reach the base four times a year.\pBuild it near many woods and forests. Needs a Taoist; working there raises Wits.\nWithout Taoists or high-Wits outlaws working, it hardly grows.
+
+@18106
+The Clinic earns gold, though not much. Its real worth is curing ill or wounded outlaws at once. When plague spreads or enemies plot with drugged wine, you'll be glad of it.\pBuild near a road. Needs a Doctor, and there aren't many, so it's precious. Working there raises Wits.\nWithout Doctors or high-Wits outlaws, it hardly grows.
+
+@18107
+Fences are obstacles. In war, they hold up or steer enemies attacking your fort.\nYou can build them almost anywhere on land except roads. Needs a Scholar of rank 2 or up.\nWell placed, they help a lot in war, but too many just get in the way. Careful!
+
+@18108
+Traps are obstacles. In war, they badly hurt enemy outlaws who come in (if they step on them).\nUse Fences to make a path that leads them in, or build near the base. Be creative!\pYou can see your own Traps but not the enemy's. Don't forget.\nNeeds a Thief.
+
+@18109
+Every facility matters, but the food makers, Fields and Fishery, are vital. When the base runs out of food, the men outlaws lead and the men in Barracks dwindle.\pAnd forts with few Fields or Fisheries tend to grow slowly in other ways.
+
+@18110
+First, Fields and a Fishery for food. Next, Taverns and Bazaars for talents and gold. For lots of gold, a Market. When food is plentiful, Barracks for more men.\pThen, to build up your military: Drill Yard, Smithy, Pasture and Shipyard.\nAs facilities and men grow, you'll need more food, so add Fields and Fisheries to match.
+
+@18111
+Just to build, an outlaw with high Might is best. But only building and working Fields earn Might experience, so you can leave it to an outlaw whose Might you want to raise.\pPut many outlaws on the job and it finishes sooner.
+
+@18112
+Each facility suits certain places. The Market, Tavern and Bazaar grow best where there are many roads. Read each facility's entry for details.
+
+@18113
+To build a facility, someone with the right job must teach you how. Fields, for instance, are taught by a Farmer. To learn, just get someone of that job as an ally.\pOnce taught, you're set. Even if he leaves, you can still build it anytime.
+
+@18114
+Not everything the Fields or Smithy make goes to you. The people give you only a share of the total; most of the rest is theirs.\pWhat? You want more? Then you're no better than a crooked official! The people should love you, so don't make them suffer!
+
+@18115
+A facility's food belongs to its people. Facilities that make other goods sell them to buy food. So a facility with lots of food is doing well.\pHere's a tip: wreck a facility in war and you get its goods and the people's food too. So when you march to plunder, aim for these.
+
+@18116
+There are three ways to raise Fame: grow a fort's population, slay wild beasts, and win wars. Early on, avoid risky wars; slay beasts steadily and build facilities to raise the population.\pIf you're confident in war, try striking a weak fort early.
+
+@18117
+Work uses up Body, so people stop and rest on their own.\nAn outlaw who has fallen asleep won't wake until you order him again or his Body fully recovers. If you wake him by force, he's tired and soon falls asleep again.\nUnless it's urgent, let him sleep. He'll go back to work when he's well.
+
+@18118
+Build Taverns and Bazaars. The more and the bigger they are, the more talents come. Crowds draw people.\nTalents also play there awhile, so your chances to recruit go way up.
+
+@18119
+Naturally, people with high Might, Skill and Wits are the most useful. But while your Fame is low, it's hard to win able people.\pAt first, don't be picky. Even a weak person, if his job is new to your band, widens what you can do and your strategy.
+
+@18120
+They recruit somewhat better than ordinary outlaws. But a Lass works only on male outlaws, a Beau only on female ones.\nIf you have a Lass early on, make her your scout. The higher the Lass or Beau's rank, the bigger the effect.
+
+@18121
+When a talent is drinking and one of your outlaws happens to be drinking there too, they may hit it off. Talents you couldn't normally recruit may join you.\pBut they joined on a drunken impulse, so their Loyalty is often low. Look after them!
+
+@18122
+If you have gold, hold a Feast. Work slows down? Give an order to any outlaw whose Loyalty doesn't need raising, and he leaves the Feast.\pAlso, an outlaw ordered to Rest who plays at a Tavern or such gains a little Loyalty. Resting them on purpose may be wise.
+
+@18123
+A talent with no band, or another band's outlaw here as an envoy or to plot. Use Recruit on talents, Patrol on plotters.
+
+@18124
+That's Gao Qiu harassing you.\nPut a high-Might outlaw on Patrol and he'll catch them. Catch them fast, or you'll keep getting hit.\nYou can recruit an outlaw you've jailed. If he refuses, just leave him there.
+
+@18125
+Patrol quickly! A high-Might outlaw will deal with them at once. While Fame is low, even slaying a beast raises it. Early on, slay beasts left and right.
+
+@18126
+A Clinic would heal them right away. Without one, an ill or wounded outlaw can only be left alone until he recovers. With a Clinic, outlaws head there on their own to be treated.\pAt a Clinic, illness and wounds heal in a short time.
+
+@18127
+An outlaw with low spirit values (Honor, Mercy, Valor) may already have joined the enemy. Check the enemy fort. If he's still a prisoner, you may be able to rescue him.\pWith a Thief of rank 2 or up, you can order a Rescue. The risk is that the rescuer gets caught too.
+
+@18128
+If you want to stay friendly, try giving in to the demand. When they look ready to attack, giving in can also buy time.\pBut some demands are too much. Then hand over just half, and at least their hostility won't rise.
+
+@18129
+"Balanced" is the basic choice. Set a fort unlikely to be attacked to "Domestic", or one that needs arms in a hurry to "Military".\pChoose "March OK" with care. A fort allowed to march attacks other forts without a thought for what follows. Unless a fort is really strong, I'd keep it on "No March".
+
+@18130
+With few Fields or Fisheries and lots of men, food runs short. Build more Fields and Fisheries.\nIf you need food now, you can Trade for it. Men in Barracks eat too, so wreck any Barracks you don't need.
+
+@18131
+The base's food is issued to men every month, both those outlaws lead and those in Barracks. 30 food is issued per 100 men.\pWithout food, men drop away fast, so never run short! If you do, your only choice is to buy it through Trade. Or wreck Barracks you don't need.
+
+@18132
+Build a Market. It earns the most. If you need gold right now, sell off what you don't need by trading.
+
+@18133
+Besides the gold for building, Feasts and such, each outlaw is paid 10 gold a month. Call it wages.\nIf this gold runs out, outlaws' Loyalty drops, and if it falls very low they lose patience and leave. When gold is low, Trade to get more.
+
+@18134
+It looks hopeless, but there are ways to turn it around.\n1. Have a Thief steal supplies from other forts. (He may be caught.)\n2. With a Scholar of rank 2 or up, gamble on a Demand through Envoys.\n3. March on another fort with Plunder as the goal and wreck facilities to get their supplies. With Occupy as the goal, a retreat costs Fame, so careful.
+
+@18135
+Build a Smithy. The Arms it makes reach the base four times a year. Hand them to your men with Military orders.\nIf you can't build one, or need Arms right now, Trade.
+
+@18136
+Build a Pasture. The Horses it makes reach the base in spring and fall. Hand them to your men with Military orders.\nIf you can't build one, or need Horses right now, Trade.
+
+@18137
+Build a Shipyard. The Ships it makes reach the base four times a year. Give your men Ships with Military orders, or you'll be in trouble in war.\nIf you can't build one, or need Ships right now, Trade.
+
+@18138
+Build a Temple. The Charms it makes reach the base four times a year. Give an outlaw Charms and in war he can restore Body or use sorcery.\nIf you can't build one, or need Charms right now, Trade.
+
+@18139
+It's a matter of taste, but Arms first, I'd say. You need strength to start. Ships next: a must for fighting at forts with many rivers or lakes. Horses only for outlaws with high Horse aptitude.\pOnly high-Wits outlaws can use Charms well, so the rest can wait.
+

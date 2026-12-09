@@ -1,0 +1,1323 @@
+@14000
+This year We hold the Tournament.\pThe winner shall have a reward from Us. Let all skilled in arms come forward!
+
+@14001
+Enter the Tournament?
+
+@14002
+Rumor has it Gao Qiu is pulling the strings behind this Tournament. We must be very careful.
+
+@14002.1
+Word is Gao Qiu is pulling the strings behind this Tournament. Watch yourself.
+
+@14003
+Who will you send to the Tournament?
+
+@14004
+If anything happened to you, chief, it would be a disaster. I think you should leave it to one of your men...
+
+@14004.1
+If anything happened to you, chief, it would be awful. You should leave it to one of your people.
+
+@14005
+Hmph. That {020164} looks like quite a fighter. Better deal with them now, while I can. Heh heh heh...
+
+@14006
+Ugh! Who are you?! To be badly hurt right before the big match... how careless of me.
+
+@14006.1
+Ow! Who are you?! Damn it, right before the big match, too!
+
+@14006.2
+Ow, who is that?! What am I supposed to do now?! And right before the big match!
+
+@14007
+{020164} was attacked by a stranger and badly wounded.
+
+@14008
+The winner of this Tournament was {020164}.
+
+@14009
+{020164}, you fought splendidly. Accept this as your reward.
+
+@14010
+Your Majesty, this honor is more than I deserve.
+
+@14011
+You received 5000 gold and %s as the prize.
+
+@14012
+...\p(Hm. If I let {020164} go home, it may spell trouble later.) (I should find some excuse to throw them in jail.)
+
+@14013
+Thanks to Gao Qiu's plot, {020164} was taken prisoner in Kaifeng! Gao Qiu stole the prize.
+
+@14014
+Change the entrant?
+
+@14015
+Chief, I've brought you an interesting tale today.
+
+@14015.1
+Chief, I've got a juicy story for you today.
+
+@14016
+What story? Let's hear it.
+
+@14017
+Yes, sir. They say treasure was originally buried where the %s in {020b64} stands.\pBut I don't know which %s it is...
+
+@14017.1
+Yes. They say treasure was originally buried where the %s in {020b64} stands.\pBut I don't know which %s it is, though...
+
+@14018
+I see. That is interesting.\pTo look into it, we'd have to clear the building away,\pbut that's cheap for a treasure.
+
+@14019
+Hm, something's buried here?\p...\pThis is... Treasure!
+
+@14019.1
+Oh, something's buried here?\p...\pThis is... Treasure!
+
+@14020
+Found %u gold.
+
+@14021
+Found %s.
+
+@14022
+...They said treasure, so I expected something grand. A bit of a letdown.
+
+@14022.1
+...They said treasure, so I expected something grand. A bit of a letdown, sir.
+
+@14022.2
+...They said treasure, so I expected something grand... but it's a bit of a letdown.
+
+@14023
+Not a bad haul.
+
+@14023.1
+Not a bad haul, sir.
+
+@14023.2
+Not a bad haul, is it?
+
+@14024
+What a treasure! Ha ha ha!
+
+@14024.1
+What a treasure! Yes!
+
+@14024.2
+What a treasure! We did it!
+
+@14025
+Chief, I have a favor to ask of you.
+
+@14026
+Actually, I have a {C14027} named {020264}.\pWe've lived apart all these years, and I never knew where to look.
+
+@14027
+relative
+
+@14028
+son
+
+@14028.1
+daughter
+
+@14028.2
+father
+
+@14028.3
+mother
+
+@14029
+brother
+
+@14029.1
+younger brother
+
+@14029.2
+younger sister
+
+@14029.3
+big brother
+
+@14029.4
+big sister
+
+@14030
+sworn brother
+
+@14030.1
+sworn younger brother
+
+@14030.2
+sworn younger sister
+
+@14030.3
+sworn big brother
+
+@14030.4
+sworn big sister
+
+@14031
+husband
+
+@14031.1
+wife
+
+@14032
+But recently I heard a rumor of where my {C14027} is, and I can't sit still.\pSo I came to ask for leave...
+
+@14033
+I see. In that case I can't hold you back. I hope you find each other safe and sound.
+
+@14034
+Thank you. I will never forget your kindness. I'll set out at once.
+
+@14035
+...Hmm. But this fort can't do without you. Is there no way you'd reconsider?
+
+@14036
+...Very well. ...Excuse me.
+
+@14037
+Hey!
+
+@14038
+My son!
+
+@14038.1
+My daughter!
+
+@14038.2
+Father!
+
+@14038.3
+Mother!
+
+@14039
+Brother!
+
+@14039.1
+Little brother!
+
+@14039.2
+Little sister!
+
+@14039.3
+Big brother!
+
+@14039.4
+Big sister!
+
+@14040
+Brother!
+
+@14040.1
+My sworn brother!
+
+@14040.2
+My sworn little sister!
+
+@14040.3
+Big brother!
+
+@14040.4
+Sworn big sister!
+
+@14041
+Dear!
+
+@14041.1
+My wife!
+
+@14042
+Well, if it isn't {020264}!
+
+@14043
+{C14185}, it's {020264}!
+
+@14043.1
+{C14185}, it's {020264}!
+
+@14043.2
+{C14185}, Father! It's really you!
+
+@14043.3
+{C14185}, Mother! It's really you!
+
+@14044
+{C14185}, it's {020264}!
+
+@14044.1
+{C14185}, it's {020264}!
+
+@14044.2
+{C14185}, it's {020264}!
+
+@14044.3
+{C14185}, Brother! It's really you!
+
+@14044.4
+{C14185}, Sister! It's really you!
+
+@14045
+{C14185}, it's {020264}!
+
+@14045.1
+{C14185}, it's {020264}!
+
+@14045.2
+{C14185}, it's {020264}!
+
+@14045.3
+{C14185}, if it isn't Big Brother!
+
+@14045.4
+{C14185}, Sister! It's really you!
+
+@14046
+{C14185}, it's really you!
+
+@14046.1
+{C14185}, it's {020264}!
+
+@14047
+Yes. We were apart all this time, but I finally learned where you were, so I came all this way to find you.
+
+@14048
+{C14187}. We've been apart all this time, {C14188} at last I learned where {C14190} were, so I came all this way to see you.
+
+@14048.1
+Yes. We were apart all this time, but I finally learned where you were, Father, so I came all this way to see you.
+
+@14048.2
+Yes. We were apart all this time, but I finally learned where you were, Mother, so I came all this way to see you.
+
+@14049
+{C14187}. We've been apart all this time, {C14188} at last I learned where {C14190} were, so I came all this way to see you.
+
+@14049.1
+Yes. We were apart all this time, but I finally learned where you were, Brother, so I came all this way to see you.
+
+@14049.2
+Yes. We were apart all this time, but I finally learned where you were, Sister, so I came all this way to see you.
+
+@14050
+{C14187}. We've been apart all this time, {C14188} at last I learned where {C14190} were, so I came all this way to see you.
+
+@14050.1
+Yes. We were apart all this time, but I finally learned where you were, Big Brother, so I came all this way, you see.
+
+@14050.2
+Yes. We were apart all this time, but I finally learned where you were, Sister, so I came all this way to see you.
+
+@14051
+{C14187}. We've been apart all this time, {C14188} at last I learned where {C14190} were, so I came all this way to see you.
+
+@14052
+I see. Why don't we live together from now on? I could ask the chief to take you on...
+
+@14053
+I see. From now on, stay in this fort and lend me your strength.
+
+@14053.1
+I see.\n{C14192} live together from now on?\nI could ask the chief to take {C14190} in...
+
+@14053.2
+I see. Let's live together from now on. I'd like to introduce you to the chief, Father...
+
+@14053.3
+I see. Let's live together from now on. I'd like to introduce you to the chief, Mother...
+
+@14054
+I see. From now on, stay in this fort and lend me your strength.
+
+@14054.1
+I see. From now on, please stay in this fort and lend me your strength.
+
+@14054.2
+I see.\n{C14192} live together from now on?\nI could ask the chief to take {C14190} in...
+
+@14054.3
+I see. Let's live together from now on. I'd like to introduce you to the chief, Brother...
+
+@14054.4
+I see. Let's live together from now on. I'd like to introduce you to the chief, Sister...
+
+@14055
+I see. From now on, stay in this fort and lend me your strength, will you?
+
+@14055.1
+I see.\n{C14192} live together from now on?\nI could have the chief take {C14190} in...
+
+@14055.2
+I see. Let's live together from now on. I'd like to introduce you to the chief, Big Brother...
+
+@14055.3
+I see. Let's live together from now on. I'd like to introduce you to the chief, Sister...
+
+@14056
+I see.\n{C14192} live together from now on?\nI could ask the chief to take {C14190} in...
+
+@14057
+{C14187}, of course. I'd be glad to.
+
+@14057.1
+Yes, of course. I have no objection.
+
+@14058
+{020164} joined {020264}'s ranks.
+
+@14058.1
+At {020364}'s urging, {020164} joined {020264}'s ranks.
+
+@14059
+The wild beasts in {020b64} were left alone and have multiplied wildly!
+
+@14060
+Talent from all over the land seems to be gathering at {020b64}.
+
+@14061
+{020264}, I have something particular to discuss with you...
+
+@14061.1
+Chief, I have something to report...
+
+@14062
+Ah, {020264}, and... {020364}! What's this? The two of you together...
+
+@14062.1
+Oh, {020264} and {020364}! What is it? The two of you together...
+
+@14063
+The truth is, the two of us are getting married, and we came to tell you. I'd also like to work under you with my wife...
+
+@14063.1
+The truth is, the two of us are getting married, and we came to tell you...
+
+@14064
+Oh, is that so? Congratulations!\pBy the way, {020264}, what made you decide to marry?
+
+@14065
+Well, I guess it's that he loves even a gal like me... (blush)
+
+@14065.1
+Well, from the day we met in town... It was love at first sight. (blush)
+
+@14065.2
+Well, I was just smitten with how manly he is... (blush)
+
+@14065.3
+Well, I came to love how manly and brave he is... (blush)
+
+@14065.4
+Well, he's so kind and so full of love...\p(blush)
+
+@14065.5
+Well, I was moved by his sincerity...\p(blush)
+
+@14065.6
+Well, his earnestness won me over...
+
+@14066
+Come on, you're embarrassing me.
+
+@14067
+Ha ha ha, you two make a fine pair!\pWe must hold a feast tonight to celebrate!
+
+@14068
+Thank you. From now on, my wife and I are in your care.
+
+@14069
+{020264}, may I have a moment?
+
+@14070
+Oh, {020264}. What is it? You're so formal...
+
+@14071
+Yes... well... It's embarrassing, but...\pEver since I first saw you, {020264}, in this town I was passing through, I have been completely captivated.\pIf you will, please keep me by your side for life.
+
+@14071.1
+Yes... well... It's embarrassing, but...\pSince the day we met, not a day has passed that I haven't thought of you, {020264}. If you will, please keep me by your side for life.
+
+@14072
+I see... All right. From now on, be my wife. In that case, let's tell everyone right away.
+
+@14073
+Th-thank you.
+
+@14074
+I see... But I hardly know you... And right now my head is full of this fort, and I'm in no mood for it. I'm sorry. Let's think about this again another time.
+
+@14074.1
+I see...\pI care for you too, but right now I'm in no mood for such things. I'm sorry. Let's think about this again another time.
+
+@14075
+I see... I'm sorry to have troubled you... Please forget it. Excuse me... Sob...
+
+@14076
+Chief, Lin Chong is here to see you.
+
+@14077
+Good. Show him in.
+
+@14078
+Welcome, Lin Chong. I am Wang Lun, chief of Liangshan Marsh. What brings you here today?
+
+@14079
+I fell into Gao Qiu's trap and was sent into exile, but by a turn of events I escaped, and now I am a hunted man.\pThen I heard the great name of Liangshan Marsh and came, hoping you would take me in.
+
+@14080
+You want to enter Liangshan Marsh... Hmm...
+
+@14081
+(Lin Chong... the former Imperial Guard arms instructor, a formidable martial artist.)\p(Me, I'm hopeless with weapons.)\p(If I take him in, my men will stop respecting me.)\p(Better find some excuse to send him away.)
+
+@14082
+Lin Chong, you honor us by coming, but I'm afraid we're cramped and short on food. I'm sorry, but please go elsewhere...
+
+@14083
+Wang Lun, I am done with you! Prepare yourself!
+
+@14084
+Gah!
+
+@14085
+{020164}, why would you do such a thing...
+
+@14086
+Lin Chong, Wang Lun was too petty a man to take in a hero like you. You are the one fit to lead Liangshan Marsh.\pPlease, be our chief.
+
+@14087
+But...\pVery well. I am not worthy, but I accept.
+
+@14088
+Wang Lun died, and Liangshan Marsh came under Lin Chong's rule.
+
+@14089
+At Liangshan Marsh, Chao Gai and six others, who had seized the birthday convoy, met chief Wang Lun, hoping to settle there.
+
+@14090
+Chao Gai, I have long heard of your thunderous fame. Welcome to our humble mountain fort.
+
+@14091
+We seized the treasure of the birthday convoy, and now the officials are after us. With nowhere else to go, we hoped to join the famous Liangshan Marsh, and so we have come to you.
+
+@14092
+(Hmm, this is trouble. These seven are all big names known across the land.)\p(If I let such men into Liangshan Marsh, my seat as chief is in danger.)\p(Better find some excuse to send them away.)
+
+@14093
+You honor us, but...\pThis mountain is small, and our provisions are few. I'm sorry, but please go elsewhere...
+
+@14094
+Wait!\pTurning away so great a man! I've had enough of your pettiness. Prepare yourself!
+
+@14094.1
+Wait!\pYou'd turn away so great a man? I'm through with your pettiness. Prepare yourself!
+
+@14095
+Gah!
+
+@14096
+Chao Gai, from now on please take the seat of chief of Liangshan Marsh.
+
+@14097
+But I never meant to...
+
+@14098
+Chao Gai, we have long waited for a man like you to appear. Please accept.
+
+@14099
+...Very well.\pIf you insist, I accept, though I am a man of little talent.
+
+@14100
+Wang Lun died, and Liangshan Marsh came under Chao Gai's rule.
+
+@14101
+Meanwhile, Liangshan Marsh, with Lin Chong as chief, was full of life. Then new stalwarts came knocking at its gate.
+
+@14102
+Chao Gai, welcome.\pI have heard of your renown and had hoped to meet you.
+
+@14103
+The seven of us stole treasure from a corrupt, greedy official and were found out, and now we are hunted men.\pThen we heard Lin Chong had become chief of Liangshan Marsh, and came to humbly join your ranks.
+
+@14104
+I see. I welcome you, of course.\pIn fact, I would like you, Chao Gai, to take my place as chief of Liangshan Marsh.
+
+@14105
+No, I have no such intention.\pIf you insist, I will simply go back down the mountain.
+
+@14106
+Very well. If you say so, I will give up the matter of the chiefship. Still, with such comrades joining us, there has never been a happier day. Let us hold a grand feast to celebrate Liangshan Marsh's new beginning.
+
+@14107
+So the Dipper's seven joined: Chao Gai, Wu Yong, Gongsun Sheng, Liu Tang, Ruan Xiaoer, Ruan Xiaowu and Ruan Xiaoqi. Liangshan Marsh under Lin Chong grew stronger still.
+
+@14108
+Chief, excuse me.
+
+@14109
+Ah, {020264}. How is the market doing?
+
+@14110
+Thriving, thanks to you.\pActually, I got a rare item from a traveling merchant who trades at the market. I thought I'd present it to you, chief...
+
+@14110.1
+Oh, thriving, thanks to you.\pYou see, a traveling merchant who trades there let me have a rare item. I thought I'd present it to you, chief...
+
+@14111
+...Here it is.
+
+@14112
+Why, this is... %s!\pSuch a valuable thing. May I really accept it?
+
+@14113
+Yes. I think it will do more good for the fort than in my hands. If I come by more rare things, I will bring them. Now, I must go.
+
+@14114
+{020164} obtained %s.
+
+@14115
+Listen well, everyone.
+
+@14116
+With your help I was raised to be master of this mountain fort, and now I am overjoyed to have 108 chiefs here. That these 108 gather under one roof is surely by Heaven's guidance alone.
+
+@14117
+To repay Heaven's great blessing, I propose a grand ceremony, praying for lasting peace and a world where people live without fear. What say you?
+
+@14118
+The 108 under {020164} swore to Heaven to share life and death, deliver justice in its name, and guard the realm.
+
+@14119
+Ah, is this the end of me at last? Heaven, I pray, grant me your protection!...
+
+@14120
+A voice comes from nowhere...
+
+@14121
+"Star Lord... Star Lord Song..."
+
+@14122
+Huh? That voice... The Mystic Lady of the Ninth Heaven?!
+
+@14123
+"Star Lord, you still have work to do."
+
+@14124
+"I shall grant you power."
+
+@14125
+"And I give you these three Heavenly Books. Deliver justice on Heaven's behalf, and serve the nation and its people."
+
+@14126
+"I entrust this to you. Do not fail me."
+
+@14127
+...Was that a dream? Hm? This is... the three Heavenly Books!\pWhat?! What is this feeling?! Power fills my whole body! Heaven has helped me after all!
+
+@14128
+Song Jiang's Might, Skill and Wits became 100.
+
+@14129
+{020164}'s army!\pBandits like you, I will wipe out to the last man with my sorcery! Prepare yourselves!
+
+@14130
+Never! As long as Gongsun Sheng is here, you will not have your way! Hah!
+
+@14131
+Gh! As expected of Gao Lian... Not bad. But with this all-out spell... Haaa!
+
+@14132
+Ooh! I never thought anyone could use such a spell... Ugh, gahh!
+
+@14133
+After a fierce duel of sorcery, Gao Lian died, and the victor Gongsun Sheng was badly wounded too.
+
+@14134
+Huff... huff... Begone, Gao Lian!\pNow, the enemy is wavering - this is our chance!\pLaunch an all-out attack while you can!
+
+@14135
+Say, why don't you come away with me?
+
+@14136
+But I have a husband, {020264}...
+
+@14137
+So if {020264} were gone, you'd marry me?
+
+@14138
+What?! Well... if it came to that, I might consider it.
+
+@14139
+All right then. When he comes home, slip this poison in his wine and make him drink it. Don't botch it!
+
+@14140
+...Fine. Let's do it.
+
+@14141
+Hey, I'm home.
+
+@14142
+Oh, welcome back. I had wine ready for you. Here you go.
+
+@14143
+Well, how thoughtful! Looks delicious. (Glug, glug)
+
+@14144
+Ugh! It hurts... Help me...
+
+@14145
+It worked. Quick, let's run.
+
+@14146
+{020164} and {020264} had an affair and poisoned the husband, {020364}!
+
+@14147
+It seems in {020b64}, {020164} and {020264} had an affair and poisoned the husband, {020364}.
+
+@14148
+All right, let's plan how to get rid of him.
+
+@14149
+Hold it right there!
+
+@14150
+You're... {020264}!
+
+@14151
+So you've finally slipped up! We've known about your affair for a long time. Prepare to die!
+
+@14152
+Aaargh!!
+
+@14153
+I'm sorry! Forgive me!
+
+@14154
+And you! You betrayed me too! I can't let you live.
+
+@14155
+Eeeek!!
+
+@14156
+{020164} and {020264}'s affair was found out by the husband, {020364}, and both were killed!
+
+@14157
+In {020b64}, the husband {020364} found out about the affair of {020164} and {020264}, and both were killed, it seems.
+
+@14158
+Ah, {020264}, I can't live without you.
+
+@14159
+Nor I without you. But I have a husband, {020264}...
+
+@14160
+If we keep this up, {020264} will find out sooner or later. If he does, will either of us survive?\pBefore that happens, let's run away together.
+
+@14161
+...All right. Let's start a new life together.
+
+@14162
+Good. Then let's leave right away.
+
+@14163
+{020164} left {020264} and ran off with {020364}!
+
+@14164
+It seems that in {020b64}, {020164} left {020264} and ran off with {020364}.
+
+@14165
+Around that time, {020164} and {020264} were having a marital spat over {020164}'s cheating.
+
+@14166
+You! With me right here, you cheated again!
+
+@14167
+I told you I won't do it again, I said I was sorry. Forgive me already!
+
+@14168
+I'm tired of hearing that. This time I can't forgive you. I'm sick of your wandering eye. Let's part.
+
+@14169
+Tch! Fine! Damn it, do what you like!
+
+@14170
+Yes, I'll do just that. I was a fool to put my trust in you and follow you. Goodbye, and take care!
+
+@14171
+{020164} and {020264} got divorced!
+
+@14172
+It seems {020164} and {020264} got divorced.
+
+@14173
+What luck, a tavern. Let's have a drink here.
+
+@14173.1
+What luck, a tavern. Let's rest here a while.
+
+@14174
+Mmm, good wine.\pHey, {C14194}, another cup!
+
+@14174.1
+Ah, delicious wine.\pSay, {C14194}, another cup for me, please!
+
+@14175
+Coming right up!
+
+@14175.1
+Here you are!
+
+@14176
+Mmm, good.\pHm?\n{C14194}, what's wrong?\nWhat's so funny...
+
+@14176.1
+Ah, delicious.\pOh? What is it? Do I have something on my face?
+
+@14177
+Heh heh, oh, nothing. It's just been a while since a sucker walked into my net...
+
+@14177.1
+Tee hee, nothing. A sucker hasn't wandered into my net in ages, that's all...
+
+@14178
+What?! My body's going numb... Damn, drugged wine!
+
+@14178.1
+What did you say?! Oh, I'm going numb... No, drugged wine!
+
+@14179
+Heh heh, that went well. Let's see... Not bad, you're carrying plenty. I'll spare your life, but I'll take this.
+
+@14179.1
+Tee hee, that worked. Let's see... My, you're carrying quite a bit. I'll let you live, but I'll be taking this.
+
+@14180
+{020164} put {020264} to sleep with drugged wine and took %u gold and %s.
+
+@14181
+Leave fire attacks to me. I'll make them succeed, you'll see.
+
+@14182
+For a fire attack, order someone skilled at it and the chance of success will be higher.
+
+@14183
+I can use the Magic Speed art. I'll reach the destination in half the usual days.
+
+@14184
+When a customer who looks rich comes in, I'll serve him drugged wine... heh heh.
+
+@14184.1
+When a rich-looking guest comes by, a little drugged wine... tee hee.
+
+@14185
+Oh
+
+@14185.1
+Oh my
+
+@14186
+~
+
+@14186.1
+~
+
+@14187
+Yes
+
+@14187.1
+Yes
+
+@14188
+but
+
+@14188.1
+but
+
+@14189
+~
+
+@14189.1
+~
+
+@14190
+you
+
+@14190.1
+you
+
+@14191
+~
+
+@14192
+Why don't we
+
+@14192.1
+Shall we
+
+@14193
+~
+
+@14193.1
+~
+
+@14194
+Barkeep
+
+@14194.1
+Landlady
+
+@14194.2
+Mister
+
+@14194.3
+Ma'am
+
+@14197
+To meet face to face on this grand stage... Is this Heaven's decree?
+
+@14198
+Since it has come to this, I will show no mercy.
+
+@14198.1
+Why are you in a place like this?
+
+@14199.1
+To think I would end up fighting you...
+
+@14202.1
+I never imagined I'd draw you as an opponent.
+
+@14203
+Well, you look in good health.
+
+@14203.1
+Is this some trick of fate...?
+
+@14205.2
+Take me for a mere woman and you'll regret it.
+
+@14205.3
+This match is mine!
+
+@14205.4
+If you're going to withdraw, now's the time.
+
+@14206.1
+You will accept my challenge to a duel.
+
+@14206.4
+Allow me to show you my martial skill.
+
+@14206.5
+Then here I come.
+
+@14207
+I'll show you my strength - something to take home from the Tournament.
+
+@14207.1
+Poor thing, you're about to be badly humiliated.
+
+@14207.2
+You're lucky to get to fight me.
+
+@14207.4
+I'm afraid the victory will be mine.
+
+@14207.5
+Bad luck, drawing me.
+
+@14207.6
+Know that meeting me was your misfortune.
+
+@14207.7
+Let us fight to our hearts' content.
+
+@14209.1
+Here I come. Are you ready?
+
+@14209.2
+Don't underestimate my strength.
+
+@14209.5
+I have long wished to cross swords with you.
+
+@14209.6
+Don't blame me if you die.
+
+@14210
+Well, then, let's get started, shall we.
+
+@14210.2
+This match is mine.
+
+@14210.5
+It is an honor to cross swords with you.
+
+@14210.7
+Can you withstand my martial arts, I wonder?
+
+@14213
+Don't hold back. Come at me.
+
+@14213.1
+I'll show you how much I've grown.
+
+@14214
+Let us fight until one of us falls.
+
+@14214.1
+To cross swords with you as an enemy...
+
+@14215
+Show me how far you've grown.
+
+@14215.1
+To meet again on a stage like this...
+
+@14218
+To meet again in such a place... What a fate.
+
+@14218.1
+Now, don't hold back. Come at me.
+
+@14219
+I am ready. Now, let us fight fair and square.
+
+@14219.1
+Who would have thought it'd come to this.
+
+@14221
+I'm not too old for this yet!
+
+@14221.1
+Let me show you my martial arts.
+
+@14221.4
+Enough of the big talk.
+
+@14221.6
+Interesting. Come at me.
+
+@14222
+Well now, I'll take you on, then.
+
+@14222.1
+Fool, to think you could face me.
+
+@14222.2
+I'll take you on myself.
+
+@14222.4
+I'll thank you not to underestimate me.
+
+@14222.7
+If you don't value your life, come at me.
+
+@14223
+Bad luck for you, friend.
+
+@14223.1
+You're no match for me.
+
+@14223.2
+I'll make sure you can't talk so big again.
+
+@14223.4
+I'll teach you how dreadful a duel can be.
+
+@14223.5
+Challenging me - you don't know your place.
+
+@14225
+You've got spirit, I'll give you that.
+
+@14225.2
+I'll take you down even if it costs my life.
+
+@14225.3
+What are you rattling on about?
+
+@14225.6
+Quit the chatter and come on.
+
+@14225.7
+Don't hold back. Come at me.
+
+@14226
+Well, well. I'll give you a match, then.
+
+@14226.1
+Then I shall oblige you.
+
+@14226.4
+I'll fight you as many times as you like.
+
+@14227
+With that skill you're no match for me. This blow ends it!
+
+@14227.1
+The next blow will finish it. Here I come!
+
+@14227.2
+Playtime's over. Take this finishing blow!
+
+@14227.3
+Come on, come on! This blow'll put you to sleep!
+
+@14227.4
+Not bad. But I'll end it with this all-out strike!
+
+@14227.5
+You're tiring by now. This finishes it!
+
+@14227.6
+Time to unleash my killer move. Take this!
+
+@14227.7
+Try my secret art!
+
+@14228
+Even an old man could dodge that. Take this!
+
+@14228.1
+Eek, I barely dodged! Now, in this opening - hah!
+
+@14228.2
+Hmph, you'll need more than that to finish me. My turn now!
+
+@14228.3
+Good, I was just waiting for your big swing. Now's my chance!
+
+@14228.4
+Not good enough! Now face a true secret art!
+
+@14228.5
+Heh, I've already studied your secret art. My turn now!
+
+@14228.6
+You call that dull blow a secret art? Take my strike!
+
+@14228.7
+Good, I managed to dodge it! There's an opening - time to counter! Take this!
+
+@14229
+Damn it! I lost because of this injury!
+
+@14229.1
+Bitter defeat! If only I weren't injured...
+
+@14229.2
+Damn it! If it weren't for this injury...
+
+@14229.3
+I-impossible... Me, of all people...
+
+@14229.4
+No... I can't have lost...
+
+@14229.5
+Losing to a guy like this is the worst.
+
+@14229.6
+Damn. I lost.
+
+@14229.7
+I-I yield!
+
+@14229.8
+Ugh, I blew it...
+
+@14229.9
+Waaah!
+
+@14229.10
+I-I'm beaten...
+
+@14230
+...Ngh.
+
+@14232
+I have my pride too.
+
+@14232.1
+Whew, that was a hard fight.
+
+@14233
+Looks like they've only fainted.
+
+@14233.1
+Even in a match, to have to fight my own kin...
+
+@14234
+You still need more training.
+
+@14234.1
+I look forward to a rematch.
+
+@14236
+S-sorry! Are you hurt?
+
+@14237
+You were pretty strong too.
+
+@14237.1
+Looks like they've only fainted. Thank goodness.
+
+@14238
+I knew I was the stronger one.
+
+@14238.1
+I meant to go easy on you...
+
+@14240
+You're still not up to beating me.
+
+@14240.2
+Isn't there anyone stronger?
+
+@14241
+Weak, weak! You're no match.
+
+@14241.2
+Have you learned how strong I am?
+
+@14241.3
+I win! Ha ha ha!
+
+@14242
+Looks like I've won, eh?
+
+@14242.3
+Knew I'd win, all right.
+
+@14242.5
+I knew I would win before we even fought.
+
+@14242.6
+You got to fight me. Be grateful.
+
+@14242.7
+Still no match for me.
+
+@14244.1
+Losing to me - what a weakling.
+
+@14244.2
+I pity you, so I'll spare your life.
+
+@14244.5
+It seems I have won.
+
+@14244.6
+I am {020164}! Remember it!
+
+@14244.7
+Is there no one who can beat me?
+
+@14245
+{020164} put {020264} to sleep with drugged wine and took %u gold.
+
+@14246
+Raise the banner at {020b64}?
+
+@14247
+That fort is already held, so you cannot raise the banner.
+
+@14248
+{020164} raised the banner at {020b64}.
+
+@14249
+Phew, I'm a bit tired. Let's rest at that tavern over there.
+
+@14250
+Welcome! Folks say our wine is mighty good. So good it'll knock you right out. Heh heh...
+
+@14250.1
+Welcome! Our wine is the talk of the town. Strong enough to make you numb, really. Tee hee...
+
+@14251
+Yaawn... I'm getting sleepy...\p...\pZzz...
+
+@14251.1
+Ugh, I can't move... Damn, drugged wine...
+
+@14252
+{020164} was given drugged wine and robbed of every coin.
+
+@14253
+Hey, if you value your life, leave that baggage.
+
+@14253.1
+You there! Want to live? Then drop that baggage.
+
+@14254
+Ha ha, you dare challenge the Flowery Monk? You've got nerve! Come on!
+
+@14254.1
+Heh, I was just getting bored. I'll take you on.
+
+@14254.2
+What? A highwayman? You picked the wrong man to rob.
+
+@14254.3
+What? A highwayman? Fine, I'll take you on.
+
+@14254.4
+Ha, this'll be fun! I'll feed you to my twin axes.
+
+@14255
+After a fierce clash, {020164} cut down {020264}.
+
+@14256
+I-I yield! I didn't know you were {020264}, forgive my rudeness. I'll mend my ways, so please let me join you!
+
+@14257
+{020164} joined {020264}'s ranks.
+
+@14258
+{020164} left with slumped shoulders.
+
+@14259
+After a fierce clash, {020164} was beaten by {020264}.
+
+@14260
+Heh, all talk. I'll spare your life, but I'm taking this baggage.
+
+@14260.1
+Hmph, all bark. I'll let you live, but this baggage is mine now.
+
+@14261
+{020164} took all your gold and food.
+
+@14262
+There seems to be a bazaar nearby. Stop by?
+
+@14263
+{020164} lost big at gambling and lost every coin on hand.
+
+@14264
+{020164} won at gambling and doubled the money on hand.
+
+@14265
+{020164} won big at gambling and tripled the money on hand.
+
+@14266
+A tiger has appeared. Fight it?
+
+@14267
+{020164} slipped away from the tiger unseen.
+
+@14268
+{020164} slew the tiger! Word of it spread, and Fame went up.
+
+@14269
+{020164} failed to kill the tiger and barely escaped with their life. The tale spread, and Fame went down.
+

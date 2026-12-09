@@ -1,0 +1,4 @@
+# tools/build.py needs pillow (the redrawn tournament plate); everything else is standard library
+pillow>=10
+# development helpers only (tools/dev/)
+capstone>=5

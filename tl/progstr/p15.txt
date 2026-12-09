@@ -1,0 +1,45 @@
+WAR:800dfaf0	%s is roused
+WAR:800dfb04	War Result
+WAR:800dfb10	The defending outlaws wrecked\nthe attackers' camp
+WAR:800dfb44	The defending outlaws\ndefeated the attackers
+WAR:800dfb78	The attacking outlaws wrecked\nthe defenders' base
+WAR:800dfbac	The attacking outlaws\ndefeated the defenders
+WAR:800dfbe0	The war ended\nin a draw
+WAR:800dfc04	\nThe defender's Fame is now %d
+WAR:800dfc28	\nThe attacker's Fame is now %d
+WAR:800dfc78	Prisoners
+WAR:800dfc84	%s was put in\n%s's jail
+WAR:800dfca0	%s was cut down\nby %s
+WAR:800dfcbc	%s was set free\nby %s
+WAR:800dfcd8	%s joined\n%s
+WAR:800dfcf4	Rescue
+WAR:800dfd00	%s was rescued
+WAR:800dfd18	%s was abandoned
+WAR:800dfd2c	%s was put under\n%s's rule
+WAR:800dfd68	%s slew Gao Qiu\nin fine style
+WAR:800dfd8c	%s took Kaifeng at last\nand captured the\nfleeing Gao Qiu
+WAR:800dfdc4	%s finally\ncaptured Gao Qiu
+WAR:800dfdec	Camp
+WAR:800dfeac	A bold Charge works only\non an adjacent foe\nand needs Body 30
+WAR:800dfeec	Mob works only on an\nadjacent foe, and needs\nan ally to join in.\nAlso needs Body 15
+WAR:800dff4c	A Steady attack works only\non an adjacent foe
+WAR:800dff74	A Go Easy attack works\nonly on an adjacent foe
+WAR:800dffc8	Snipe needs Skill 80+.\nFoes 4+ squares away or\nadjacent can't be shot.\nAlso needs Body 30
+WAR:800e003c	Shoot needs Skill 60+.\nFoes 4+ squares away or\nadjacent can't be shot.\nAlso needs Body 20
+WAR:800e00ac	Shoot needs Skill 60+.\nFoes 4+ squares away or\nadjacent can't be shot
+WAR:800e0128	Setting fires needs Wits 60+\nand a free adjacent\nspot to set one
+WAR:800e0180	Taoists only. Confuses foes\nwithin 2 squares (Wits 80+)\nor 4 squares (Wits 90+).\nCloudy days only.\nNeeds Body 40
+WAR:800e0224	Confusion takes 100 charms\nand works only on foes\nwithin 2 squares.\nCloudy days only
+WAR:800e0294	Curing wounds or illness\ntakes 80 charms. Only\nwhen wounded or ill
+WAR:800e02e8	Restoring men takes\n60 charms. Can't be used\nat full strength
+WAR:800e0338	Restoring Body takes\n40 charms. Can't be used\nat full Body
+WAR:800e03c4	No building nearby\ncan be wrecked.\nBuildings with enemy\noutlaws can't be wrecked
+WAR:800e04bc	Kill
+WAR:800e04c4	Jail
+WAR:800e04cc	Free
+WAR:800e04d4	Hire
+WAR:800e04ec	Loot
+WAR:800e04f4	Take
+WAR:800e0584	Attacker +
+WAR:800e0590	Even
+WAR:800e059c	Defender +

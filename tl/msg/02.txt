@@ -1,0 +1,1851 @@
+@2002
+Badly hurt. I'll have to give up on the talks.
+
+@2002.1
+This wound is too deep, eh? No talks for an old man.
+
+@2002.2
+I'm wounded, so I can't go negotiate.
+
+@2002.3
+I'd go talk, but with this wound, no way.
+
+@2002.4
+My wound's too bad. Can't do the talks.
+
+@2002.5
+Wounded. Can't negotiate.
+
+@2002.6
+I'd like to handle the talks, but this wound won't allow it.
+
+@2002.7
+Badly hurt, so I'll put off the diplomacy for now.
+
+@2002.8
+I regret that my wound is too severe for diplomacy.
+
+@2003
+Badly hurt. Can't do diplomacy.
+
+@2003.1
+Diplomacy with this wound? Not at my age.
+
+@2003.2
+I need to heal this wound fast if I'm to negotiate.
+
+@2003.3
+I'm badly hurt! How can I go negotiate?
+
+@2003.4
+Badly hurt. Forget diplomacy.
+
+@2003.5
+I'm badly hurt, so no talks. Ow, it hurts.
+
+@2003.6
+With this wound, diplomacy seems impossible.
+
+@2003.7
+No diplomacy until this wound heals.
+
+@2003.8
+Diplomacy with this wound is impossible.
+
+@2005
+Seriously ill. No diplomacy.
+
+@2005.1
+*cough* I'm too sick to go negotiating.
+
+@2005.2
+I'm seriously ill, so I'll pass on diplomacy.
+
+@2005.3
+I'm a sick woman. Diplomacy is out of the question.
+
+@2005.4
+I'm real sick. Can't do it. Too bad.
+
+@2005.5
+I'm gravely ill. Diplomacy is impossible.
+
+@2005.6
+I'm laid up with illness, so I cannot negotiate.
+
+@2005.7
+Too ill. I'm in no shape for diplomacy.
+
+@2005.8
+My illness is grave. I must give up on diplomacy.
+
+@2006
+Too sick for diplomacy.
+
+@2006.1
+An old man laid up sick can't go negotiating.
+
+@2006.2
+I'm too ill for diplomacy.
+
+@2006.3
+I've come down with something awful. Talks? No way.
+
+@2006.4
+I'm so sick, diplomacy is the last thing on my mind.
+
+@2006.5
+*cough* I'm gravely ill. We'd best give up the talks.
+
+@2006.6
+I've been very ill lately, so I cannot negotiate.
+
+@2006.7
+I'm very ill. Sadly, no diplomacy.
+
+@2006.8
+I've fallen gravely ill. Sadly I must put off diplomacy.
+
+@2008
+Ahh, what a feeling. Now, what was I supposed to do?
+
+@2008.1
+I'll drink and forget the whole lot, heh.
+
+@2008.2
+I'm not drunk at all!
+
+@2008.3
+Whoops... I'm sooo drunk.
+
+@2008.4
+I'm plastered, I tell ya!
+
+@2008.5
+I assure you, I am perfectly sober.
+
+@2008.6
+How wonderfully jolly I feel! Ha ha ha!
+
+@2008.7
+Talks, you say? Who d'you think you're talking to? *hic*
+
+@2008.8
+Somebody told me something... and I forgot what.
+
+@2009
+What fun, what fun! Drink and drown your sorrows!
+
+@2009.1
+*hic* Now, did someone ask me something? *hic*
+
+@2009.2
+I feel so merry. Ha ha ha.
+
+@2009.3
+What, you're too good to drink my wine?
+
+@2009.4
+Oh yeah? Want a drink too, pal?
+
+@2009.5
+Feels great! Woooo!
+
+@2009.6
+Oh, I'm not drunk at all. Ha ha ha.
+
+@2009.7
+Someone said something, but who cares. *hic*
+
+@2009.8
+Diplomacy? What's that again?
+
+@2010
+Somehow I just don't feel like doing the talks.
+
+@2010.1
+Bah, I can't be bothered with talks.
+
+@2010.2
+I don't feel like negotiating today.
+
+@2010.3
+Not in the mood for diplomacy.
+
+@2010.4
+I don't feel like diplomacy at all.
+
+@2010.5
+I think I'll skip the talks today.
+
+@2010.6
+I am not in the mood for diplomacy.
+
+@2010.7
+Too lazy today. I'm doing nothing.
+
+@2010.8
+Talks? Not today. Not a chance.
+
+@2012
+My body won't move anymore.
+
+@2012.1
+I'm too tired to take a step.
+
+@2012.2
+I'm too tired to do anything.
+
+@2012.3
+I'm at my limit too.
+
+@2012.4
+Even I can't move anymore.
+
+@2012.5
+My strength is gone.
+
+@2012.6
+I'm at my limit.
+
+@2012.7
+I can't do any more.
+
+@2012.8
+I'm so tired my body won't obey.
+
+@2013
+No strength left. No diplomacy.
+
+@2013.1
+I can't move another inch. No talks for me.
+
+@2013.2
+I can't take another step. Please spare me the talks.
+
+@2013.3
+I'm tired, so I'm skipping diplomacy.
+
+@2013.4
+Can't move. No diplomacy.
+
+@2013.5
+I'm too tired to do anything. I cannot negotiate.
+
+@2013.6
+I must rest before I can negotiate.
+
+@2013.7
+Exhausted. Diplomacy is out.
+
+@2013.8
+I've hit my limit. No more diplomacy.
+
+@2015
+Nobody's at the target fort, so no diplomacy, eh.
+
+@2015.1
+Nobody was at the target fort, so I couldn't negotiate.
+
+@2015.2
+With nobody at the target fort, I can't negotiate.
+
+@2015.3
+Nobody's at the target fort, so no talks.
+
+@2015.4
+Nobody's at the target fort, so I can't negotiate.
+
+@2015.5
+No one is at the target fort, so I cannot negotiate.
+
+@2015.6
+Nobody's at the target fort, so no talks, pal.
+
+@2015.7
+No one's at the target fort, so the talks are off.
+
+@2017
+{020264} is here. What could he want?
+
+@2017.1
+It seems {020264} has come, eh.
+
+@2017.2
+{020264} is here. What for, I wonder.
+
+@2017.3
+{020264} showed up. What the hell does he want?
+
+@2017.4
+{020264} has come!
+
+@2017.5
+{020264} has arrived. What could it be?
+
+@2017.6
+{020264} has arrived, sir.
+
+@2017.7
+{020264} showed up, damn it.
+
+@2017.8
+{020264} seems to have come for talks.
+
+@2019
+We've reached {020b64}. Now the talks begin.
+
+@2019.1
+We're at {020b64}. Now I begin the talks.
+
+@2019.2
+We're at {020b64}. Let's start the talks.
+
+@2019.3
+We're at {020b64}. Time to start the talks.
+
+@2019.4
+At {020b64}! Now for the talks.
+
+@2019.5
+We have reached {020b64}. Now I begin the negotiations.
+
+@2019.6
+At {020b64}. Well, let's start the talks.
+
+@2019.7
+We're at {020b64}. I'll begin the talks.
+
+@2022
+I can't stand the smell of wine.
+
+@2023
+Just being in the tavern gets me tipsy.
+
+@2024
+A man who can't drink always gets left out.
+
+@2025
+Don't push work on an old man.
+
+@2025.1
+I don't really want to, but I'll work this once.
+
+@2025.2
+Oh, all right.
+
+@2025.3
+I still can't quite trust you, Brother.
+
+@2025.4
+I'll slack off a bit.
+
+@2025.5
+I'm not much in the mood...
+
+@2025.6
+What a pain.
+
+@2025.7
+You know what I want.
+
+@2027
+Respect your elders.
+
+@2027.1
+Put yourself in my shoes for a change.
+
+@2027.2
+Give me a day off once in a while.
+
+@2027.3
+How long do I have to keep working?
+
+@2027.4
+I'm so tired I can't even lift a wine jug.
+
+@2027.5
+Work me more and I'll collapse.
+
+@2027.6
+No work. Throw a feast!
+
+@2027.7
+No wine, no work.
+
+@2028
+Ow, my old ailment is acting up.
+
+@2028.1
+Go a little easier on me.
+
+@2028.2
+Work, work. Every day is so dull.
+
+@2028.3
+I trust you'll give me some time off.
+
+@2028.4
+Sigh, more work?
+
+@2028.5
+I want to sleep all day.
+
+@2028.6
+Give me a rest already.
+
+@2028.7
+......
+
+@2030
+Would tavern work suit me, I wonder?
+
+@2030.1
+This job suits me fine.
+
+@2030.2
+How do you make wine, anyway?
+
+@2030.3
+Brewing is hard work too.
+
+@2030.4
+Working the tavern might be a lark.
+
+@2030.5
+I'd rather drink than work.
+
+@2031
+Rushed off my feet!
+
+@2031.1
+Does the barmaid outfit suit me?
+
+@2031.2
+I love the smell of wine.
+
+@2031.3
+So many rowdy customers. Ugh.
+
+@2031.4
+I learned how to make wine.
+
+@2031.5
+Pour wine for others? I'd rather drink it myself.
+
+@2031.6
+Think I'll taste the wine in this jar.
+
+@2032
+The customers tell such fun stories. All lies, of course.
+
+@2032.1
+Take your fights elsewhere.
+
+@2032.2
+Want a fight? I'm your man.
+
+@2032.3
+Drunks are brawling. Let's run.
+
+@2032.4
+Welcome!
+
+@2032.5
+Why do customers run when they see my face?
+
+@2032.6
+So this wine's called Fragrance Through the Bottle?
+
+@2033
+Hands off, you drunk!
+
+@2033.1
+You picking a fight with me?
+
+@2033.2
+*glug glug glug* Ahhh!
+
+@2033.3
+So busy, so busy!
+
+@2033.4
+Sir, your bill, please.
+
+@2033.5
+I drink while I work.
+
+@2033.6
+I'm the tavern's bouncer.
+
+@2034
+A big smile for the customers.
+
+@2034.1
+Guess I'll flash 'em a fake smile.
+
+@2034.2
+This is more muscle work than I thought.
+
+@2034.3
+Oops, I broke a jug.
+
+@2034.4
+Shall I pour you some wine?
+
+@2034.5
+Waste good wine on customers? Not likely.
+
+@2034.6
+Meat is the best snack with wine.
+
+@2035
+I like this job, oddly enough.
+
+@2035.1
+Me, pour for you? Dream on, sweetie.
+
+@2035.2
+Come on, drink up, drink up!
+
+@2035.3
+I'll sneak a drink.
+
+@2035.4
+Mmm, I love the smell of wine.
+
+@2035.5
+I drank all the tavern's wine myself.
+
+@2035.6
+Work hard, drink hard.
+
+@2036
+Oh, welcome.
+
+@2036.1
+Think I'll make some buns.
+
+@2036.2
+I like you, so the wine's free.
+
+@2036.3
+Yes, yes, right away.
+
+@2036.4
+Please don't touch the dancer.
+
+@2036.5
+Time to sharpen the knives.
+
+@2036.6
+Hey, no scribbling on the wall!
+
+@2037
+Oh, welcome.
+
+@2037.1
+And now this powder goes in the jug...
+
+@2037.2
+Not enough snacks. Let me make some.
+
+@2037.3
+What kind of meat is this?
+
+@2037.4
+I'm getting handy with the cleaver.
+
+@2037.5
+Guess I'll let the monk off.
+
+@2037.6
+There's more to tavern work than you'd think.
+
+@2038
+Tavern work is my calling.
+
+@2038.1
+Brewers seem to like working the tavern.
+
+@2038.2
+A Brewer is best for tavern work.
+
+@2038.3
+Tavern work is for a Brewer, no doubt.
+
+@2038.4
+Let a Brewer work the tavern.
+
+@2038.5
+Brewers are good at tavern work.
+
+@2038.6
+A Brewer ought to work the tavern.
+
+@2038.7
+Let a Brewer do the tavern work.
+
+@2039
+Buy me a drink, mister?
+
+@2039.1
+Let me have a drink too!
+
+@2039.2
+I've always got room for free wine!
+
+@2039.3
+Oh, you shouldn't have. Thank you kindly.
+
+@2039.4
+Drinking on a customer's tab. Lucky me.
+
+@2039.5
+A customer bought me a drink.
+
+@2040
+Your bill, mister.
+
+@2040.1
+You're not thinking of eating and running, are you?
+
+@2040.2
+Dine-and-dashers get my fist!
+
+@2040.3
+Hey! He ran off without paying!
+
+@2040.4
+Dine and dash? Not on my watch.
+
+@2040.5
+Think you can dine and dash? Dream on.
+
+@2040.6
+Skipping out on the bill? You've got guts.
+
+@2041
+Just standing in the cellar makes me drunk.
+
+@2041.1
+Mmm, smells good.
+
+@2041.2
+Rumors sure spread fast here.
+
+@2041.3
+The cellar is creepy.
+
+@2041.4
+Sometimes I hear valuable talk.
+
+@2041.5
+Talented folk drop by the tavern now and then.
+
+@2041.6
+There's more to brewing than you'd think.
+
+@2042
+Talented folk drop by the fort now and then.
+
+@2042.1
+I just hate Gao Qiu.
+
+@2042.2
+They say Gao Qiu is the worst.
+
+@2042.3
+Just you wait, Gao Qiu, you villain!
+
+@2042.4
+They say Gao Qiu is awful.
+
+@2042.5
+Gao Qiu's wicked deeds are unforgivable.
+
+@2042.6
+I hear people badmouth Gao Qiu a lot...
+
+@2042.7
+Die, Gao Qiu!
+
+@2043
+The place is packed today.
+
+@2043.1
+Lots of customers today.
+
+@2043.2
+Very crowded today.
+
+@2043.3
+I've been rushed off my feet since morning.
+
+@2043.4
+Lots of customers coming in.
+
+@2043.5
+Damn, customers just keep coming.
+
+@2043.6
+Busy since morning.
+
+@2044
+So quiet. Nobody's come in.
+
+@2044.1
+Nothing to do but sweep the place, eh.
+
+@2044.2
+No customers. How dull.
+
+@2044.3
+No customers today. Easy work.
+
+@2044.4
+Not a soul in the place today.
+
+@2044.5
+What the hell, nobody's coming today.
+
+@2044.6
+Bored since morning.
+
+@2045
+Handling drunks is no picnic.
+
+@2045.1
+I'll stuff drunks in the wine jars.
+
+@2045.2
+I'll throw drunks out the door.
+
+@2045.3
+A drunk latched onto me. What a day.
+
+@2045.4
+Noisy drunks get a knockout drug in their cup.
+
+@2045.5
+Customers who pester me get a beating.
+
+@2045.6
+Take your fights outside.
+
+@2046
+Let me pour you some wine.
+
+@2046.1
+Great edge on this knife.
+
+@2046.2
+They say some brewers drug the wine. What about here?
+
+@2046.3
+This wine is... fizzing?
+
+@2046.4
+Good wine stings the tongue.
+
+@2046.5
+Sir, this is an honest tavern.
+
+@2047
+Ow! I cut my finger.
+
+@2047.1
+Queen of the cleaver, that's me.
+
+@2047.2
+I'll carve the meat with a hatchet.
+
+@2047.3
+I tripped and spilled the food.
+
+@2047.4
+What'll you order?
+
+@2047.5
+Whole roast pig, coming up!
+
+@2047.6
+Something odd and dried is hanging there...
+
+@2048
+This work is good training.
+
+@2048.1
+I don't think this job suits me.
+
+@2048.2
+Pour 'em full, and rake it in.
+
+@2048.3
+Leave the work to me.
+
+@2048.4
+I'm the bouncer here.
+
+@2048.5
+I hate working in tight spaces.
+
+@2048.6
+A wandering singer, that's me.
+
+@2048.7
+Wine gets better the longer it ages.
+
+@2048.8
+Sliced raw fish? That's my specialty.
+
+@2048.9
+Let's see how fat this customer's purse is.
+
+@2048.10
+Local wine! Drink up!
+
+@2048.11
+Sir, drinking too much is bad for you.
+
+@2048.12
+Wish some women would come in.
+
+@2048.13
+Why do men love wine so much?
+
+@2048.14
+I'll drink and carouse with the customers.
+
+@2049
+I'll study how wine is made.
+
+@2049.1
+Let me blend a new wine and sell it.
+
+@2049.2
+Maybe I'll send for wine from the west.
+
+@2049.3
+This is my calling.
+
+@2049.4
+I'll train with a wine jar in my arms.
+
+@2049.5
+Would wine put game to sleep?
+
+@2049.6
+No point doing tricks for drunks.
+
+@2049.7
+Why does wine get you drunk?
+
+@2049.8
+Is being drunk like being seasick?
+
+@2049.9
+I'll just help myself to this jar.
+
+@2049.10
+This tavern is the pride of our town.
+
+@2049.11
+Dead drunk? A sobering pill, then.
+
+@2049.12
+I'll get the girls good and drunk.
+
+@2049.13
+Drunks are the worst.
+
+@2049.14
+I can't live without wine.
+
+@2051
+Heh, my finest wine is ready at last!
+
+@2051.1
+My wine isn't bad either, is it?
+
+@2051.2
+Brewing is my calling.
+
+@2051.3
+One step closer to being Song's finest brewer!
+
+@2051.4
+I've become good at brewing.
+
+@2051.5
+There's more to brewing than meets the eye.
+
+@2051.6
+I've got the knack of brewing now.
+
+@2051.7
+My wine's been turning out better lately.
+
+@2053
+You'd make an old wreck like me do this?
+
+@2053.1
+I don't want to work up a sweat.
+
+@2053.2
+I'd rather laze at home.
+
+@2053.3
+Big Brother hasn't done much for me.
+
+@2053.4
+I'd rather not do dangerous work.
+
+@2053.5
+I just need to do a decent job, right?
+
+@2053.6
+It's work. Can't be helped.
+
+@2053.7
+I'll just wing it.
+
+@2055
+Hard work for an old man.
+
+@2055.1
+I've lost the will to work.
+
+@2055.2
+Let me rest a little.
+
+@2055.3
+Rest when you're tired, I say.
+
+@2055.4
+I'm tired. Maybe I'll slack off.
+
+@2055.5
+I'm too tired to focus.
+
+@2055.6
+Overwork is poison to the body.
+
+@2055.7
+I'd like to take a rest about now.
+
+@2056
+Huff, huff... I get winded so fast.
+
+@2056.1
+I have no strength left.
+
+@2056.2
+Ugh, I've had it.
+
+@2056.3
+I'm about to drop, but I'll hold on.
+
+@2056.4
+More work and I'll die.
+
+@2056.5
+I'm nearly at my limit.
+
+@2056.6
+Give me a break or I'll get mad.
+
+@2056.7
+I'm a bit tired.
+
+@2058
+The forest at night is scary.
+
+@2058.1
+The forest is dark at night.
+
+@2058.2
+The forest is dark even by day.
+
+@2058.3
+The forest at night is eerie.
+
+@2058.4
+The forest is pitch black at night.
+
+@2058.5
+The forest at midnight gives me chills.
+
+@2058.6
+The forest at night is lonely.
+
+@2059
+The forest is so quiet.
+
+@2059.1
+The forest is quiet.
+
+@2059.2
+Camping out might be nice.
+
+@2059.3
+What if we meet a tiger?
+
+@2059.4
+I can't even hear birds.
+
+@2059.5
+The forest is hushed.
+
+@2060
+If a tiger shows, can I run?
+
+@2060.1
+A tiger? Doesn't scare me.
+
+@2060.2
+I hope I bag something big.
+
+@2060.3
+I can catch a rabbit, at least.
+
+@2060.4
+Where is the game, I wonder?
+
+@2060.5
+I'll take down some big game!
+
+@2060.6
+Finding game is hard work.
+
+@2061
+Found an acorn.
+
+@2061.1
+Found a bamboo shoot.
+
+@2061.2
+Found a mushroom.
+
+@2061.3
+Found a bear! Run!
+
+@2061.4
+I found some nuts.
+
+@2061.5
+A snake's shed skin.
+
+@2061.6
+Bear claw marks.
+
+@2062
+A spring! Maybe I'll take a dip.
+
+@2062.1
+The spring water is good.
+
+@2062.2
+A forest spring. How clear.
+
+@2062.3
+The spring water is delicious.
+
+@2062.4
+There was a spring deep in the forest.
+
+@2063
+Mushroom dishes are tasty.
+
+@2063.1
+This might be a poison mushroom...
+
+@2063.2
+Can I eat this mushroom?
+
+@2063.3
+Poison mushrooms can't be eaten even cooked.
+
+@2063.4
+Mushrooms are precious food too.
+
+@2064
+What if I get lost?
+
+@2064.1
+It's easy to get lost in the forest.
+
+@2064.2
+This forest is bigger than I thought.
+
+@2064.3
+Lost in the forest, I might never get back.
+
+@2064.4
+Let's not lose the path.
+
+@2064.5
+Let's not lose the trail.
+
+@2065
+I feel like someone is staring at me...
+
+@2065.1
+An owl is hooting.
+
+@2065.2
+I wonder if the forest has a soul.
+
+@2065.3
+The forest has plenty of food.
+
+@2065.4
+There was lots of game!
+
+@2066
+A spiderweb stuck to my face. Yuck!
+
+@2066.1
+A spiderweb stuck to my face. Ugh, gross.
+
+@2066.2
+Spiderwebs are a nuisance.
+
+@2066.3
+A spiderweb. I'll go around.
+
+@2066.4
+Spiderwebs are annoying.
+
+@2066.5
+Spiderwebs block my way.
+
+@2067
+A rabbit tripped on a root!
+
+@2067.1
+A rabbit tripped on a root. That one's mine!
+
+@2067.2
+A rabbit tripped on a root. Score one for me.
+
+@2067.3
+I'll just wait by this stump for the next one...
+
+@2067.4
+A rabbit tripped on a root.
+
+@2068
+The forest air feels so good.
+
+@2068.1
+The forest air feels good, eh.
+
+@2068.2
+The forest air is so clear.
+
+@2068.3
+I rather like the forest.
+
+@2068.4
+The forest calms my heart.
+
+@2068.5
+I don't mind the forest.
+
+@2068.6
+I like the forest.
+
+@2069
+I love the smell of the forest.
+
+@2069.1
+The forest is a nice change.
+
+@2069.2
+The forest is great.
+
+@2069.3
+I'd like the forest if only beasts didn't show up.
+
+@2069.4
+The forest refreshes me.
+
+@2069.5
+Hunting feels good.
+
+@2069.6
+The forest is full of life.
+
+@2070
+Sleeping under the stars is so romantic.
+
+@2070.1
+Camping out isn't so bad.
+
+@2070.2
+I like sleeping outdoors.
+
+@2070.3
+I don't much like camping out.
+
+@2070.4
+Camping out has its charms.
+
+@2070.5
+Camping in the forest isn't bad.
+
+@2070.6
+Camping out now and then is fun.
+
+@2071
+This stream is slippery.
+
+@2071.1
+I'll rest on this stump.
+
+@2071.2
+Trees come in so many kinds.
+
+@2071.3
+The undergrowth is thick. Hard to walk.
+
+@2071.4
+Running through the forest is hard.
+
+@2071.5
+The trees are too thick to pass.
+
+@2071.6
+This ridge is steep.
+
+@2072
+My heart's pounding...
+
+@2072.1
+Hunting takes a calm mind.
+
+@2072.2
+I hear a beast growling.
+
+@2072.3
+Hunting is tense and tiring.
+
+@2072.4
+Hunting is all about Skill.
+
+@2072.5
+Don't neglect your weapons.
+
+@2072.6
+Hunting is a test of patience.
+
+@2073
+It smells like animals around here.
+
+@2073.1
+Hold your breath and wait for the game.
+
+@2073.2
+It's dangerous to go deeper recklessly.
+
+@2073.3
+I'll bring down big game!
+
+@2073.4
+I'm itching for action!
+
+@2074
+Take only the game you need.
+
+@2074.1
+My shoes are chafing. Ow.
+
+@2074.2
+I have blisters on my feet.
+
+@2074.3
+Twisted my ankle.
+
+@2074.4
+My feet are covered in blisters.
+
+@2074.5
+My legs are worn out.
+
+@2074.6
+I tripped and sprained my ankle.
+
+@2075
+Follow the tracks!
+
+@2075.1
+What animal made these tracks?
+
+@2075.2
+Found animal tracks.
+
+@2075.3
+These are animal tracks.
+
+@2075.4
+What are these small tracks?
+
+@2075.5
+The forest has all kinds of creatures.
+
+@2075.6
+Don't hunt more than you need.
+
+@2076
+The night forest is full of the signs of life.
+
+@2076.1
+Let me show you my skill.
+
+@2076.2
+I'll show you what I can do.
+
+@2076.3
+I'll bag something today!
+
+@2076.4
+I'd like to meet the stalwart who killed the tiger.
+
+@2076.5
+Know the tale of the man who became a tiger?
+
+@2076.6
+A woodcutter is chopping trees somewhere.
+
+@2077
+I'm hungry.
+
+@2077.1
+Let's rest and have a meal.
+
+@2077.2
+Hunting sure works up an appetite.
+
+@2077.3
+Ugh, I'm starving.
+
+@2077.4
+I want grub, fast.
+
+@2077.5
+I want my meal soon.
+
+@2078
+Something just ran across my path.
+
+@2078.1
+Maybe someone dropped some gold.
+
+@2078.2
+The forest is a treasure house of food.
+
+@2078.3
+Watch out for the traps I set.
+
+@2079
+Hunting is my specialty.
+
+@2079.1
+Leave hunting to a Hillman.
+
+@2079.2
+Hillmen seem good at hunting.
+
+@2079.3
+Let a Hillman do the hunting.
+
+@2079.4
+Hillmen seem to be good hunters.
+
+@2079.5
+A Hillman gets better at hunting by doing it.
+
+@2080
+The forest changes its look constantly.
+
+@2080.1
+They say the forest is home to monsters.
+
+@2080.2
+There's an old shrine here.
+
+@2080.3
+The forest has many strange things.
+
+@2080.4
+They say people sometimes vanish in the forest.
+
+@2081
+Mushrooms, wild greens, there's all kinds of food.
+
+@2081.1
+Let's gather wild greens, not just game.
+
+@2081.2
+You can gather all kinds of food in the forest.
+
+@2082
+It feels so nice I'm getting sleepy.
+
+@2082.1
+Fine weather. Refreshing, eh.
+
+@2082.2
+Perfect weather for hunting.
+
+@2082.3
+Hunting goes well in good weather.
+
+@2082.4
+A good day for hunting.
+
+@2082.5
+I hate rainy days, my clothes get soaked.
+
+@2082.6
+The rain hides the game.
+
+@2082.7
+Rainy days make for hard work.
+
+@2082.8
+I can't see anything in the fog.
+
+@2082.9
+I can't find animals in the rain.
+
+@2082.10
+The ground is muddy. Hard to walk.
+
+@2082.11
+Snow makes it hard to walk.
+
+@2082.12
+Brr, it's cold!
+
+@2082.13
+The animals must be holed up in the snow.
+
+@2082.14
+Whoa! Snow fell off a branch.
+
+@2082.15
+Everything is white with snow.
+
+@2082.16
+No game in this snow, I guess.
+
+@2082.17
+The forest is eerie without sun.
+
+@2082.18
+Thunder is rumbling somewhere.
+
+@2082.19
+It's dim. I can't see around me.
+
+@2082.20
+Monsters may come out on cloudy days.
+
+@2082.21
+Looks like an evening shower.
+
+@2082.22
+Hunting is all about Skill.
+
+@2083
+The mountains are lovely in fresh green.
+
+@2083.1
+I like spring.
+
+@2083.2
+Spring is a good season to hunt.
+
+@2083.3
+It's finally getting warm.
+
+@2083.4
+New life sprouts in spring.
+
+@2083.5
+Running through the spring forest feels great!
+
+@2083.6
+I hate summer, so many mosquitoes.
+
+@2083.7
+The summer forest is muggy. I can't stand it.
+
+@2083.8
+I like the summer heat.
+
+@2083.9
+Ah! A will-o'-the-wisp!
+
+@2083.10
+Let's wait out the heat in the shade.
+
+@2083.11
+The cicadas are loud.
+
+@2083.12
+Sunlight sparkles through the leaves.
+
+@2083.13
+Lots of fruit is ripe.
+
+@2083.14
+The autumn leaves are lovely.
+
+@2083.15
+It does get cold at night.
+
+@2083.16
+Fallen leaves everywhere.
+
+@2083.17
+Let's get work done before we hole up for winter.
+
+@2083.18
+What if I get lost in the winter forest?
+
+@2083.19
+The winter forest is lonely.
+
+@2083.20
+Should people hibernate for winter too?
+
+@2083.21
+Brrr... so cold!
+
+@2083.22
+I'm just no good with winter.
+
+@2083.23
+This is no job for winter.
+
+@2084
+Think I'll play a sage of the bamboo grove.
+
+@2084.1
+Man should return to nature.
+
+@2084.2
+Know the tale of the girl born from a bamboo stalk?
+
+@2084.3
+Is wine made by monkeys any good?
+
+@2084.4
+I'd like to test my strength against a boar.
+
+@2084.5
+Climb by the ridges, come down by the streams.
+
+@2084.6
+Hunting is an art of its own.
+
+@2084.7
+Isn't there a tool for hunting safely?
+
+@2084.8
+I'm a fish out of water here.
+
+@2084.9
+Thieving skills don't work on animals, do they?
+
+@2084.10
+Animals that threaten the village must be killed.
+
+@2084.11
+Time for some field practice as an animal doctor.
+
+@2084.12
+A fur would make a nice gift for a girl.
+
+@2084.13
+Hunting! My heart's pounding!
+
+@2084.14
+It's combat training too.
+
+@2085
+Farming and hunting both matter.
+
+@2085.1
+I'm no good against real animals.
+
+@2085.2
+Ever heard of the fruit with human faces?
+
+@2085.3
+I doubt I can be of much help.
+
+@2085.4
+I'd like to test my strength against a bear.
+
+@2085.5
+I'll follow the game trail.
+
+@2085.6
+Beat the gongs and drive them in!
+
+@2085.7
+If only I could hunt with a cannon.
+
+@2085.8
+I prefer fishing, actually.
+
+@2085.9
+Sneaking comes in handy.
+
+@2085.10
+Don't cut down too many trees.
+
+@2085.11
+I'll tend this injured animal.
+
+@2085.12
+Allow me to show you my finest moves.
+
+@2085.13
+Is bear meat tasty?
+
+@2085.14
+Hunting is no easy business.
+
+@2087
+You won't catch beasts without plenty of trees.
+
+@2087.1
+Few trees, so no beasts.
+
+@2087.2
+There are no beasts in a place like this.
+
+@2087.3
+There won't be any beasts here.
+
+@2087.4
+No trees, no beasts to catch.
+
+@2087.5
+With so few trees, I doubt we'll catch any beasts.
+
+@2087.6
+Beasts here? Not a chance!
+
+@2087.7
+You can't catch beasts where there are no trees.
+
+@2089
+All my years of mountain work paid off, heh.
+
+@2089.1
+It looks like my effort paid off.
+
+@2089.2
+Looks like my talent has blossomed.
+
+@2089.3
+Mountain work? I'm good at it.
+
+@2089.4
+Seems I've been of some use.
+
+@2089.5
+It's thanks to doing work I'm good at.
+
+@2089.6
+I'm confident in my work now.
+
+@2089.7
+Leave the mountain work to me.
+
+@2092
+I slew the wild beast!
+
+@2093
+I slew the wild beast. Something to brag to my men about!
+
+@2095
+I did it!
+
+@2095.1
+Maybe I'm actually amazing.
+
+@2095.2
+Now you know how strong I am!
+
+@2095.3
+I can't believe it myself.
+
+@2095.4
+Seems I can do it when I try.
+
+@2095.5
+Just as expected.
+
+@2095.6
+Wild beasts? A cinch.
+
+@2096
+I killed a wild beast? I'm surprised myself!
+
+@2096.1
+The beast was nothing much.
+
+@2096.2
+Easy, easy!
+
+@2096.3
+Ha ha ha, that's real strength!
+
+@2096.4
+I-I won...
+
+@2096.5
+That's what real skill looks like.
+
+@2096.6
+I felled the beast that tormented the people.
+
+@2097
+I almost feel sorry for the beast.
+
+@2097.1
+Hmph, a beast is beneath me.
+
+@2097.2
+I'd like a tougher foe than a beast.
+
+@2097.3
+Ha ha ha! How'd you like that?
+
+@2097.4
+I just barely beat the beast.
+
+@2097.5
+For one such as I, a wild beast is child's play.
+
+@2097.6
+A beast is no match for me.
+
+@2098
+I owe it to studying the beast's weak points.
+
+@2098.1
+I take no pleasure in this sort of thing.
+
+@2098.2
+Let's raise a stone here to mark the hunt.
+
+@2098.3
+I got it drunk on wine first, then finished it.
+
+@2098.4
+That made good practice.
+
+@2098.5
+That's how a pro does it.
+
+@2098.6
+I learned a beast-slaying trick for my act.
+
+@2098.7
+I'll have it stuffed as a keepsake.
+
+@2098.8
+Gutted and filleted it like a fish!
+
+@2098.9
+Sneaking paid off.
+
+@2098.10
+I removed the source of everyone's suffering.
+
+@2098.11
+I'll take it home and dissect it.
+
+@2098.12
+I'll brag to everyone when I get home.
+
+@2098.13
+I beat it before I knew it.
+
+@2098.14
+A beast is hardly a worthy foe.
+
+@2099
+Practice beats theory.
+
+@2099.1
+I wasted a spell on a trifle.
+
+@2099.2
+Maybe this suits me better than trade.
+
+@2099.3
+I was so drunk I just knocked it flat.
+
+@2099.4
+Good exercise.
+
+@2099.5
+I'm a beast-slaying expert.
+
+@2099.6
+Who knew my act would come in handy here?
+
+@2099.7
+It was a fine test for my new weapon.
+
+@2099.8
+Sharks are tougher.
+
+@2099.9
+I can't believe I won.
+
+@2099.10
+Now people can live in peace.
+
+@2099.11
+My own poison brew worked nicely.
+
+@2099.12
+Now I can count myself among the stalwarts.
+
+@2099.13
+Did I really beat it? ...What a shock.
+
+@2099.14
+This should please everyone.
+
+@2101
+I'm hurt. I knew it was too much for me.
+
+@2101.1
+The beast got away, and I got hurt. What a disaster.
+
+@2101.2
+I'm badly wounded! Help me!
+
+@2101.3
+A beast jumped me. Look at the state of me.
+
+@2101.4
+A beast attacked and wounded me.
+
+@2101.5
+I went to finish it, and it turned the tables on me!
+
+@2101.6
+Wounded by a mere beast. How shameful.
+

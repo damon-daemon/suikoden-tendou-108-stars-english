@@ -1,0 +1,543 @@
+# persons: pinyin without tone marks; nicknames of the 108 stars and the other named men
+cmn:person:000:name	Aliqi
+cmn:person:001:name	An Shirong
+cmn:person:001:nick	Panther Might General
+cmn:person:002:name	An Daoquan
+cmn:person:002:nick	Divine Physician
+cmn:person:003:name	Yu Baosi
+cmn:person:003:nick	Dangerous Road Spirit
+cmn:person:004:name	Yin Tianxi
+cmn:person:005:name	Yu Yulin
+cmn:person:005:nick	Bear Might General
+cmn:person:006:name	Wu Fu
+cmn:person:006:nick	Flying Heaven General
+cmn:person:007:name	Wu Li
+cmn:person:008:name	Wuli Ke'an
+cmn:person:009:name	Yun Zongwu
+cmn:person:010:name	Wei Zhong
+cmn:person:011:name	Yan Shun
+cmn:person:011:nick	Brocade Fur Tiger
+cmn:person:012:name	Yan Qing
+cmn:person:012:nick	the Prodigal
+cmn:person:013:name	Yan Poxi
+cmn:person:014:name	Yuan Lang
+cmn:person:014:nick	Tiger Might General
+cmn:person:015:name	Wang Yin
+cmn:person:016:name	Wang Ying
+cmn:person:016:nick	Stumpy Tiger
+cmn:person:017:name	Wang Huan
+cmn:person:018:name	Wang Yi
+cmn:person:019:name	Wang Jiaojiao
+cmn:person:020:name	Wang Jin
+cmn:person:020:nick	Heart-Gouging Wang
+cmn:person:021:name	Wang Qing
+cmn:person:021:nick	King of Chu
+cmn:person:022:name	Wang Jiang
+cmn:person:023:name	Wang Jin
+cmn:person:024:name	Wang Ding
+cmn:person:025:name	Wang Dingliu
+cmn:person:025:nick	Living Lightning
+cmn:person:026:name	Wang Wende
+cmn:person:027:name	Wang Wenbin
+cmn:person:028:name	Ou Peng
+cmn:person:028:nick	Golden-Winged Roc
+cmn:person:029:name	Wang Bing
+cmn:person:030:name	Wang Lun
+cmn:person:030:nick	White-Robed Scholar
+cmn:person:031:name	Wen Kerang
+cmn:person:032:name	Wen Wenbao
+cmn:person:033:name	Xie Zhen
+cmn:person:033:nick	Two-Headed Snake
+cmn:person:034:name	Xie Bao
+cmn:person:034:nick	Twin-Tailed Scorpion
+cmn:person:035:name	Hua Rong
+cmn:person:035:nick	Little Li Guang
+cmn:person:036:name	He Ji
+cmn:person:037:name	Hao Siwen
+cmn:person:037:nick	Wood Dog of the Well
+cmn:person:038:name	Guo Sheng
+cmn:person:038:nick	Rival of Rengui
+cmn:person:039:name	Guo Shiguang
+cmn:person:039:nick	Flying Leopard General
+cmn:person:040:name	Yue He
+cmn:person:040:nick	Iron Throat
+cmn:person:041:name	He Xuantong
+cmn:person:042:name	Xiahou Cheng
+cmn:person:043:name	He Chongbao
+cmn:person:044:name	He Qing
+cmn:person:045:name	He Tao
+cmn:person:046:name	Jia Yuqing
+cmn:person:047:name	Guan Sheng
+cmn:person:047:nick	Great Blade
+cmn:person:048:name	Han Cunbao
+cmn:person:049:name	Han Tao
+cmn:person:049:nick	Ever-Victorious General
+cmn:person:050:name	Han Bolong
+cmn:person:051:name	Ji Sansi
+cmn:person:052:name	Huizong
+cmn:person:052:nick	Emperor of Great Song
+cmn:person:053:name	Wei Dingguo
+cmn:person:053:nick	Divine Fire General
+cmn:person:054:name	Qiu Yue
+cmn:person:055:name	Qiu Xiaoyi
+cmn:person:055:nick	Flying Yaksha
+cmn:person:056:name	Niu Bangxi
+cmn:person:057:name	Gong Wang
+cmn:person:057:nick	Flowery-Necked Tiger
+cmn:person:058:name	Qiao Zheng
+cmn:person:058:nick	Wave-Charging Dragon
+cmn:person:059:name	Gong Zheng
+cmn:person:060:name	Gong Duan
+cmn:person:061:name	Qiao Daoqing
+cmn:person:061:nick	Lord of Illusions
+cmn:person:062:name	Xu Guanzhong
+cmn:person:063:name	Yulan
+cmn:person:064:name	Quli Chuqing
+cmn:person:065:name	Xu Ding
+cmn:person:066:name	Yu Deyuan
+cmn:person:067:name	Jin Cuilian
+cmn:person:068:name	Jin Jie
+cmn:person:069:name	Jin Dajian
+cmn:person:069:nick	Jade-Armed Craftsman
+cmn:person:070:name	Ni Yun
+cmn:person:070:nick	Curly-Haired Tiger
+cmn:person:071:name	Qiongying
+cmn:person:071:nick	Jade Arrowhead
+cmn:person:072:name	Jing Zhong
+cmn:person:073:name	Jing De
+cmn:person:074:name	Ni Lin
+cmn:person:075:name	Yuan Xing
+cmn:person:076:name	Ruan Xiaowu
+cmn:person:076:nick	Short-Lived Second Son
+cmn:person:077:name	Ruan Xiaoer
+cmn:person:077:nick	Earthly Tai Sui
+cmn:person:078:name	Ruan Xiaoqi
+cmn:person:078:nick	Living King Yama
+cmn:person:079:name	Yan Yong
+cmn:person:080:name	Huang An
+cmn:person:081:name	Gao Yanei
+cmn:person:081:nick	Dandy Tai Sui
+cmn:person:082:name	Gao Qiu
+cmn:person:083:name	Geng Gong
+cmn:person:084:name	Gao Yu
+cmn:person:085:name	Kou Mie
+cmn:person:085:nick	Poison Flame Demon King
+cmn:person:086:name	Hou Jian
+cmn:person:086:nick	Long-Armed Ape
+cmn:person:087:name	Xiang Yuanzhen
+cmn:person:088:name	Yao'er Weikang
+cmn:person:089:name	Xiang Chong
+cmn:person:089:nick	Eight-Armed Nezha
+cmn:person:090:name	Huang Xin
+cmn:person:090:nick	Three Mountains Warden
+cmn:person:091:name	Gou Zheng
+cmn:person:091:nick	Flying Cloud General
+cmn:person:092:name	Gongsun Sheng
+cmn:person:092:nick	Dragon in the Clouds
+cmn:person:093:name	Kong Bin
+cmn:person:094:name	Geng Wen
+cmn:person:095:name	Huang Wenbing
+cmn:person:095:nick	Hornet's Sting
+cmn:person:096:name	Huang Wenye
+cmn:person:096:nick	Buddha Huang
+cmn:person:097:name	Huangfu Duan
+cmn:person:097:nick	Purple-Bearded Count
+cmn:person:098:name	Kong Ming
+cmn:person:098:nick	Hairy Star
+cmn:person:099:name	Kong Liang
+cmn:person:099:nick	Lone Fire Star
+cmn:person:100:name	Gao Lian
+cmn:person:101:name	Huyan Zhuo
+cmn:person:101:nick	Twin Rods
+cmn:person:102:name	Wu Yingxing
+cmn:person:103:name	Hu Xian
+cmn:person:104:name	Hu Sanniang
+cmn:person:104:nick	Ten Feet of Steel
+cmn:person:105:name	Wu Su
+cmn:person:106:name	Hu Jun
+cmn:person:107:name	Hu Cheng
+cmn:person:107:nick	Flying Tiger
+cmn:person:108:name	Wu Cheng
+cmn:person:109:name	Gu Dasao
+cmn:person:109:nick	Tigress
+cmn:person:110:name	Wu Zhi
+cmn:person:111:name	Wuyan Yanshou
+cmn:person:112:name	Wuyan Guang
+cmn:person:113:name	Wu Yong
+cmn:person:113:nick	Resourceful Star
+cmn:person:114:name	Cui Ye
+cmn:person:115:name	Cai Jing
+cmn:person:116:name	Cai Qing
+cmn:person:116:nick	Single Blossom
+cmn:person:117:name	Chai Jin
+cmn:person:117:nick	Little Whirlwind
+cmn:person:118:name	Cai Ze
+cmn:person:119:name	Cui Daocheng
+cmn:person:119:nick	Cast Iron Buddha
+cmn:person:120:name	Cai Dezhang
+cmn:person:121:name	Cai Fu
+cmn:person:121:nick	Iron Arm
+cmn:person:122:name	Suo Chao
+cmn:person:122:nick	Impatient Vanguard
+cmn:person:123:name	Zuo Mou
+cmn:person:124:name	Shan Shiqi
+cmn:person:125:name	Shi En
+cmn:person:125:nick	Golden-Eyed Tiger Cub
+cmn:person:126:name	Zhu Jing
+cmn:person:127:name	Si Xingfang
+cmn:person:127:nick	State-Guarding Marshal
+cmn:person:128:name	Zhi'er Fulang
+cmn:person:129:name	Shi Jun
+cmn:person:130:name	Shi Jin
+cmn:person:130:nick	Nine Dragons
+cmn:person:131:name	Shi Qian
+cmn:person:131:nick	Flea on a Drum
+cmn:person:132:name	Shi Ding
+cmn:person:133:name	Shi Wengong
+cmn:person:134:name	Shi Wenbin
+cmn:person:135:name	Xie Fu
+cmn:person:135:nick	Pearl-Playing Dragon
+cmn:person:136:name	Zhou Jin
+cmn:person:137:name	Zhou Ang
+cmn:person:138:name	Zhou Tong
+cmn:person:138:nick	Little Conqueror
+cmn:person:139:name	Zhu Gui
+cmn:person:139:nick	Dry-Land Crocodile
+cmn:person:140:name	Su Yuanjing
+cmn:person:141:name	Zhu Hu
+cmn:person:142:name	Zhu Biao
+cmn:person:143:name	Zhu Long
+cmn:person:144:name	Zhu Tong
+cmn:person:144:nick	Lord of the Fine Beard
+cmn:person:145:name	Zhu Fu
+cmn:person:145:nick	Smiling Tiger
+cmn:person:146:name	Zhu Wu
+cmn:person:146:nick	Divine Strategist
+cmn:person:147:name	Zhu Mian
+cmn:person:148:name	Xiao Jiasui
+cmn:person:149:name	Shangguan Yi
+cmn:person:150:name	Jiang Jing
+cmn:person:150:nick	Divine Abacus
+cmn:person:151:name	Xiao Rang
+cmn:person:151:nick	Sage-Handed Scholar
+cmn:person:152:name	Ye Qing
+cmn:person:153:name	Bu Qing
+cmn:person:153:nick	Lake Tai Flood Dragon
+cmn:person:154:name	Jiang Zhong
+cmn:person:154:nick	Jiang the Door God
+cmn:person:155:name	Jiao Ting
+cmn:person:155:nick	the Merciless
+cmn:person:156:name	Xu Jing
+cmn:person:157:name	Xu Ning
+cmn:person:157:nick	Golden Lancer
+cmn:person:158:name	Zhu Neng
+cmn:person:159:name	Xu Fang
+cmn:person:159:nick	Flying Bear General
+cmn:person:160:name	Shen Ji
+cmn:person:161:name	Ren Yuan
+cmn:person:161:nick	Pillar of Heaven
+cmn:person:162:name	Shen Shou
+cmn:person:163:name	Qin Ming
+cmn:person:163:nick	Thunderbolt
+cmn:person:164:name	Zou Yuan
+cmn:person:164:nick	Dragon from the Forest
+cmn:person:165:name	Zou Run
+cmn:person:165:nick	One-Horned Dragon
+cmn:person:166:name	Cheng Gui
+cmn:person:166:nick	Jade-Clawed Dragon
+cmn:person:167:name	Sheng Ben
+cmn:person:168:name	Ximen Qing
+cmn:person:168:nick	the Squire
+cmn:person:169:name	Shi Xiu
+cmn:person:169:nick	Daredevil Third Son
+cmn:person:170:name	Shi Bao
+cmn:person:170:nick	Southern Fire Marshal
+cmn:person:171:name	Shi Yong
+cmn:person:171:nick	Stone General
+cmn:person:172:name	Xue Yong
+cmn:person:172:nick	Sick Tiger
+cmn:person:173:name	Xue Yuanhui
+cmn:person:174:name	Xue Zan
+cmn:person:175:name	Xue Can
+cmn:person:176:name	Xue Ba
+cmn:person:177:name	Xuan Zan
+cmn:person:177:nick	Ugly Prince Consort
+cmn:person:178:name	Qian Zhenpeng
+cmn:person:179:name	Shan Tinggui
+cmn:person:179:nick	Holy Water General
+cmn:person:180:name	Zeng Kui
+cmn:person:181:name	Song Jiang
+cmn:person:181:nick	Protector of Justice
+cmn:person:182:name	Zeng Suo
+cmn:person:183:name	Zeng Sheng
+cmn:person:184:name	Song Qing
+cmn:person:184:nick	Iron Fan
+cmn:person:185:name	Cao Zheng
+cmn:person:185:nick	Demon Carver
+cmn:person:186:name	Zeng Tu
+cmn:person:187:name	Song Wan
+cmn:person:187:nick	Giant in the Clouds
+cmn:person:188:name	Zeng Mi
+cmn:person:189:name	Cao Mingji
+cmn:person:190:name	Zu Shiyuan
+cmn:person:191:name	Su Ding
+cmn:person:192:name	Chu Mingyu
+cmn:person:193:name	Sun An
+cmn:person:194:name	Sun Erniang
+cmn:person:194:nick	Female Yaksha
+cmn:person:195:name	Sun Xin
+cmn:person:195:nick	Little Yuchi
+cmn:person:196:name	Sun Ding
+cmn:person:196:nick	Buddha Sun
+cmn:person:197:name	Sun Li
+cmn:person:197:nick	Sick Yuchi
+cmn:person:198:name	Dai Zong
+cmn:person:198:nick	Divine Traveler
+cmn:person:199:name	Duan Jingzhu
+cmn:person:199:nick	Golden-Haired Hound
+cmn:person:200:name	Tan Gao
+cmn:person:201:name	Duan Sanniang
+cmn:person:201:nick	Tigers' Den
+cmn:person:202:name	Duan Chang
+cmn:person:203:name	Niu Wenzhong
+cmn:person:204:name	Zhong Liang
+cmn:person:205:name	Zhang Wei
+cmn:person:205:nick	Flying Tiger General
+cmn:person:206:name	Zhang Heng
+cmn:person:206:nick	Boat Flame
+cmn:person:207:name	Zhang Kai
+cmn:person:208:name	Chao Gai
+cmn:person:208:nick	Pagoda-Bearing King
+cmn:person:209:name	Zhang Guxing
+cmn:person:210:name	Zhang Shuye
+cmn:person:211:name	Zhang Shun
+cmn:person:211:nick	White Wave Leaper
+cmn:person:212:name	Zhang Xiang
+cmn:person:213:name	Zhang Qing
+cmn:person:213:nick	Vegetable Gardener
+cmn:person:214:name	Zhang Qing
+cmn:person:214:nick	Featherless Arrow
+cmn:person:215:name	Zhang Shikai
+cmn:person:216:name	Zhao Tan
+cmn:person:217:name	Zhao De
+cmn:person:218:name	Zhao Neng
+cmn:person:219:name	Zhang Wenyuan
+cmn:person:220:name	Zhang Bao
+cmn:person:220:nick	Sheep Kicker
+cmn:person:221:name	Zhang Mengfang
+cmn:person:222:name	Chu Jian
+cmn:person:223:name	Chu Heng
+cmn:person:223:nick	Tiger-Cub Might General
+cmn:person:224:name	Chen Da
+cmn:person:224:nick	Gorge-Leaping Tiger
+cmn:person:225:name	Chen Wenzhao
+cmn:person:226:name	Zheng Zhirui
+cmn:person:227:name	Cheng Shengzu
+cmn:person:228:name	Zheng Tianshou
+cmn:person:228:nick	Fair-Faced Gentleman
+cmn:person:229:name	Ding Desun
+cmn:person:229:nick	Arrow-Struck Tiger
+cmn:person:230:name	Cheng Wanli
+cmn:person:231:name	Zheng Biao
+cmn:person:231:nick	Demon Lord Zheng
+cmn:person:232:name	Zhai Yuan
+cmn:person:232:nick	Brocade-Scaled Dragon
+cmn:person:233:name	Di Cheng
+cmn:person:233:nick	Lean-Faced Bear
+cmn:person:234:name	Tian Hu
+cmn:person:234:nick	King of Jin
+cmn:person:235:name	Tianshan Yong
+cmn:person:236:name	Tian Ding
+cmn:person:237:name	Tian Biao
+cmn:person:238:name	Tian Bao
+cmn:person:239:name	Tong Wei
+cmn:person:239:nick	Cave Flood Dragon
+cmn:person:240:name	Dong Hai
+cmn:person:241:name	Tong Guan
+cmn:person:242:name	Deng Yuanjue
+cmn:person:242:nick	Precious Light Buddha
+cmn:person:243:name	Dang Shiying
+cmn:person:244:name	Dang Shixiong
+cmn:person:245:name	Dongxian Wenrong
+cmn:person:246:name	Tao Zongwang
+cmn:person:246:nick	Nine-Tailed Turtle
+cmn:person:247:name	Dong Chao
+cmn:person:248:name	Dong Cheng
+cmn:person:249:name	Deng Fei
+cmn:person:249:nick	Fiery-Eyed Lion
+cmn:person:250:name	Tang Bin
+cmn:person:251:name	Dong Ping
+cmn:person:251:nick	Twin-Spear General
+cmn:person:252:name	Tong Meng
+cmn:person:252:nick	River-Churning Clam
+cmn:person:253:name	Dalibo
+cmn:person:253:nick	Princess Tianshou
+cmn:person:254:name	Tang Long
+cmn:person:254:nick	Gold-Coin Leopard
+cmn:person:255:name	Deng Long
+cmn:person:255:nick	Golden-Eyed Tiger
+cmn:person:256:name	Du Xing
+cmn:person:256:nick	Demon Face
+cmn:person:257:name	Du Qian
+cmn:person:257:nick	Sky Toucher
+cmn:person:258:name	Du Wei
+cmn:person:259:name	Pei Xuan
+cmn:person:259:nick	Iron-Faced Clerk
+cmn:person:260:name	Mei Zhan
+cmn:person:261:name	Pei Ruhai
+cmn:person:261:nick	Master Hai
+cmn:person:262:name	Bai Qin
+cmn:person:263:name	Bai Xiuying
+cmn:person:264:name	Bai Sheng
+cmn:person:264:nick	Daylight Rat
+cmn:person:265:name	Ma Wanli
+cmn:person:266:name	Ma Lin
+cmn:person:266:nick	Iron Flute Immortal
+cmn:person:267:name	Ma Ling
+cmn:person:267:nick	Divine Colt
+cmn:person:268:name	Pan Jinlian
+cmn:person:269:name	Fan Quan
+cmn:person:270:name	Pan Qiaoyun
+cmn:person:271:name	Fan Rui
+cmn:person:271:nick	Demon King of Chaos
+cmn:person:272:name	Fan Quan
+cmn:person:273:name	Mi Sheng
+cmn:person:274:name	Fei Zhen
+cmn:person:275:name	Bi Sheng
+cmn:person:275:nick	Flying Tiger General
+cmn:person:276:name	Fei Bao
+cmn:person:276:nick	Red-Bearded Dragon
+cmn:person:277:name	Wu Song
+cmn:person:277:nick	the Pilgrim
+cmn:person:278:name	Wu Da
+cmn:person:279:name	Wen Huanzhang
+cmn:person:280:name	Wenren Shichong
+cmn:person:281:name	Wen Da
+cmn:person:281:nick	Great Blade
+cmn:person:282:name	Wen Zhongrong
+cmn:person:283:name	Bian Xiang
+cmn:person:284:name	Fang Xuedu
+cmn:person:285:name	Fang Han
+cmn:person:286:name	Peng Qi
+cmn:person:286:nick	Heaven-Eyed General
+cmn:person:287:name	Bao Xu
+cmn:person:287:nick	God of Death
+cmn:person:288:name	Fang Qiong
+cmn:person:288:nick	Lion Might General
+cmn:person:289:name	Fang Jie
+cmn:person:290:name	Fang Hou
+cmn:person:290:nick	Imperial Uncle
+cmn:person:291:name	Feng Tai
+cmn:person:292:name	Fang Tianding
+cmn:person:293:name	Bao Daoyi
+cmn:person:293:nick	Heavenly Master Lingying
+cmn:person:294:name	Pang Wanchun
+cmn:person:294:nick	Little Yang Youji
+cmn:person:295:name	Feng Mei
+cmn:person:295:nick	Flying Dragon General
+cmn:person:296:name	Fang Mao
+cmn:person:296:nick	Third Prince
+cmn:person:297:name	Bao Misheng
+cmn:person:298:name	Fang La
+cmn:person:298:nick	King of Wu
+cmn:person:299:name	Mu Hong
+cmn:person:299:nick	the Unstoppable
+cmn:person:300:name	Mu Chun
+cmn:person:300:nick	Little Unstoppable
+cmn:person:301:name	Pu Wenying
+cmn:person:302:name	Murong Yanda
+cmn:person:303:name	Meng Kang
+cmn:person:303:nick	Jade Flagpole
+cmn:person:304:name	Mao Zhongyi
+cmn:person:305:name	Yelu Hui
+cmn:person:305:nick	King of Liao
+cmn:person:306:name	Yelu Guozhen
+cmn:person:307:name	Yelu Guobao
+cmn:person:308:name	Yelu Dezhong
+cmn:person:308:nick	Royal Brother Prince
+cmn:person:309:name	Youxi Bojin
+cmn:person:310:name	Yang Wen
+cmn:person:311:name	Yang Zhi
+cmn:person:311:nick	Blue-Faced Beast
+cmn:person:312:name	Yang Chun
+cmn:person:312:nick	White-Spotted Snake
+cmn:person:313:name	Ye Chun
+cmn:person:314:name	Yang Jian
+cmn:person:315:name	Yang Xiong
+cmn:person:315:nick	Sick Guan Suo
+cmn:person:316:name	Yang Lin
+cmn:person:316:nick	Brocade Leopard
+cmn:person:317:name	Yu Shen
+cmn:person:318:name	Lei Heng
+cmn:person:318:nick	Winged Tiger
+cmn:person:319:name	Lei Zhen
+cmn:person:320:name	Luo Zhenren
+cmn:person:321:name	Luan Tingyu
+cmn:person:321:nick	Iron Staff
+cmn:person:322:name	Li Yun
+cmn:person:322:nick	Blue-Eyed Tiger
+cmn:person:323:name	Li Ying
+cmn:person:323:nick	Sky-Striking Eagle
+cmn:person:324:name	Li Huai
+cmn:person:325:name	Li Kui
+cmn:person:325:nick	Black Whirlwind
+cmn:person:326:name	Li Gui
+cmn:person:326:nick	Black Whirlwind
+cmn:person:327:name	Li Ji
+cmn:person:327:nick	Rabbit Snatcher
+cmn:person:328:name	Li Yu
+cmn:person:329:name	Lu Hui
+cmn:person:330:name	Lu Qian
+cmn:person:331:name	Li Gu
+cmn:person:332:name	Li Gun
+cmn:person:332:nick	Flying Great Sage
+cmn:person:333:name	Li Shishi
+cmn:person:334:name	Li Congji
+cmn:person:335:name	Li Jun
+cmn:person:335:nick	River-Churning Dragon
+cmn:person:336:name	Li Zhu
+cmn:person:336:nick	Master Golden Sword
+cmn:person:337:name	Li Ruilan
+cmn:person:338:name	Li Cheng
+cmn:person:338:nick	Heavenly King Li
+cmn:person:339:name	Li Da
+cmn:person:340:name	Li Zhong
+cmn:person:340:nick	Tiger-Fighting General
+cmn:person:341:name	Li Tianxi
+cmn:person:342:name	Liu Yijing
+cmn:person:343:name	Liu Gao
+cmn:person:344:name	Liu Tang
+cmn:person:344:nick	Red-Haired Demon
+cmn:person:345:name	Liu Min
+cmn:person:345:nick	Liu the Wise
+cmn:person:346:name	Liu Menglong
+cmn:person:347:name	Liang Yong
+cmn:person:348:name	Ling Zhen
+cmn:person:348:nick	Sky-Shaking Thunder
+cmn:person:349:name	Liang Shijie
+cmn:person:350:name	Lu Shinang
+cmn:person:351:name	Lu Fang
+cmn:person:351:nick	Little Marquis of Wen
+cmn:person:352:name	Li Li
+cmn:person:352:nick	Death-Hastening Judge
+cmn:person:353:name	Lin Ren
+cmn:person:354:name	Lin Chong
+cmn:person:354:nick	Panther Head
+cmn:person:355:name	Leng Gong
+cmn:person:356:name	Li Tianrun
+cmn:person:356:nick	State-Pacifying Marshal
+cmn:person:357:name	Lou Minzhong
+cmn:person:358:name	Lu Junyi
+cmn:person:358:nick	Jade Unicorn
+cmn:person:359:name	Lu Zhishen
+cmn:person:359:nick	Flowery Monk
+cmn:person:360:name	Dame Yan
+cmn:person:361:name	Jiaoxiu
+cmn:person:362:name	Ying'er
+cmn:person:363:name	Wu Yueniang
+cmn:person:364:name	Chunmei
+cmn:person:365:name	Song Yulian
+cmn:person:366:name	Sun Xue'e
+cmn:person:367:name	Meng Yulou
+cmn:person:368:name	Li Jiao'er
+cmn:person:369:name	Li Ping'er

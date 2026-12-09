@@ -1,0 +1,88 @@
+CMD:800dfcd8	Item List
+CMD:800dfce8	Effect/%-12s
+CMD:800dfd04	Type/%s
+CMD:800dfd10	Effect/%s
+CMD:800dfd1c	Nobody has any items
+CMD:800dfdec	Trader
+CMD:800dfdf4	Artisan
+CMD:800dfdfc	Farmer
+CMD:800dfe04	Hillman
+CMD:800dfe0c	Player
+CMD:800dfe14	Taoist
+CMD:800dfe1c	Doctor
+CMD:800dfe24	Sailor
+CMD:800dfe2c	Brewer
+CMD:800dfe64	Wits
+CMD:800dfe6c	Skill
+CMD:800dfe74	Might
+CMD:800dfef4	Stat  Job
+CMD:800e01d0	No outlaw here can\ntake part in a feast
+CMD:800e020c	A feast costs\n%d gold\n(Base gold: %d)
+CMD:800e023c	A feast is already on
+CMD:800e02b4	 Base Stock
+CMD:800e02c0	Rate
+CMD:800e02e0	OK
+CMD:800e02e8	Carts
+CMD:800e02f0	Cargo
+CMD:800e02fc	Send
+CMD:800e0304	Gold
+CMD:800e030c	Food
+CMD:800e0314	Arms
+CMD:800e031c	Horse
+CMD:800e0324	Ships
+CMD:800e032c	Charm
+CMD:800e045c	Fort
+CMD:800e0464	Hero
+CMD:800e046c	Chief
+CMD:800e0474	Outlaw
+CMD:800e047c	Pop.
+CMD:800e0484	Fame
+CMD:800e0498	Men
+CMD:800e04a0	Life
+CMD:800e04a8	Stock
+CMD:800e04b0	Iron
+CMD:800e04b4	Fish
+CMD:800e04b8	Meat
+CMD:800e04bc	Owned
+CMD:800e04c4	Rate
+CMD:800e04cc	 Gold
+CMD:800e04d4	Food
+CMD:800e04dc	Arms
+CMD:800e04e4	Horse
+CMD:800e04ec	Ships
+CMD:800e04f4	Charm
+CMD:800e0508	Policy
+CMD:800e0510	March OK
+CMD:800e051c	No March
+CMD:800e0528	Captive
+CMD:800e0534	All %3d
+CMD:800e053c	Bldgs
+CMD:800e0548	Barracks Men
+CMD:800e0558	Fort Outline
+CMD:800e05dc	--
+CMD:800e069c	Sort
+CMD:800e06a4	Move
+CMD:800e06ac	Fort List
+CMD:800e06b8	Round 1
+CMD:800e06c0	Semifinal
+CMD:800e06c8	Final
+CMD:800e06d0	VS
+CMD:800e0714	Friend
+CMD:800e071c	Neutral
+CMD:800e0724	Hostile
+CMD:800e072c	Normal
+CMD:800e0734	Pact
+CMD:800e073c	Ties
+CMD:800e0744	Map
+CMD:800e074c	Info
+CMD:800e0770	Helpful Guide
+CMD:800debec	Recruiting %s is\nalmost certainly impossible
+CMD:800debc0	Recruiting %s is\nlikely to be very hard
+CMD:800deb94	Recruiting %s is\nlikely to be quite hard
+CMD:800deb5c	Whether %s can be\nrecruited is hard to say
+CMD:800deb30	Recruiting %s will\nprobably succeed
+CMD:800deb14	No one is in the wilds
+CMD:800dec98	How should I know about\nothers? I'm busy
+CMD:800dec68	Don't ask me...\nTry someone else
+CMD:800dec48	I'm no good with\nhard stuff
+CMD:800dec1c	Asking locals for advice\nor rumors is no use

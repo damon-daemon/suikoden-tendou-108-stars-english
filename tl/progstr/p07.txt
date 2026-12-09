@@ -1,0 +1,81 @@
+CMD:800ded90	 Demand
+CMD:800ded98	The fort has\nno goods at all
+CMD:800dedb8	%s has come as an envoy
+CMD:800dedd4	An envoy of %s\nhas come to %s
+CMD:800dedf4	The hero %s has come\nin person to %s to talk
+CMD:800dee20	%s, our envoy,\nseems to have reached\n%s
+CMD:800dee68	Relations between %s\nand %s have grown closer
+CMD:800dee94	Relations between %s\nand %s are unchanged
+CMD:800deebc	Relations between %s\nand %s have worsened
+CMD:800deee8	%s and %s\nhave made a pact
+CMD:800def04	Pact talks between\n%s and %s failed
+CMD:800def24	%s has broken\nthe pact with %s
+CMD:800def44	%s succeeded in\nprovoking %s
+CMD:800def68	%s failed to\nprovoke %s
+CMD:800def8c	%s's demand for goods\nfrom %s succeeded
+CMD:800defb0	%s's demand for goods\nfrom %s failed
+CMD:800defd4	Improve ties with %s?
+CMD:800defec	Reply
+CMD:800deff4	Make a pact with %s?
+CMD:800df00c	The pact with %s\nseems to have stirred up\nhostility in %s
+CMD:800df038	The pact with %s\nhas also helped relations\nwith %s
+CMD:800df06c	With the pact made,\n%s, who had been\ncaptured, was released
+CMD:800df0a4	With the pact made,\nyou released the\ncaptured %s
+CMD:800df108	You reached the base of\n%s\n\nHuh?!\nNobody's here...
+CMD:800df138	%s, our envoy, reached\n%s but found no\none there, so gave up\nand started home
+CMD:800df1a0	Someone came to visit, but\nsaid nobody was in and\nwent back
+CMD:800df1e8	%s's man %s\ncame as an envoy but\nfound nobody in\nand went back
+CMD:800df23c	An envoy of Emperor\nHuizong has arrived
+CMD:800df2e8	No hero is in the fort now
+CMD:800df308	No outlaws are in this fort now
+CMD:800df2e0	Arms
+CMD:800df2d8	Armor
+CMD:800df2d0	Mount
+CMD:800df32c	Weap.
+CMD:800df334	Action
+CMD:800df33c	Foot
+CMD:800df344	Horse
+CMD:800df34c	Naval
+CMD:800df35c	Prize
+CMD:800df2c8	Loot
+CMD:800df364	-
+CMD:800df370	None
+CMD:800df378	Type/%s
+CMD:800df384	Effect/%s
+CMD:800df390	Only %d can become\nsworn brothers
+CMD:800df3b0	No hero is in\nthe fort now
+CMD:800df3d0	No outlaw here can\nbecome a sworn\nbrother
+CMD:800df494	Buy
+CMD:800df4b0	 Base Stock
+CMD:800df2c0	OK
+CMD:800df4bc	Outlaw
+CMD:800df4c4	Barr.
+CMD:800df4cc	Before
+CMD:800df4d4	Drafted
+CMD:800df4dc	After
+CMD:800df4e4	OK      Cancel
+CMD:800df600	Another outlaw is already\non a diplomatic mission
+CMD:800df758	No outlaw is a\nprisoner now
+CMD:800df784	Nobody has the Thief\njob needed for\nplots
+CMD:800df7b8	No one has taught you\nhow to use drugged wine.\n\nTeacher: an outlaw of\nThief rank 2 or up
+CMD:800df80c	No one has taught you\nhow to rescue prisoners.\n\nTeacher: an outlaw of\nThief rank 2 or up
+CMD:800df910	Are you sure?
+CMD:800df960	Outlaws moving   
+CMD:800dfa24	A march is already\nunder way. You cannot\nrun more than one\nat a time
+CMD:800dfa70	A march needs at\nleast 200 gold
+CMD:800dfa98	No outlaw here can\ntake part in a march
+CMD:800dfb1c	Outlaws marching   
+CMD:800dfb30	 Target
+CMD:800dfb38	Goal
+CMD:800dfb40	 Funds
+CMD:800dfb48	Force
+CMD:800dfb50	Army
+CMD:800dfb9c	Fort
+CMD:800dfba4	Policy
+CMD:800dfbac	March
+CMD:800dfc54	 Base Stock
+CMD:800dfc60	 Send
+CMD:800df9ec	OK
+CMD:800dfc6c	Choose a fort to raise the banner at.
+CMD:800dfcc8	Sort
+CMD:800dfcd0	Detail

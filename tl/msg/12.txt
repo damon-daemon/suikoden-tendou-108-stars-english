@@ -1,0 +1,1335 @@
+@12001
+Still in the game, old as I am.
+
+@12001.1
+Looks like my name's getting famous!
+
+@12001.2
+Folks around here know my name, all right.
+
+@12001.3
+Now my name'll ring out far and wide.
+
+@12001.4
+Now I can hold my head up high.
+
+@12001.5
+I have earned some respect among outlaws.
+
+@12001.6
+My outlaw rep just shot up.
+
+@12001.7
+I've moved up in the outlaw world!
+
+@12003
+I haven't gone soft yet.
+
+@12003.1
+Now folks will hear my name loud and clear.
+
+@12003.2
+I've got to keep training.
+
+@12003.3
+We mustn't slack on our daily training.
+
+@12003.4
+All that training paid off.
+
+@12003.5
+That's the fruit of daily practice.
+
+@12005
+I'd at least like enough for my own funeral.
+
+@12005.1
+Work for free? Dream on.
+
+@12005.2
+Not sure I trust you yet.
+
+@12005.3
+Brother, I want to trust you, but...
+
+@12005.4
+I'd like my pay, please.
+
+@12005.5
+You show no mercy at all, sir.
+
+@12005.6
+Want loyalty? Pay for it.
+
+@12005.7
+Show me some good faith, please.
+
+@12007
+My old body's not what it was.
+
+@12007.1
+I'm burning up and getting dizzy.
+
+@12007.2
+I'm sick of this job.
+
+@12007.3
+I've had no appetite lately.
+
+@12007.4
+I'm beat.
+
+@12007.5
+I'm utterly worn out.
+
+@12007.6
+A man's got to mind his health.
+
+@12007.7
+I've had no strength lately.
+
+@12008
+Sorry I'm no use to you.
+
+@12008.1
+I want a day off.
+
+@12008.2
+My skin's all rough.
+
+@12008.3
+Ahh, I'm worn out.
+
+@12008.4
+My stomach's been bad lately.
+
+@12008.5
+I'm not feeling well.
+
+@12008.6
+My strength is flagging.
+
+@12008.7
+No stamina lately. I'm wiped out.
+
+@12010
+A weapon is no mere tool for killing.
+
+@12010.1
+Look, the iron's all molten and gooey.
+
+@12010.2
+It's hot in here.
+
+@12010.3
+Phew, it's hot.
+
+@12010.4
+Ow ow ow, hot!
+
+@12010.5
+The history of war is also the history of weapons.
+
+@12010.6
+The quality of the weapon matters too.
+
+@12010.7
+Strike while the iron's hot.
+
+@12011
+Burns? I'm used to them.
+
+@12011.1
+Heavy labor like this isn't for me.
+
+@12011.2
+Watch out for burns.
+
+@12011.3
+Smithing's hard work.
+
+@12011.4
+Sweating buckets.
+
+@12011.5
+We should arm the men as well.
+
+@12011.6
+Forge one yourself and you learn what a weapon's worth.
+
+@12011.7
+Choose your weapon with care.
+
+@12012
+Times are rough, so business booms.
+
+@12012.1
+The workshop is full of weapons.
+
+@12012.2
+This job's no picnic.
+
+@12012.3
+A weapon's no use if you can't handle it.
+
+@12012.4
+My fingers are blistered.
+
+@12012.5
+Weapons have a beauty of their own.
+
+@12012.6
+Got to get some water or I'll die.
+
+@12012.7
+There are all kinds of weapons.
+
+@12013
+They say a Japanese sword cuts like nothing else.
+
+@12013.1
+The workshop's stuffy.
+
+@12013.2
+Oh my, aren't you clumsy.
+
+@12013.3
+I'm covered in burns!
+
+@12013.4
+How do you forge a blade, anyway?
+
+@12013.5
+I admire the smiths' skill.
+
+@12013.6
+Hard to breathe in here.
+
+@12013.7
+Don't burn yourself.
+
+@12014
+I'll forge a famous sword yet.
+
+@12014.1
+Maybe I'll try making a sword myself.
+
+@12014.2
+Want to see my handiwork?
+
+@12014.3
+I like this sword.
+
+@12014.4
+Which weapon shall I make?
+
+@12014.5
+Each weapon has its own character.
+
+@12014.6
+I'll make my own weapon myself.
+
+@12014.7
+Equip the weapon you're best with.
+
+@12015
+Don't churn out shoddy junk.
+
+@12015.1
+I'd love to test this blade's edge.
+
+@12015.2
+Smithing's kind of fun.
+
+@12015.3
+I never cut corners on any job.
+
+@12015.4
+I'm doing my best, more or less.
+
+@12015.5
+Always give your all.
+
+@12015.6
+Feast your eyes on this work.
+
+@12015.7
+I've been at weapon-making all day long.
+
+@12016
+I can make any weapon.
+
+@12016.1
+Probably bad for the skin.
+
+@12016.2
+Fool around and you'll get hurt.
+
+@12016.3
+Hm, this is rather interesting.
+
+@12016.4
+I'm out of breath.
+
+@12016.5
+I've grown interested in this work.
+
+@12016.6
+I'm actually working seriously for once.
+
+@12016.7
+Forge work's pretty interesting.
+
+@12017
+Leave the smithy work to me.
+
+@12017.1
+Artisans are good at smithy work.
+
+@12017.2
+Put an Artisan on smithy work.
+
+@12017.3
+Artisans are the best hands at the smithy.
+
+@12017.4
+Let's leave the smithy to the Artisans.
+
+@12017.5
+An Artisan's skill improves working at the smithy.
+
+@12017.6
+Put Artisans to work at the smithy.
+
+@12017.7
+Artisans get more skilled at the smithy.
+
+@12018
+Time to temper some iron.
+
+@12018.1
+Why does iron get hard when it cools?
+
+@12018.2
+I like the sound of iron being forged.
+
+@12018.3
+I'll push through on guts alone.
+
+@12018.4
+Let's pick good iron.
+
+@12018.5
+Both my arms are covered in burns.
+
+@12018.6
+Got myself burned.
+
+@12018.7
+Drenched in sweat.
+
+@12019
+A good sword needs good water.
+
+@12019.1
+A girl has to be able to defend herself.
+
+@12019.2
+I like swordplay.
+
+@12019.3
+Hope we can make some amazing new weapon.
+
+@12019.4
+I can't get enough of this blade's gleam.
+
+@12019.5
+Weapons have evolved with the times.
+
+@12019.6
+I'll forge a sword worthy of myself.
+
+@12019.7
+The weak can't survive.
+
+@12021
+My skill hasn't dulled one bit.
+
+@12021.1
+My skill keeps getting sharper.
+
+@12021.2
+Looks like my skill's improved, too.
+
+@12021.3
+Hey, I've gotten pretty handy!
+
+@12021.4
+My skill as an Artisan has improved!
+
+@12021.5
+My skill as an Artisan has risen another notch.
+
+@12021.6
+My skill just went up a notch.
+
+@12021.7
+My craft as an Artisan is sharper than ever.
+
+@12023
+I'd like us to make a pact.
+
+@12023.1
+I was hoping you'd make a pact with us, eh?
+
+@12023.2
+Won't you make a pact with us?
+
+@12023.3
+Fancy a pact with us, hon?
+
+@12023.4
+Came to make a pact.
+
+@12023.5
+A-a pact... we'd like one... if you would.
+
+@12023.6
+Let us put the unhappy past behind us and make a pact.
+
+@12023.7
+Feel like making a pact with us?
+
+@12023.8
+Let bygones be bygones. Won't you make a pact with us?
+
+@12024
+I have come to request a pact.
+
+@12024.1
+Would you make a pact with us, I wonder?
+
+@12024.2
+As a token of our lasting friendship, I'd like a pact.
+
+@12024.3
+Why not make a pact with us?
+
+@12024.4
+We'd like a pact with you, is all.
+
+@12024.5
+Would you make a pact with us?
+
+@12024.6
+Given our long ties, I ask you to make a pact.
+
+@12024.7
+Mind making a pact?
+
+@12024.8
+Let a pact deepen the bond between us.
+
+@12026
+Well now, you're a rare one. Fine, fine.
+
+@12026.1
+Hardly anyone wants a pact with us. All right.
+
+@12026.2
+Don't know what you're up to, but I'll take your pact.
+
+@12026.3
+Sure thing.
+
+@12026.4
+Couldn't have come at a better time. Agreed.
+
+@12026.5
+Very well, we accept the pact.
+
+@12026.6
+Very well. We're generous, after all.
+
+@12026.7
+A pact, huh... Well, all right.
+
+@12027
+Commendable, for a rebel. Very well.
+
+@12027.1
+A pact with you may hurt our name, but fine.
+
+@12027.2
+You came begging, so fine, pact it is.
+
+@12027.3
+I hear you're bad folk, but fine.
+
+@12027.4
+Understood. Rebel scum... Oops, talking to myself.
+
+@12027.5
+I'll accept your proposal.
+
+@12027.6
+Cheeky for a rebel. Oh, all right.
+
+@12027.7
+That's mighty decent talk, for a rebel. All right.
+
+@12028
+Your pact is accepted. You have my word.
+
+@12028.1
+Hmm, a pact? Fine, I'll humor you.
+
+@12028.2
+A pact, huh. Got it.
+
+@12028.3
+All right, all right. Pact it is.
+
+@12028.4
+I see, I quite understand. Let's make a pact.
+
+@12028.5
+If you put it that way, all right.
+
+@12028.6
+Well, if you really must, I'll take it.
+
+@12028.7
+Pact agreed. Consider it done.
+
+@12029
+By all means. Now both our bands are safe.
+
+@12029.1
+How lovely! I'm delighted to accept.
+
+@12029.2
+Glad to. Pact it is.
+
+@12029.3
+We'd like nothing better.
+
+@12029.4
+Thank you. I gladly accept.
+
+@12029.5
+I was about to ask you myself.
+
+@12029.6
+Yeah. All right.
+
+@12029.7
+We'd be glad to make a pact.
+
+@12030
+Very well. Your offer is accepted.
+
+@12030.1
+Well, if you insist, I'll make the pact.
+
+@12030.2
+If you really want one, fine.
+
+@12030.3
+Hm. Got it.
+
+@12030.4
+Understood. Let's make our pact.
+
+@12030.5
+Understood. We look forward to working with you.
+
+@12030.6
+Fine, a pact. Weaklings, always needing help.
+
+@12030.7
+I accept your offer. Now we're both secure.
+
+@12032
+I'll have none of it.
+
+@12032.1
+I don't trust you, so I decline.
+
+@12032.2
+No way. We're on bad terms, aren't we?
+
+@12032.3
+We don't get along, so no.
+
+@12032.4
+I regret to say we must pass this time.
+
+@12032.5
+Thanks, but we have our reasons. I decline.
+
+@12032.6
+Forget it.
+
+@12032.7
+I decline. I can't tell what you're really after.
+
+@12033
+No pacts with rebels.
+
+@12033.1
+If only you weren't rebels.
+
+@12033.2
+We haven't sunk so low as to side with rebels.
+
+@12033.3
+You're the enemy. So, no.
+
+@12033.4
+I don't think we can walk the same road.
+
+@12033.5
+Sadly, our roads seem to differ.
+
+@12033.6
+Rebel scum! You must be dreaming.
+
+@12033.7
+I won't join hands with rebels.
+
+@12034
+Let me think on it a while longer.
+
+@12034.1
+I can't be friends with people I don't get along with.
+
+@12034.2
+Come back when we're friendlier.
+
+@12034.3
+We're not close enough for a pact.
+
+@12034.4
+A pact, when we're on bad terms? Well...
+
+@12034.5
+I must decline this time.
+
+@12034.6
+Make a pact with an enemy? No way.
+
+@12034.7
+We can't make a pact with someone hostile to us.
+
+@12035
+We're rebels. A pact's out of the question.
+
+@12035.1
+You're not my type.
+
+@12035.2
+You play the goody-goody, so no pact for you.
+
+@12035.3
+I'm a rebel, you're a loyal servant. No pact.
+
+@12035.4
+We don't get along, so I must decline.
+
+@12035.5
+Even rebels have their pride. No pact.
+
+@12035.6
+Ally with a bunch of law-abiders? Not likely.
+
+@12035.7
+We just don't click. I decline.
+
+@12036
+I make it a rule: no pacts with rebels.
+
+@12036.1
+I won't make pacts with bad people.
+
+@12036.2
+Not on your life.
+
+@12036.3
+No way, you crook.
+
+@12036.4
+On that matter, let me put it on hold...
+
+@12036.5
+It goes against our principles. I decline.
+
+@12036.6
+The nerve of this rebel!
+
+@12036.7
+A pact with rebels would make us a laughingstock.
+
+@12037
+I'll have to say no. Sorry.
+
+@12037.1
+I'm truly sorry. Will you come again?
+
+@12037.2
+Sorry, but pacts just aren't my thing.
+
+@12037.3
+Sorry, we've no mind to make a pact.
+
+@12037.4
+A pact with you would be too great an honor for us.
+
+@12037.5
+I'm sorry, but we'll pass this time.
+
+@12037.6
+Sorry. I'm not in the mood right now.
+
+@12037.7
+It's a kind offer, but...
+
+@12038
+Can't say I'm inclined.
+
+@12038.1
+A pact, hm? Maybe another time.
+
+@12038.2
+I'm not interested.
+
+@12038.3
+Not for now.
+
+@12038.4
+We've never even thought about a pact.
+
+@12038.5
+I can't see this pact benefiting us.
+
+@12038.6
+Pacts are for bands on equal footing.
+
+@12038.7
+Not much in it for us. Kind of you, but...
+
+@12040
+Friendship is a joy.
+
+@12040.1
+I'm glad you agreed.
+
+@12040.2
+Thanks. You're just who I figured you were.
+
+@12040.3
+Now we're pals.
+
+@12040.4
+I'm so glad you said yes.
+
+@12040.5
+Let's work together.
+
+@12040.6
+Well, I'm counting on you.
+
+@12040.7
+Let's trust each other from now on.
+
+@12041
+Much obliged. Mighty kind.
+
+@12041.1
+Thank you so much. I'm moved.
+
+@12041.2
+I knew you'd give a good answer.
+
+@12041.3
+Then shall we drink to both our fortunes?
+
+@12041.4
+I am most grateful. I'll never forget this.
+
+@12041.5
+It's a relief to get a good answer.
+
+@12041.6
+It was worth the trip.
+
+@12041.7
+I look forward to a long friendship.
+
+@12042
+All as planned.
+
+@12042.1
+Let's stay close from here on.
+
+@12042.2
+You won't regret this pact.
+
+@12042.3
+And they all lived happily ever after.
+
+@12042.4
+Ah, thank goodness.
+
+@12042.5
+Thank you for your sincere reply.
+
+@12042.6
+This is for the good of us both.
+
+@12042.7
+Well then, here's to the future.
+
+@12044
+Then I'll come and crush you.
+
+@12044.1
+Hmph! You'll be sorry!
+
+@12044.2
+Don't get uppity, rebel.
+
+@12044.3
+You want a fight? You've got one.
+
+@12044.4
+Then I'll take my leave.
+
+@12044.5
+Some people just can't see reason.
+
+@12044.6
+Villains! You'll regret this.
+
+@12044.7
+Rebel scum, you'll pay for this!
+
+@12045
+Don't you mock me.
+
+@12045.1
+Oh, what a pity. I offered you a chance to survive.
+
+@12045.2
+You'll see soon enough.
+
+@12045.3
+How dare you shame me!
+
+@12045.4
+I regret it ended like this.
+
+@12045.5
+The frog in the well knows nothing of the sea...
+
+@12045.6
+Damn you! Just you wait.
+
+@12045.7
+Then I'll bring you to heel by force.
+
+@12046
+Then we shall cross swords in battle.
+
+@12046.1
+Came all this way and you're so cold.
+
+@12046.2
+A wasted trip.
+
+@12046.3
+You'd rather fight than make a pact?
+
+@12046.4
+Then I'll head back for today.
+
+@12046.5
+I hope for a better answer next time.
+
+@12046.6
+That mocking attitude... I won't stand for it.
+
+@12046.7
+So we're fated to fight after all.
+
+@12047
+A rebel, putting on airs.
+
+@12047.1
+Turning down a pact? How barbaric.
+
+@12047.2
+Seems words won't get through to you.
+
+@12047.3
+Oh yeah? Fine, I get it.
+
+@12047.5
+It seems our good faith didn't get through.
+
+@12047.6
+There's no reasoning with rebels, I suppose.
+
+@12047.7
+I never dreamed you'd be so unreasonable.
+
+@12048
+You think little of us, don't you.
+
+@12048.1
+So that's your answer.
+
+@12048.2
+I ask nicely and you get cocky.
+
+@12048.3
+Tch. That's put me in a foul mood.
+
+@12048.4
+...Excuse me.
+
+@12048.5
+I understand your position perfectly.
+
+@12048.6
+Oh, like that, is it? Fine.
+
+@12048.7
+You make fools of us. Unforgivable.
+
+@12049
+Well, nothing for it, eh?
+
+@12049.1
+I'll go for now, but I hope for a better answer next time.
+
+@12049.2
+Oh, is that so? What a letdown.
+
+@12049.3
+I'll be back sometime.
+
+@12049.4
+I see... That's disappointing.
+
+@12049.5
+I see... I'll call again.
+
+@12049.6
+Come on, that's a bit harsh.
+
+@12049.7
+It's a great pity.
+
+@12050
+Then we'll head home for today.
+
+@12050.1
+My, what a lonely thing to say.
+
+@12050.2
+Fine. But give me a good answer next time.
+
+@12050.3
+All right, all right. See you.
+
+@12050.4
+I see. Too bad.
+
+@12050.5
+Please give us a good answer next time.
+
+@12050.6
+Fine. I'll clear off, for today.
+
+@12050.7
+You must have your reasons, I'm sure.
+
+@12052
+I hereby notify you that our pact is ended.
+
+@12052.1
+Just a call to say our pact is done.
+
+@12052.2
+As of now, we are breaking the pact.
+
+@12052.3
+I'm breaking the pact.
+
+@12052.4
+We've decided to end our pact with you.
+
+@12052.5
+I came to tell you the pact is off.
+
+@12052.6
+I regret it, but we must break the pact.
+
+@12052.7
+Pact's off. We're enemies from now on.
+
+@12052.8
+I came to tell you the pact is dissolved.
+
+@12054
+Hmm! What is the meaning of this?
+
+@12054.1
+That's so one-sided.
+
+@12054.3
+Pact's off, huh. Got it.
+
+@12054.4
+Oh, er... really?
+
+@12054.5
+Most courteous of you to tell us in person.
+
+@12054.6
+Why, you traitor!
+
+@12054.7
+I knew you couldn't be trusted.
+
+@12055
+I shouldn't have trusted you after all.
+
+@12055.1
+Well, you are rebels. Can't be helped.
+
+@12055.2
+So you've played me false, huh.
+
+@12055.3
+Traitor!
+
+@12055.5
+I see. A deed worthy of a rebel.
+
+@12055.6
+Figured it'd come to this.
+
+@12055.7
+Fool that I was to trust a rebel.
+
+@12056
+This is treachery, plain and simple!
+
+@12056.1
+Trampling on my trust. How cruel.
+
+@12056.2
+Nobody will trust you anymore.
+
+@12056.3
+Oh yeah? If that's your game, I've got ideas too.
+
+@12056.4
+You mean to fight us?
+
+@12056.5
+I knew this would happen someday.
+
+@12056.6
+That's why I wasn't keen on it.
+
+@12056.7
+Then we're enemies now.
+
+@12057
+Villain! You trample on good faith!
+
+@12057.1
+So you can't get along with me, is that it?
+
+@12057.2
+Fine. Enemies from now on.
+
+@12057.3
+Looks like you're ready for what's coming. Fine.
+
+@12057.4
+B-break the pact?
+
+@12057.5
+You'll lose all trust acting like this.
+
+@12057.6
+Acting all righteous, you scoundrel!
+
+@12057.7
+You're the one who deserves to be called a rebel.
+
+@12058
+What's this! I've been betrayed.
+
+@12058.1
+You do live up to being called rebels.
+
+@12058.2
+You stink up the name of hero.
+
+@12058.3
+Th-this is a betrayal of us!
+
+@12058.4
+You traitor...
+
+@12058.5
+I seem to have overestimated you.
+
+@12058.6
+I knew from the start it'd come to this.
+
+@12059
+A bolt from the blue.
+
+@12059.1
+We'd gotten along so well. Why?
+
+@12059.2
+Hmph, I misjudged you.
+
+@12059.3
+Are you out of your mind?
+
+@12059.4
+You're... not joking, are you?
+
+@12059.5
+What? You're serious?
+
+@12059.6
+Tch, you've got some nerve.
+
+@12059.7
+Y-you're serious?
+
+@12061
+Ahh, that's a weight off.
+
+@12061.1
+Blame the times we were born in, I suppose.
+
+@12061.2
+Get ready for war.
+
+@12061.3
+See you on the battlefield.
+
+@12061.4
+Well then, that's that.
+
+@12061.5
+Being tied to rebels never sat right with me.
+
+@12061.6
+Two tigers can't share one mountain, as they say.
+
+@12061.7
+We'll settle this in battle someday.
+
+@12062
+Wahaha! What a lark!
+
+@12062.1
+Well, I am a rebel, you know.
+
+@12062.2
+A rebel lying is only natural.
+
+@12062.3
+(That's the joy of being a rebel.)
+
+@12062.4
+Message delivered. I'll be off.
+
+@12062.5
+Then, farewell.
+
+@12062.6
+Your fault for being fooled.
+
+@12062.7
+Wahaha! Nothing beats watching a sucker squirm.
+
+@12063
+My message is delivered. I take my leave.
+
+@12063.1
+Don't be too upset, okay?
+
+@12063.2
+Pacts are made to be broken.
+
+@12063.3
+I can't be bothered with pacts.
+
+@12063.4
+Well, so long.
+
+@12063.5
+(Heh heh, they're panicking.)
+
+@12063.6
+(Just as planned.)
+
+@12063.7
+We shall meet on the field of battle!
+
+@12064
+Such is the fate of rebels.
+
+@12064.1
+I'll be going, then, dear rebel.
+
+@12064.2
+Eh, no hard feelings.
+
+@12064.3
+(Rebels deserve to be cut down.)
+
+@12064.4
+A pact with rebels was unnatural from the start.
+
+@12064.5
+Breaking a promise is part of strategy.
+
+@12064.6
+Lying to rebels is fair game.
+
+@12064.7
+We must fight the rebels.
+
+@12065
+Pacts are only a stopgap.
+
+@12065.1
+That's my message. Bye-bye!
+
+@12065.2
+We may meet on the battlefield next.
+
+@12065.3
+Go on, rage! Ha ha ha!
+
+@12065.4
+Seeing a dupe's face is such a delight.
+
+@12065.5
+A pact is only a moment's peace.
+
+@12065.6
+You shouldn't have trusted me.
+
+@12065.7
+I'll use any means to win.
+
+@12066
+It's all part of the plan.
+
+@12066.1
+Until we meet on the battlefield, then.
+
+@12066.2
+It's fate, that's all.
+
+@12066.3
+In the end, only one can come out on top.
+
+@12066.4
+Well, I've told you, then.
+
+@12066.5
+I knew there'd be some fallout.
+
+@12066.6
+It's a perfectly good tactic, too.
+
+@12066.7
+Let's settle this on the battlefield.
+
+@12068
+Won't you let me join you?
+
+@12068.1
+Please do let me join you.
+
+@12068.2
+Care to put me to use?
+
+@12068.3
+Take me in, will you?
+
+@12068.4
+I'd like to join you.
+
+@12068.5
+I earnestly wish to join you.
+
+@12068.6
+Want me in your band?
+
+@12068.7
+Let me work under you.
+
+@12070
+Just give me my orders.
+
+@12070.1
+Thank you. I'll do my best.
+
+@12070.2
+With me aboard, you can rest easy.
+
+@12070.3
+With me around, you're a tiger with wings!
+
+@12070.4
+I'll work myself to the bone.
+
+@12070.5
+I'm most grateful. I'll give my all.
+
+@12070.6
+Leave everything to me.
+
+@12070.7
+I'll work with all my heart.
+
+@12072
+Think I'm just a useless old man, eh?
+
+@12072.1
+How cruel. So I'm no use to you.
+
+@12072.2
+And I was going to join you, too...
+
+@12072.3
+You'll regret not taking me on.
+
+@12072.4
+What is it you dislike about me?
+
+@12072.5
+I see... That's a pity.
+
+@12072.6
+You've no eye for talent.
+
+@12072.7
+Looks like fate didn't bring us together.
+
