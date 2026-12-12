@@ -107,6 +107,14 @@ TABLES['CMD'] = {0x80104514: [4, 15, 24, 31, 15, 24, 31, 15, 22, 30, 15, 22, 30]
                  # 0x801044a8, count x 0x801044b8 (were 1, 10, 19, 30 / 5, 15, 25, 34: names of 4, 5, 6, 4
                  # cells). Now 5, 6, 6, 5 cells: Pasture 38 px, Barracks 43, Drill Yard 45, Outpost 38.
                  0x801044a8: [1, 10, 19, 29, 6, 16, 25, 34]}
+def words(d):
+    """whole instruction words as IMM halves (low half at va, high half at va + 2)."""
+    out = {}
+    for va, w in d.items():
+        out[va], out[va + 2] = w & 0xffff, w >> 16
+    return out
+
+
 # Fort Info, Stock panel (CMD 0x800f3cb8): label boxes 16 -> 24 px (Iron / Fish / Meat), values and the
 # "Stock" header text from column 31 to 33.
 IMM = {'PROG': {0x8006d6c8: 0x58, 0x8006b5a0: 0xb8, 0x8006a860: 0xf064, 0x8006a878: 0xf064,
@@ -117,7 +125,20 @@ IMM = {'PROG': {0x8006d6c8: 0x58, 0x8006b5a0: 0xb8, 0x8006a860: 0xf064, 0x8006a8
                 # x 26 w 12: a name had 68 px): 3 cells wider to the left, x 23 w 15 (92 px). Status box
                 # and its close, the label's backing rect (px) and text, the value (0x8008e8e8), the list.
                 0x8008ea4c: 0x17, 0x8008ea54: 0xf, 0x8008eb20: 0x17, 0x8008eb28: 0xf, 0x8008ea7c: 0xc0,
-                0x8008ea8c: 0x18, 0x8008e8e8: 0x1c, 0x8008eabc: 0x17, 0x8008eac4: 0xf},
+                0x8008ea8c: 0x18, 0x8008e8e8: 0x1c, 0x8008eabc: 0x17, 0x8008eac4: 0xf,
+                # Unit panel (0x8006c918, under the command menu / tile unit list): strcpy of the status
+                # into an 8 B stack buffer right below the saved s0 ("Military" + NUL = 9 B). The status
+                # is printed from its own pointer now: the strcpy (0x8006c9ac) becomes `move a2, a1` and
+                # the print's `addiu a2, sp, 0x10` (0x8006c9c0) a nop (a1 = status or "Wait", whose lui /
+                # addiu pair progstr may move, is left alone).
+                **words({0x8006c9ac: 0x00a03021, 0x8006c9c0: 0}),
+                # Its status moves from col + 10 to col + 12 (`move a0, s3` -> `addiu a0, s5, 12`; s3 stays
+                # the men count's column): a name has 88 px, was 72 (13 names wider; "Waituit" over
+                # "Dongxian Wenr"). The panel grows 15 -> 17 cells: menus.IMM 'CMD' 0x800fb554 ff.
+                **words({0x8006c9b4: 0x26a4000c}),
+                # Person sheet (0x80069308): the "Alias" label box (x 152 w 32) and text (col 19) one cell
+                # right, the box 30 px (nickname at col 24): the name (col 9) has 88 px, was 80.
+                0x8006930c: 0xa0, 0x80069318: 0x1e, 0x8006931c: 0x14},
        'CMD': {0x800f5060: 0xb8, 0x800f3ce8: 0x18, 0x800f3cfc: 0x18, 0x800f3d10: 0x18, 0x800f3d14: 0x21,
                # Fort Info page 1: the Fame label + icon 2 cells right (a hero name has 88 px, was 72);
                # the two header boxes at the right of the goods table 32 -> 48 px ("Captive").
@@ -145,7 +166,31 @@ IMM = {'PROG': {0x8006d6c8: 0x58, 0x8006b5a0: 0xb8, 0x8006a860: 0xf064, 0x8006a8
                # (40 B; the longest pair is 15 + 1 + 16 + NUL = 33). The rect it clears first (x 16,
                # w 136: 128 px of text) becomes 192 wide: a long pair runs past the scroll onto the map
                # (the scroll holds ~126 px) and left pixels behind.
-               0x800f8a78: 0xc0, 0x800f8a64: 0xff90, 0x800f8bb4: 0x70, 0x800f8b2c: 0x48, 0x800f8b6c: 0x48, 0x800f8b98: 0x48},
+               0x800f8a78: 0xc0, 0x800f8a64: 0xff90, 0x800f8bb4: 0x70, 0x800f8b2c: 0x48, 0x800f8b6c: 0x48, 0x800f8b98: 0x48,
+               # Recruit target panel (0x800ea244): the name came from the Outlaw List getter
+               # 0x8006af04(person, 0, sp + 0x18), a strcpy into 16 B right below the saved s0 of the
+               # caller (its loop flag): "Dongxian Wenrong" + NUL zeroed it and the whole Recruit screen
+               # quit (issue #1). The 4 words now fetch the name pointer itself, as the getter's column 0
+               # does (0x8006a37c: jal 0x8004f0ec(person); jal 0x80030ec4(v0)), and print it as is.
+               **words({0x800ea36c: 0x0c013c3b, 0x800ea370: 0x02802021, 0x800ea374: 0x0c00c3b1,
+                        0x800ea378: 0x00402021}),
+               # Person pickers (list widget 0x8009122c; a name has w * 8 - 28 px): Oath (0x800e9e70)
+               # and Recruit target (0x800ea858) x 14 w 12 -> x 11 w 15 (y kept: `move a1, a0` becomes
+               # `li a1, 14`); 0x800e9924 x 21 w 14 -> x 20 w 15; 0x800f196c (x 5 / 23 by the cursor)
+               # w 12 -> 15. "Wen Huanzhang" (77 px) ran past the frame and stayed on the map.
+               0x800e9e60: 0xb, **words({0x800e9e64: 0x2405000e}), 0x800e9e68: 0xf,
+               0x800ea848: 0xb, **words({0x800ea84c: 0x2405000e}), 0x800ea850: 0xf,
+               0x800e9914: 0x14, 0x800e991c: 0xf, 0x800f1954: 0xf,
+               # Tile unit list (X on a tile with people, 0x800fd060; frame at x 5 / 23 from 0x80104cd4,
+               # names at x + 3): w 12 -> 15, open (0x800fd0ac) and close (0x800fd440). "Dongxian Wenrong"
+               # ran 20 px past the frame and stayed on the map. (The tile name box under it stays 12.)
+               0x800fd0ac: 0xf, 0x800fd440: 0xf,
+               # Unit panel (PROG 0x8006c918; status 2 cells right, menus.IMM 'PROG'): its frame 15 -> 17
+               # cells wide at the three opens / closes (0x800f153c / 1644, 0x800f1b90 / 1bc0,
+               # 0x800fb590 / b7bc), the inner fill 120 -> 136 px (0x800f1864, 0x800fb60c), and the
+               # right-hand position (0x800fb538: x 2 or 23) 23 -> 21 so it ends at col 38.
+               0x800f153c: 0x11, 0x800f1644: 0x11, 0x800f1b90: 0x11, 0x800f1bc0: 0x11,
+               0x800fb590: 0x11, 0x800fb7bc: 0x11, 0x800f1864: 0x88, 0x800fb60c: 0x88, 0x800fb554: 0x15},
        # War status panel date (WAR 0x80107400..: the same sprintf with 年 月 日 as %c) -> "1101/ 9/20 "
        'WAR': {0x80107400: 0x2f, 0x80107408: 0x2f, 0x80107410: 0x20,
                # Fight HUD names (0x800e1f08 / 28, 0x800e9450): sprintf("%-8s", name) into 16 B buffers

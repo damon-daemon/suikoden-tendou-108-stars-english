@@ -16,7 +16,7 @@ or 16 px (Shift-JIS, BIOS kanji ROM). The hook (HOOK_AT, where putc has the char
 The game never wraps (every printer sets the right margin to x + 320); the margin test is kept anyway.
 
 RAM: code + STATE in the old 0x20..0x5f glyphs (0x800a9f54, 1,024 B; 0x1d-0x1f and the kana stay), font
-(95 x 16 B) + advances at the start of the custom kanji glyphs (FONT; progstr.RESIDENT starts at FONT_END).
+(96 x 16 B: 0x7f = BLANK) + advances at the start of the custom kanji glyphs (FONT; progstr.RESIDENT starts at FONT_END).
 """
 import os, struct, sys
 
@@ -39,19 +39,20 @@ MONO, RUN, TABULAR = 20, 22, 23       # column snap: s16 x in the 8 px layout, u
 CODE = STATE + 24
 CODE_END = 0x800aa354                # half-width kana glyphs
 FONT = 0x800aa904
-ASCII = range(0x20, 0x7f)
+ASCII = range(0x20, 0x80)
+BLANK, BLANK_ADV = '\x7f', 4          # an opaque blank of 4 px (progstr.PAD: wipes a longer older value)
 WIDTHS = FONT + 16 * len(ASCII)
 FONT_END = (WIDTHS + len(ASCII) + 3) & ~3
 FRAME, BUF = 0x80, 0x18              # 16 rows x 3 words
 
-_G = pixfont.glyphs()
+_G = dict(pixfont.glyphs(), **{BLANK: (bytes(16), BLANK_ADV)})
 ADV = bytes(_G[chr(c)][1] for c in ASCII)
 BITMAPS = b''.join(_G[chr(c)][0] for c in ASCII)
 
 
 def width(s):
     """pixels of an ASCII string."""
-    return sum(ADV[ord(c) - 0x20] if ' ' <= c <= '~' else 8 for c in s)
+    return sum(ADV[ord(c) - 0x20] if ' ' <= c <= BLANK else 8 for c in s)
 
 
 def listing():
@@ -93,9 +94,11 @@ def listing():
         ('sltiu', 'at', 't5', 2),             # at = no column snap here
         ('addiu', 't5', 't5', 1),
         ('sb', 't5', RUN, 't8'),
+        ('sltiu', 'at', 't5', 2),
         ('bnez', 'at', 'go'),                 # first space: its own width
         ('sb', 'zero', TABULAR, 't8'),
-        ('subu', 't1', 't6', 'v1'),           # further spaces fill up to the next column (at most 8 px)
+        'refill:',                            # further spaces blank up to their column (8 px a slice)
+        ('subu', 't1', 't6', 'v1'),
         ('slti', 'at', 't1', 3),
         ('bnez', 'at', 'go'),
         ('slti', 'at', 't1', 9),
@@ -235,8 +238,21 @@ def listing():
         ('addiu', 't1', 'sp', BUF),
         ('jal', LOADIMAGE),
         ('sw', 't1', 0x10, 'sp'),
-        ('j', EXIT),
         ('addiu', 'sp', 'sp', FRAME),
+        ('lui', 't8', hi(STATE)),             # a space short of its column: another blank slice
+        ('addiu', 't8', 't8', lo(STATE)),
+        ('lbu', 't5', RUN, 't8'),
+        ('lh', 't6', MONO, 't8'),
+        ('lh', 'v1', GP_X, 'gp'),
+        ('sltiu', 'at', 't5', 2),
+        ('bnez', 'at', 'done'),
+        ('subu', 't1', 't6', 'v1'),
+        ('slti', 'at', 't1', 3),
+        ('beqz', 'at', 'refill'),
+        ('addu', 't0', 'zero', 'zero'),
+        'done:',
+        ('j', EXIT),
+        ('nop',),
     ]
 
 

@@ -363,6 +363,29 @@ def tail_limit(refs, tag, end):
 # %s年%s月%s日　人気%s", full-width numbers from 0x800e5ec0, which needs the 2-byte digits SL:800df604..:
 # keep them {fw}). menus.IMM turns three of its padding stores into a pair at 0x800e6350 + a store of the
 # pointer, read back as the sprintf format: at most 29 full-width characters of the title's 32.
+# Status words (person task table 0x800a80f0 -> PROG 0x800ae7dc..0x800ae894, conditions 0x80068e1c ->
+# 0x800aef68..0x800aefa0, "Wait" 0x800af150): printed over the previous status with nothing cleared (the
+# Japanese ones are all 2 kanji), so "Wait" after "Recruit" showed "Waituit" (issue #1). Each one gets
+# opaque blanks (vwf.BLANK, plus one space of 3 px) up to PAD_W px, the widest ("Military" 36 px). The
+# buffers they are copied into hold 16 B or more (the unit panel's 8 B one is gone: menus.IMM).
+PAD_W = 36
+PAD = {'PROG:%08x' % va for va in list(range(0x800ae7dc, 0x800ae884, 8)) + [0x800ae88c, 0x800ae894, 0x800af150] +
+       list(range(0x800aef68, 0x800aefa8, 8))}
+
+
+def pad(b):
+    """b + blanks (BLANK_ADV px each, one 3 px space last if it fits better) up to PAD_W px."""
+    need = PAD_W - vwf.width(b.decode('ascii'))
+    if need <= 0:
+        return b
+    n = -(-need // vwf.BLANK_ADV)
+    sp = vwf.width(' ')
+    alt = -(-max(need - sp, 0) // vwf.BLANK_ADV)
+    if alt * vwf.BLANK_ADV + sp < n * vwf.BLANK_ADV:
+        return b + vwf.BLANK.encode() * alt + b' '
+    return b + vwf.BLANK.encode() * n
+
+
 SPLIT = {'WAR:800f8f48': 'Confuse', 'SL:800e65b0': '%.11s', 'SL:800e6354': '{fw}Suikoden %s/%s/%s Fame%s'}
 
 
@@ -389,6 +412,8 @@ def apply(files, clean, resident=(), tl=None):
         except UnicodeEncodeError:
             errors.append('progstr %s: not ASCII: %r' % (key, en))
             continue
+        if key in PAD:
+            b = pad(b)
         if convs(b) != convs(jp):
             errors.append('progstr %s: conversions %s, Japanese has %s' % (key, FMT.findall(b), FMT.findall(jp)))
             continue

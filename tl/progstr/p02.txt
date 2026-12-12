@@ -27,7 +27,7 @@ PROG:800104ac	Provoke
 PROG:800104a0	Demand
 PROG:800ae894	Theft
 PROG:800104dc	Rescue
-PROG:800ae88c	Drug Wine
+PROG:800ae88c	Drug
 PROG:80010580	%s was badly wounded\nand cannot join the march.
 PROG:80010548	%s has fallen ill\nand cannot join the march.
 PROG:80010518	%s is dead drunk and\nhas forgotten the march.
